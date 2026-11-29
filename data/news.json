@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28",
-  "window": "2026-11-21 to 2026-11-28",
+  "generated": "2026-11-29",
+  "window": "2026-11-22 to 2026-11-29",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
     "asof": "2026-11-28",
@@ -51,97 +51,77 @@
   },
   "week": [
     {
-      "text": "OpenAI and Apple have entered a legal battle involving countersuits over trade secret theft, while Apple also removed the AI chatbot app Talkie from its store due to safety concerns regarding minors.",
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "https://www.foxbusiness.com/technology/apple-pulls-chinese-developed-ai-chatbot-from-app-store-over-reports-sexual-messages-kids"
-      ]
-    },
-    {
-      "text": "Global stock markets experienced significant volatility this week, with technology shares seeing both a sell-off and a subsequent rebound that helped emerging-market stocks achieve their best weekly performance since June.",
+      "text": "Technology stocks experienced significant volatility this week amid ongoing concerns regarding the AI sector's profitability and regulatory scrutiny. Meanwhile, major companies like OpenAI and Apple are engaged in legal disputes over trade secrets, and law firms are delaying deals as they navigate AI-related billing changes.",
       "urls": [
         "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
-        "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-        "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html"
+        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+        "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+        "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html",
+        "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958"
       ]
     },
     {
-      "text": "The FCC has granted SpaceX conditional approval to deploy a constellation of up to one million satellites for the Starmind project, which aims to provide orbital data centers for AI computing.",
+      "text": "SpaceX received FCC approval to deploy up to one million satellites for orbital AI data centers, though the company faces reports of unauthorized use of its Starlink network in military operations. Additionally, the US government is expanding semiconductor manufacturing capacity in Arizona to support AI and automotive supply chains.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-        "https://www.aerotime.aero/articles/spacex-fcc-1-million-starmind-satellites"
+        "https://www.aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+        "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
+        "https://www.aerotime.aero/articles/spacex-fcc-1-million-starmind-satellites",
+        "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs"
       ]
     },
     {
-      "text": "The aviation industry faces ongoing disruption as Norse Atlantic Airways filed for bankruptcy amid rising costs linked to the US-Israel war on Iran, while a FedEx freighter incident caused a temporary ground stop at Miami International Airport.",
+      "text": "Spain held a contentious general election while Israel's political leaders met to negotiate a potential unity government. Internationally, the Trump administration's new tariff proposals have prompted threats of retaliation from trading partners including China and Brazil.",
+      "urls": [
+        "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+        "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+        "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+        "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+      ]
+    },
+    {
+      "text": "The COP31 climate summit in Turkey concluded without a central agreement, deferring unresolved agenda items to the next summit. In other environmental and energy news, China is launching a national market for trading solar and wind energy to reduce coal reliance.",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm75237wlp3lo",
+        "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217"
+      ]
+    },
+    {
+      "text": "A FedEx freighter overran a runway in Miami, and a separate aviation safety issue involving a design flaw in flight-school aircraft has been identified. Meanwhile, the US saw its largest bank failure in three years with the shuttering of United Fidelity Bank.",
       "urls": [
         "https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport",
-        "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
-      ]
-    },
-    {
-      "text": "The Trump administration has proposed new tariffs on 14 major trading partners, prompting China and Brazil to signal potential retaliatory measures.",
-      "urls": [
-        "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+        "https://www.wsj.com/articles/how-flight-school-mechanics-exposed-an-aviation-safety-flaw-ff170f36",
+        "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years",
+        "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272"
       ]
     }
   ],
   "watch": [
     {
+      "date": "2026-12-06",
+      "when": "",
+      "label": "Deadline for Israeli unity government negotiations",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+    },
+    {
       "date": "2027-01-25",
       "when": "",
-      "label": "Trump administration hearing on new tariff proposals",
+      "label": "US administration hearing on new tariff proposals",
       "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
     },
     {
       "date": "2027-02-01",
       "when": "February or March",
-      "label": "Expected implementation of final tariff duties",
+      "label": "Expected implementation of new US tariffs",
       "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+    },
+    {
+      "date": "2027-01-01",
+      "when": "Next year",
+      "label": "SpaceX planned launch of first Starmind satellite",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo"
     }
   ],
   "items": [
-    {
-      "topic": "business",
-      "importance": 3,
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "OpenAI has filed a countersuit against Apple, alleging the tech giant engaged in trade secret theft and anti-competitive practices regarding hardware development. This legal action follows Apple's initial lawsuit accusing OpenAI and former employees of misappropriating proprietary information.",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-11-27",
-          "title": "OpenAI countersues Apple for stealing trade secrets",
-          "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-          "note": "Financial Times frames the story as a direct legal retaliation between the two entities."
-        },
-        {
-          "source": "New York Post",
-          "author": "Reuters",
-          "date": "2026-11-27",
-          "title": "OpenAI accuses Apple of stealing trade secrets in latest filing between warring tech giants",
-          "url": "https://nypost.com/2026/11/27/business/openai-accuses-apple-of-stealing-trade-secrets-in-latest-filing-between-warring-tech-giants/",
-          "note": "New York Post emphasizes the conflict as a battle between warring tech giants."
-        }
-      ],
-      "brief": {
-        "what": "OpenAI filed a countersuit against Apple in California, alleging that Apple obtained confidential information through a former employee and pressured hardware suppliers to avoid working with OpenAI. This follows Apple's July lawsuit, which accused OpenAI and two former Apple employees of a systematic pattern of stealing proprietary data, including a $6.5bn acquisition of io Products.",
-        "who": "OpenAI, Apple, two former Apple employees now at OpenAI, and the design startup io Products.",
-        "context": "The legal conflict centers on allegations of intellectual property theft as OpenAI moves into the physical hardware space, potentially competing with Apple's core product offerings. Apple's original suit claims that employees leaving for OpenAI took internal documents, while OpenAI's countersuit suggests Apple uses its iCloud policies to entrap departing staff.",
-        "why": "OpenAI claims Apple is attempting to stifle competition in the AI-enabled personal device market. Apple maintains that the case is strictly about the deliberate theft of its unreleased technologies and processes by former staff.",
-        "next": "The legal proceedings will continue in federal court as both companies defend their respective claims of trade secret misappropriation."
-      },
-      "numbers": [
-        {
-          "figure": "$6.5bn",
-          "what": "acquisition cost of design startup io Products"
-        }
-      ]
-    },
     {
       "topic": "markets",
       "importance": 3,
@@ -150,7 +130,7 @@
       "url": "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
       "date": "2026-11-24",
       "author": "Guardian staff and Agence France-Presse",
-      "summary": "Technology stocks retreated on Tuesday as investor enthusiasm following Jensen Huang's return to Nvidia faded, leading to broader market volatility. The decline reflects ongoing concerns regarding profitability and regulatory scrutiny within the artificial intelligence sector.",
+      "summary": "Technology stocks retreated on Tuesday as investor enthusiasm following Jensen Huang’s return to Nvidia faded, leading to broader market volatility. The decline reflects ongoing concerns regarding profitability and regulatory scrutiny within the artificial intelligence sector.",
       "also": [
         {
           "source": "The Economist",
@@ -158,7 +138,7 @@
           "date": "2026-11-23",
           "title": "Jensen Huang returns. But Nvidia will never be the same",
           "url": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
-          "note": "The Economist focuses on the long-term identity shift of the company, whereas The Guardian emphasizes the immediate market volatility."
+          "note": "The Economist frames the story by questioning the long-term stability of Nvidia following the leadership change."
         },
         {
           "source": "Fox Business",
@@ -166,20 +146,20 @@
           "date": "2026-11-27",
           "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang’s Nvidia return sparks debate",
           "url": "https://www.foxbusiness.com/markets/tech-founders-too-big-fail-jensen-huangs-nvidia-return-sparks-debate",
-          "note": "Fox Business frames the story around the governance and accountability of high-profile tech leaders."
+          "note": "Fox Business frames the story by focusing on the broader debate regarding the accountability and status of tech CEOs."
         }
       ],
       "brief": {
-        "what": "Technology shares experienced a sell-off on Tuesday, with the Nasdaq falling 1.48% and the S&P 500 dropping 0.5%. Nvidia shares lost nearly 6% of their value after a 30% surge on Monday, while Anthropic shares fell 6.5% to $81.90.",
-        "who": "Jensen Huang, who was reinstated as Nvidia CEO; investors; and analysts from Saxo Markets and XTB.",
-        "context": "The AI sector has faced significant volatility throughout November due to profitability concerns and ongoing investigations by the FBI and Capitol Hill regarding potential unauthorized chip access by Chinese firms.",
-        "why": "Analysts suggest the market retreat is a correction following Monday's rally. While Huang's return provides stability, experts like Kathleen Brooks note that he cannot single-handedly sustain the AI trade, as uncertainty regarding investigations and sector profitability persists.",
+        "what": "Technology shares experienced a sell-off on Tuesday, with the Nasdaq falling 1.48% and the S&P 500 dropping 0.5%. Nvidia shares lost nearly 6% of their value, reversing a portion of the 30% gain recorded after Jensen Huang was reinstated as CEO.",
+        "who": "Jensen Huang, the reinstated CEO of Nvidia, and various market analysts including Charu Chanana of Saxo Markets and Kathleen Brooks of XTB.",
+        "context": "The AI sector has faced significant volatility throughout November due to profitability concerns and ongoing investigations by the FBI and Capitol Hill regarding chip access for Chinese firms.",
+        "why": "Analysts suggest the market retreat is a correction following Monday's rally, noting that Huang's return does not resolve underlying uncertainties or regulatory scrutiny surrounding the company's operations.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
           "figure": "$900bn",
-          "what": "market value added to Nvidia following Huang's reinstatement"
+          "what": "market value added to Nvidia following CEO reinstatement"
         },
         {
           "figure": "30%",
@@ -187,7 +167,7 @@
         },
         {
           "figure": "6.5%",
-          "what": "decline in Anthropic share price"
+          "what": "decline in Anthropic stock price"
         },
         {
           "figure": "1.48%",
@@ -210,78 +190,163 @@
     {
       "topic": "world",
       "importance": 3,
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "An explosion near a school in Afghanistan's Kunar province has resulted in at least 10 student deaths and over 100 injuries. Officials attribute the blast to negligence at a nearby mining company's explosives depot.",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "date": "2026-11-29",
+      "author": "The Associated Press",
+      "summary": "Pakistan's military will deploy troops to Saudi Arabia to bolster the kingdom's defenses against ongoing missile and drone attacks by Houthi rebels. The deployment follows a trilateral defense agreement between Pakistan, Saudi Arabia, and Turkey.",
       "also": [
         {
-          "source": "NPR",
-          "author": "The Associated Press",
-          "date": "2026-11-28",
-          "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-          "note": "NPR frames the story with lower casualty counts of 7 killed and 90 wounded."
+          "source": "The New York Times",
+          "author": "Zia ur-Rehman and Vivian Nereim",
+          "date": "2026-11-29",
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "note": "The New York Times headline emphasizes the context of the war with the Houthis, while Al Jazeera uses a slightly more concise phrasing regarding the boost to defenses."
         },
         {
           "source": "Al Jazeera",
           "author": null,
-          "date": "2026-11-28",
-          "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
-          "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-          "note": "Al Jazeera focuses specifically on the location of the blast beside a school in Kunar."
+          "date": "2026-11-29",
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
         }
       ],
       "brief": {
-        "what": "An explosion occurred near Shagai Middle School in Asadabad, Afghanistan, killing at least 10 students and injuring 110 others. The blast reportedly originated from a house where explosives were being prepared for mining operations.",
-        "who": "The Taliban government's interior ministry spokesperson Abdul Mateen Qani and provincial culture and information director Sami ul Haq Bayan are the primary officials providing details on the incident.",
-        "context": "Mining is a significant industry in Afghanistan, though the sector is frequently plagued by poor safety standards that lead to accidents.",
-        "why": "According to Abdul Mateen Qani, initial investigations suggest the explosion was caused by negligence and carelessness at an explosives depot operated by local mining companies.",
-        "next": "The article doesn't say."
+        "what": "Pakistan announced it will send military personnel to Saudi Arabia to strengthen defenses against Houthi rebel attacks. The deployment operates under existing defense cooperation arrangements and the trilateral Mecca Joint Defense Agreement.",
+        "who": "The Pakistani military is the primary actor, acting in coordination with Saudi Arabia and Turkey under a collective defense pact. The Houthi rebels, backed by Iran, are the opposing force conducting the attacks.",
+        "context": "Saudi Arabia has faced increased security threats since the broader Iran-U.S. conflict erupted in February. The Houthis have recently captured significant territory in Yemen, including the Red Sea coast, and have targeted Saudi infrastructure and cities.",
+        "why": "The deployment aims to address emerging security concerns and fulfill commitments under the Mecca Joint Defense Agreement, which treats an attack on one member as an attack on all three. Saudi Arabia has requested support from regional allies to counter Houthi missile and drone strikes.",
+        "next": "The article does not say."
+      }
+    },
+    {
+      "topic": "environment",
+      "importance": 3,
+      "title": "Five takeaways from the failed climate talks COP31",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-23",
+      "author": null,
+      "summary": "The COP31 climate summit in Turkey concluded without a central agreement, marking the longest-running UN climate talks in history. Negotiators failed to reach a consensus on fossil fuel language and climate finance, raising concerns about the efficacy of the COP process.",
+      "also": [
+        {
+          "source": "NPR",
+          "author": "Rachel Waldholz",
+          "date": "2026-11-28",
+          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+          "note": "NPR frames the story specifically around the failure to reach an agreement on fossil fuel language."
+        },
+        {
+          "source": "NPR",
+          "author": "Rachel Waldholz",
+          "date": "2026-11-28",
+          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+        },
+        {
+          "source": "NPR",
+          "author": "Rachel Waldholz",
+          "date": "2026-11-23",
+          "title": "COP31 ends with no deal after negotiators fail to reach an agreement on fossil fuels",
+          "url": "https://www.npr.org/2026/11/23/nx-s1-6050273/cop31-ends-with-no-deal-after-negotiators-fail-to-reach-an-agreement-on-fossil-fuels"
+        }
+      ],
+      "brief": {
+        "what": "COP31 ended without a final deal on the 'Antalya Pacts' due to deep geopolitical divisions and disagreements over fossil fuel terminology and climate finance. While 164 other agenda items were addressed, the failure to secure a central political agreement has prompted questions regarding the future of the COP process.",
+        "who": "Australia and Turkey co-hosted the summit, while delegates from the EU, Russia, and various developing nations clashed over finance and energy policy.",
+        "context": "The summit was intended to be an 'implementation COP,' focusing on executing previous commitments like the 2015 Paris Agreement. However, rising geopolitical tensions and disputes over loan-based climate finance stalled progress.",
+        "why": "Negotiators could not bridge divides on fossil fuel language or reaffirm existing financial pledges, which some delegates attributed to geopolitical friction and 'colonial' distribution of labor in climate finance.",
+        "next": "Unresolved agenda items, including the work programme for cutting emissions, will be deferred to the COP32 summit."
       },
       "numbers": [
         {
-          "figure": "10",
-          "what": "students killed in the explosion"
+          "figure": "1.5C",
+          "what": "global temperature threshold above pre-industrial levels"
         },
         {
-          "figure": "110",
-          "what": "students injured following the explosion"
+          "figure": "$40bn",
+          "what": "previous annual climate finance commitment for developing countries"
         },
         {
-          "figure": "15",
-          "what": "wounded people remaining in hospital"
+          "figure": "164",
+          "what": "additional agenda items discussed during the summit"
+        },
+        {
+          "figure": "60%",
+          "what": "expected growth in renewable energy capacity"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "Who’s who at Cop31: key players at the climate talks",
+          "url": "https://www.theguardian.com/environment/2026/nov/08/cop31-key-players-climate-talks",
+          "source": "The Guardian",
+          "date": "2026-11-08"
         }
       ]
     },
     {
-      "topic": "markets",
+      "topic": "aerospace",
       "importance": 2,
-      "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-      "date": "2026-11-27",
-      "author": "Leda Alvim, Suvashree Ghosh and Mpho Hlakudi",
-      "summary": "Emerging-market stocks achieved their strongest weekly performance since June, driven by a significant resurgence in technology shares.",
+      "title": "Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+      "date": "2026-11-29",
+      "author": "Ian Molyneaux",
+      "summary": "Reports indicate that Iran utilized SpaceX's Starlink satellite technology to facilitate attacks against US forces. Elon Musk reportedly expressed frustration regarding both the unauthorized use of the network and the military's application of Starshield for drone operations.",
       "also": [
         {
-          "source": "New York Post",
-          "author": "Taylor Herzlich",
-          "date": "2026-11-27",
-          "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
-          "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-          "note": "The New York Post focuses specifically on the Nasdaq index rather than the broader emerging-market category."
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-11-29",
+          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+          "note": "Al Jazeera frames the story as a question, casting doubt on the veracity of the claims regarding Iran's use of the technology."
         }
       ],
       "brief": {
-        "what": "Emerging-market stocks recorded their largest weekly gain since June. This recovery was fueled by investors returning to technology shares following a period of market volatility.",
-        "who": "Investors in global markets.",
-        "context": "The gains follow a recent selloff that impacted global markets throughout the week.",
-        "why": "The rebound occurred as investors piled back into technology shares after a recent selloff.",
+        "what": "According to The Washington Post, Iran leveraged SpaceX's Starlink satellite internet to support attacks against US forces following the onset of a Middle East conflict. Elon Musk reportedly reacted with anger toward the unauthorized access and the US military's use of the Starshield platform for one-way attack drones.",
+        "who": "Elon Musk, owner of SpaceX; Pete Hegseth, US Defense Secretary; and the Iranian government.",
+        "context": "Starlink provides internet access in Iran to support anti-government groups, despite the Iranian government's strict control and frequent blackouts of digital communications. The situation echoes previous complications regarding Starlink's deployment in Ukraine, where speed limits have reportedly hindered defense efforts.",
+        "why": "The Washington Post reports that a classified document provided to the US Defense Secretary detailed Iran's use of the technology. The US government stated it is not aware of the specific report regarding these activities.",
         "next": "The article doesn't say."
       }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28",
+      "author": null,
+      "summary": "OpenAI has filed a countersuit against Apple, alleging the tech giant engaged in the theft of trade secrets and anti-competitive practices regarding hardware development. This legal escalation follows Apple's initial lawsuit accusing OpenAI of poaching employees to misappropriate proprietary information.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Reuters",
+          "date": "2026-11-27",
+          "title": "OpenAI accuses Apple of stealing trade secrets in latest filing between warring tech giants",
+          "url": "https://nypost.com/2026/11/27/business/openai-accuses-apple-of-stealing-trade-secrets-in-latest-filing-between-warring-tech-giants/",
+          "note": "New York Post frames the story by emphasizing the 'warring' nature of the tech giants and the ongoing cycle of filings."
+        }
+      ],
+      "brief": {
+        "what": "OpenAI filed a countersuit against Apple in California, alleging that Apple misappropriated confidential information through a former employee and pressured hardware suppliers to avoid working with OpenAI. This follows a July lawsuit where Apple accused OpenAI and two former Apple employees of a pattern of theft regarding proprietary technologies.",
+        "who": "OpenAI, the developer of ChatGPT, and Apple, the manufacturer of the iPhone, are the primary litigants, alongside io Products, a design startup acquired by OpenAI.",
+        "context": "The dispute centers on the development of AI-enabled personal devices, with OpenAI claiming its roadmap threatens Apple's market position. Apple alleges that former employees who joined OpenAI systematically emailed themselves internal data, while OpenAI claims Apple uses iCloud policies to frame departing staff for theft.",
+        "why": "OpenAI claims Apple is attempting to stifle competition in the hardware space, while Apple asserts that OpenAI employees deliberately stole secret information regarding unreleased technologies and products.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$6.5bn",
+          "what": "acquisition price for design startup io Products"
+        }
+      ]
     },
     {
       "topic": "aerospace",
@@ -299,15 +364,15 @@
           "date": "2026-11-26",
           "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
           "url": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-          "note": "The New York Times headline emphasizes the impact on passenger travel and airport operations rather than the specific aircraft type."
+          "note": "The New York Times headline focuses specifically on the resulting flight disruptions rather than the aircraft type."
         }
       ],
       "brief": {
         "what": "A FedEx MD-11 freighter overran Runway 26R at Miami International Airport, forcing the closure of three of the airport's four runways and triggering an FAA ground stop. The incident caused delays lasting into the following day.",
-        "who": "FedEx Express, the operator of the freighter, and the Federal Aviation Administration (FAA), which managed the resulting ground stop and air traffic restrictions.",
-        "context": "This incident follows a series of recent safety events at Miami International Airport, including a fatal freighter overrun in September 2026 and a ground collision between two aircraft in November 2026. The MD-11 fleet had previously been subject to an FAA grounding in 2025.",
+        "who": "The main actors include FedEx Express, which operated the flight, and the Federal Aviation Administration (FAA), which managed the resulting ground stop and air traffic disruptions.",
+        "context": "This incident follows a series of recent safety events at Miami International Airport, including a fatal freighter overrun in September 2026 and a ground collision between two aircraft in November 2026. The MD-11 fleet had previously been subject to an FAA grounding in 2025 following a separate engine-related crash.",
         "why": "The article does not state the specific cause of the overrun, noting only that FedEx is currently coordinating with investigators to determine the circumstances of the event.",
-        "next": "The article doesn't say."
+        "next": "FedEx is coordinating with investigators, and the airport is working to resume normal operations following the disruptions."
       },
       "numbers": [
         {
@@ -315,6 +380,78 @@
           "what": "length of the runway where the overrun occurred"
         }
       ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "date": "2026-11-29",
+      "author": "The Associated Press",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot are negotiating a potential unity government following inconclusive national elections. The proposal includes a rotation arrangement that would allow Eisenkot to serve as prime minister first.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Aaron Boxerman",
+          "date": "2026-11-29",
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "note": "The New York Times frames the story by emphasizing the political pressure Netanyahu is facing to offer his rival a leadership role."
+        }
+      ],
+      "brief": {
+        "what": "Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a national unity government after neither bloc secured the 61-seat majority needed in the 120-member Knesset. Netanyahu has proposed a rotation agreement where Eisenkot would serve as prime minister first.",
+        "who": "Benjamin Netanyahu, the incumbent Prime Minister, and Gadi Eisenkot, the opposition leader tasked by the president to form a government.",
+        "context": "Israel faces political instability following inconclusive elections and deep divisions regarding the inclusion of Arab-led and ultra-Orthodox parties in a coalition. The country is also navigating the aftermath of significant security failures and years of regional conflict.",
+        "why": "The discussions were prompted by the failure of any single bloc to secure a parliamentary majority, with Netanyahu seeking to bridge substantial differences to resolve the political deadlock.",
+        "next": "If no deal is reached by December 6, Eisenkot may request a two-week extension, after which Netanyahu could be given an opportunity to form a government or new elections may be called."
+      },
+      "numbers": [
+        {
+          "figure": "120-member",
+          "what": "total seats in the Israeli Knesset"
+        },
+        {
+          "figure": "61-seat",
+          "what": "majority required to form a government"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "Israel's president tasks opposition leader Eisenkot with forming government",
+          "url": "https://www.bbc.co.uk/news/articles/cmy8367lj5xlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29",
+      "author": null,
+      "summary": "Spain is holding a snap general election as Prime Minister Pedro Sánchez faces a tight race against the conservative People's Party. The outcome could potentially shift the national balance of power if the People's Party forms a coalition with the far-right Vox party.",
+      "also": [
+        {
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-11-29",
+          "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+          "note": "Al Jazeera frames the story by focusing specifically on the Prime Minister's act of voting in the snap election."
+        }
+      ],
+      "brief": {
+        "what": "Millions of Spaniards are voting in a snap general election called eight months early by Prime Minister Pedro Sánchez following the rejection of proposed housing law changes. The incumbent PSOE party is trailing the conservative People's Party, which may require support from the far-right Vox party to secure a parliamentary majority.",
+        "who": "Prime Minister Pedro Sánchez leads the PSOE party, while Alberto Núñez Feijóo leads the conservative People's Party, and Santiago Abascal leads the far-right Vox party.",
+        "context": "The election campaign has been dominated by concerns over affordable housing, the cost of living, and immigration. Sánchez has served as Prime Minister since 2018, though his administration has faced challenges including corruption scandals and railway accidents.",
+        "why": "Sánchez called the election early after parliament rejected his government's planned changes to national housing laws. Opinion polls indicate a narrow lead for the opposition, though Sánchez has expressed confidence in his party's potential for victory.",
+        "next": "Provisional results are expected to emerge approximately one hour after polls close on Sunday, with official results following through the night."
+      }
     },
     {
       "topic": "aerospace",
@@ -336,11 +473,11 @@
         }
       ],
       "brief": {
-        "what": "The FCC has granted SpaceX approval for the Starmind project, which plans to deploy up to one million satellites into low-Earth orbit to process AI data. The company must begin deployment by 2033, reaching 10% capacity by 2035 and 50% by 2038.",
-        "who": "SpaceX, led by Elon Musk, is the primary developer, while the FCC serves as the regulator. Amazon and the American Astronomical Society are key opponents, citing concerns over feasibility and light pollution.",
-        "context": "Terrestrial data centers are facing increasing public opposition due to their high power and water consumption. SpaceX proposes orbital centers as a greener, more scalable alternative to meet the surging demand for AI computing power.",
-        "why": "SpaceX claims orbital data centers are more cost and energy-efficient than terrestrial facilities. The FCC supports the project as a means to bolster American economic leadership in superintelligence, though critics like Amazon label it a lofty ambition rather than a concrete plan.",
-        "next": "SpaceX intends to launch its first Starmind satellite next year."
+        "what": "The FCC has granted SpaceX approval to deploy up to 1 million satellites for its Starmind project, which intends to process AI data in orbit. The company must deploy 10% of the constellation by 2035 and 50% by 2038.",
+        "who": "SpaceX, led by Elon Musk, is the primary developer, while the FCC acts as the regulator. Amazon and the American Astronomical Society are key critics of the project.",
+        "context": "Terrestrial data centers face increasing public opposition due to their high power and water consumption. SpaceX proposes orbital centers as a greener, more scalable alternative to meet rising AI computing demands.",
+        "why": "SpaceX claims orbital data centers are more cost and energy-efficient than terrestrial facilities. FCC Chairman Brendan Carr stated the project supports American economic leadership and technological ingenuity.",
+        "next": "SpaceX plans to launch its first Starmind satellite next year, with full deployment requirements extending through 2038."
       },
       "numbers": [
         {
@@ -349,21 +486,64 @@
         },
         {
           "figure": "10%",
-          "what": "percentage of satellites required to be deployed by November 2035"
+          "what": "required deployment percentage by November 2035"
         },
         {
           "figure": "50%",
-          "what": "percentage of satellites required to be deployed by November 2038"
+          "what": "required deployment percentage by November 2038"
         },
         {
           "figure": "10,000",
-          "what": "number of satellites currently in the Starlink network"
+          "what": "number of satellites in current Starlink network"
         },
         {
           "figure": "500-2,000km",
           "what": "operational altitude range for Starmind satellites"
         }
+      ],
+      "earlier": [
+        {
+          "title": "FCC clears SpaceX to deploy up to 1 million satellites for orbital data centers",
+          "url": "https://www.aerotime.aero/articles/spacex-fcc-1-million-starmind-satellites",
+          "source": "AeroTime",
+          "date": "2026-11-25"
+        }
       ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+      "date": "2026-11-29",
+      "author": "Miguel Macias",
+      "summary": "Spain is holding a highly contested general election that could see the far-right VOX party enter the national government for the first time since 1975. Prime Minister Pedro Sánchez faces a tough challenge from conservative leader Alberto Núñez Feijóo amid widespread public frustration over economic and housing issues.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Carlos Barragán",
+          "date": "2026-11-29",
+          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "note": "The New York Times frames the story by focusing on the potential breakthrough of the far-right."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Jason Horowitz",
+          "date": "2026-11-28",
+          "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+          "note": "The New York Times frames the story by highlighting the potential ousting of Sánchez, emphasizing his status as a left-wing hero abroad."
+        }
+      ],
+      "brief": {
+        "what": "Spanish voters are heading to the polls in a snap election triggered by the failure of the government's emergency housing measures. The incumbent socialist Prime Minister Pedro Sánchez is competing against conservative opposition leader Alberto Núñez Feijóo, with the far-right VOX party potentially acting as a kingmaker.",
+        "who": "Pedro Sánchez is the incumbent Prime Minister and leader of the Spanish socialist party, Alberto Núñez Feijóo leads the conservative Partido Popular, and Santiago Abascal leads the far-right VOX party.",
+        "context": "The election follows a period of political polarization and protests over housing costs, which intensified after a high-profile eviction in Madrid. This is the first time since the end of Spain's dictatorship in 1975 that a far-right party has a realistic chance of joining the national government.",
+        "why": "Sánchez called for snap elections after his emergency housing measures were rejected by congress. Opposition figures and voters cite economic woes and dissatisfaction with Sánchez's eight-year tenure as reasons for seeking a change in leadership.",
+        "next": "Polls close at 8 pm local time, with exit polls and final results expected to be released within hours."
+      }
     },
     {
       "topic": "aerospace",
@@ -373,7 +553,7 @@
       "url": "https://www.aerotime.aero/articles/spacex-fcc-1-million-starmind-satellites",
       "date": "2026-11-25",
       "author": "Stephen Pope",
-      "summary": "The FCC has granted SpaceX conditional approval to deploy a constellation of up to 1 million satellites designed to function as orbital data centers. This network, known as Starmind, aims to address the increasing demand for artificial intelligence computing.",
+      "summary": "The FCC has granted SpaceX conditional approval to deploy a constellation of up to 1 million satellites designed to function as orbital data centers. This network, known as Starmind, aims to address the rising demand for artificial intelligence computing.",
       "also": [
         {
           "source": "Wall Street Journal",
@@ -385,11 +565,11 @@
         }
       ],
       "brief": {
-        "what": "The FCC authorized SpaceX to build Starmind, an orbital data center network, with a mandate to have 100,000 satellites in service by 2035 and 500,000 by 2038. The full deployment of 1 million satellites must be completed by 2040.",
-        "who": "SpaceX is the primary developer, while the FCC serves as the regulatory body granting the conditional license.",
-        "context": "SpaceX applied for the network in early 2026 to support AI computing needs, utilizing laser links for data exchange. The project faced opposition from groups like the American Astronomical Society regarding collision risks and atmospheric impacts, though the FCC opted against a comprehensive environmental review.",
-        "why": "SpaceX sought the network to meet the growing demand for artificial intelligence computing. The FCC denied a waiver regarding satellite disposal methods, requiring SpaceX to provide more information on how it plans to retire the hardware.",
-        "next": "SpaceX must obtain separate launch licensing from the Federal Aviation Administration and comply with specific deployment milestones to maintain its authorization."
+        "what": "The FCC authorized SpaceX to build Starmind, an orbital data center network, with a mandate to have 100,000 satellites operational by 2035 and 500,000 by 2038. The full deployment of 1 million satellites must be completed by 2040.",
+        "who": "SpaceX is the primary operator, while the FCC serves as the regulatory body granting the license.",
+        "context": "SpaceX applied for the network in early 2026 to support AI computing needs. The FCC denied a waiver regarding satellite disposal methods, requiring SpaceX to provide more information on how it will retire the hardware.",
+        "why": "The project was approved to meet the growing demand for artificial intelligence computing, though the FCC declined to conduct a comprehensive environmental review despite concerns from groups like the American Astronomical Society regarding collision risks and atmospheric impact.",
+        "next": "SpaceX must obtain separate launch licensing from the Federal Aviation Administration (FAA) to begin deploying the constellation."
       },
       "numbers": [
         {
@@ -415,14 +595,130 @@
       ]
     },
     {
-      "topic": "markets",
+      "topic": "business",
       "importance": 2,
+      "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
+      "date": "2026-11-28",
+      "author": null,
+      "summary": "President Trump is set to break ground on a major expansion of TSMC's Phoenix semiconductor hub, part of a $265 billion investment initiative. The project is expected to create 21,000 total jobs while addressing supply chain shortages in the AI and automotive sectors.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Fox Business",
+          "date": "2026-11-28",
+          "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
+          "url": "https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/",
+          "note": "The New York Post headline uses the word 'projected' instead of 'expected' to describe the job growth."
+        }
+      ],
+      "brief": {
+        "what": "President Trump will visit Phoenix to launch the fifth phase of TSMC's semiconductor manufacturing complex. The expansion is part of a broader $265 billion investment plan aimed at bolstering domestic chip production, with the administration projecting the creation of 10,000 direct and 11,000 indirect jobs.",
+        "who": "President Donald Trump, TSMC, and Nvidia CEO Jensen Huang are the primary figures involved in the expansion and related policy discussions.",
+        "context": "The project builds upon previous investments, including those supported by the CHIPS and Science Act, to address AI-driven shortages in tech and automotive supply chains.",
+        "why": "The expansion is intended to boost U.S. chipmaking capabilities and secure domestic supply chains, according to the White House and Arizona Governor Katie Hobbs.",
+        "next": "The administration anticipates the build-out will employ 40,000 construction and trade workers over the next four years."
+      },
+      "numbers": [
+        {
+          "figure": "$265 billion",
+          "what": "total investment in U.S. chipmaking capacity"
+        },
+        {
+          "figure": "21,000",
+          "what": "total direct and indirect jobs generated"
+        },
+        {
+          "figure": "40,000",
+          "what": "unique advanced technology construction and trade workers"
+        },
+        {
+          "figure": "12,000 to 15,000",
+          "what": "construction workers employed for the south campus"
+        },
+        {
+          "figure": "$40 billion",
+          "what": "tripled investment amount following CHIPS Act passage"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 1,
+      "title": "How Flight-School Mechanics Exposed an Aviation Safety Flaw",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/articles/how-flight-school-mechanics-exposed-an-aviation-safety-flaw-ff170f36?mod=pls_whats_news_us_business_f",
+      "date": "2026-11-29",
+      "author": "Emma Tucker",
+      "summary": "Russian asset seizures are increasingly impacting Kremlin loyalists, while American companies face growing challenges regarding legal immigration.",
+      "also": [],
+      "brief": {
+        "what": "Russian authorities are expanding asset seizures to include Kremlin loyalists, while U.S. businesses report difficulties navigating the current legal immigration landscape.",
+        "who": "Russian state authorities and American companies.",
+        "context": "The report highlights a shift in domestic Russian policy regarding property and assets, alongside ongoing labor and regulatory pressures within the United States.",
+        "why": "The article does not specify the underlying reasons for these developments.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years",
+      "date": "2026-11-28",
+      "author": null,
+      "summary": "The Office of the Comptroller of the Currency has shut down Indiana-based United Fidelity Bank, marking the largest bank failure in three years. First Citizens Bank has acquired the failed institution's assets and deposits.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Reuters",
+          "date": "2026-11-28",
+          "title": "Feds shut down United Fidelity Bank in $6B failure, largest in 2 years, First Citizens buys assets",
+          "url": "https://nypost.com/2026/11/28/business/united-fidelity-bank-shut-in-biggest-us-bank-failure-in-2-years-first-citizens-buys-assets/",
+          "note": "The New York Post headline specifies the bank name and notes the failure is the largest in two years rather than three."
+        }
+      ],
+      "brief": {
+        "what": "Regulators closed United Fidelity Bank due to its unsafe financial condition, resulting in the largest bank failure in three years. First Citizens Bank & Trust Company acquired the failed bank's $5.9 billion in assets and $5.4 billion in deposits, with all 22 branches set to reopen under the First Citizens brand.",
+        "who": "The Office of the Comptroller of the Currency (OCC) acted as the regulator, while the Federal Deposit Insurance Corporation (FDIC) managed the resolution and First Citizens Bank served as the acquiring institution.",
+        "context": "This event follows a period of banking instability in the U.S., notably the 2023 collapses of Silicon Valley Bank, Signature Bank, and First Republic Bank.",
+        "why": "The OCC stated the bank was in an 'unsafe or unsound condition' and likely unable to meet its financial obligations or depositor demands.",
+        "next": "United Fidelity depositors will automatically become First Citizens customers and retain their funds and insurance coverage."
+      },
+      "numbers": [
+        {
+          "figure": "$5.9 billion",
+          "what": "total assets held by United Fidelity Bank"
+        },
+        {
+          "figure": "$5.4 billion",
+          "what": "total deposits held by United Fidelity Bank"
+        },
+        {
+          "figure": "$2.6 billion",
+          "what": "purchase price paid by First Citizens Bank"
+        },
+        {
+          "figure": "$1.83 billion",
+          "what": "estimated cost to the FDIC for failure"
+        },
+        {
+          "figure": "22 branches",
+          "what": "number of United Fidelity locations acquired"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
       "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
       "source": "The Economist",
       "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
       "date": "2026-11-25",
       "author": null,
-      "summary": "Nvidia CEO Jensen Huang's return to the spotlight has failed to alleviate significant anxiety among investors regarding the sustainability of the AI boom.",
+      "summary": "Nvidia CEO Jensen Huang's return to the spotlight has failed to alleviate significant market anxiety regarding the sustainability of the artificial intelligence boom.",
       "also": [
         {
           "source": "Wall Street Journal",
@@ -430,7 +726,7 @@
           "date": "2026-11-24",
           "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?",
           "url": "https://www.wsj.com/business/after-jensen-huangs-return-where-does-corporate-governance-go-8849b43c?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal frames the story around the implications for corporate governance, whereas The Telegraph focuses on the positive market reaction to Huang's return."
+          "note": "The Wall Street Journal frames the story as a question regarding the future of corporate governance, whereas The Telegraph focuses on the immediate positive market reaction to Huang's return."
         },
         {
           "source": "The Telegraph",
@@ -442,10 +738,10 @@
       ],
       "kind": "analysis",
       "brief": {
-        "what": "Jensen Huang has returned to the public eye, yet his presence has not calmed the prevailing terror currently felt on Wall Street.",
-        "who": "Jensen Huang, the CEO of Nvidia, is the central figure whose market influence is being scrutinized.",
-        "context": "The technology sector is currently experiencing a period of intense volatility and uncertainty surrounding the long-term prospects of artificial intelligence investments.",
-        "why": "The article suggests that market participants remain deeply unsettled, implying that Huang's leadership and the broader AI rally are facing skepticism despite his high profile.",
+        "what": "The return of Jensen Huang to the public eye has not succeeded in calming the fears currently gripping Wall Street.",
+        "who": "Jensen Huang, the CEO of Nvidia, is the central figure whose presence is being scrutinized by market participants.",
+        "context": "The technology sector is currently navigating intense volatility surrounding the long-term viability of the artificial intelligence industry.",
+        "why": "According to the report, market participants remain terrified despite Huang's return, suggesting that investor confidence in the AI boom remains fragile.",
         "next": "The article doesn't say."
       },
       "earlier": [
@@ -458,63 +754,38 @@
       ]
     },
     {
-      "topic": "world",
-      "importance": 2,
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "A UN-backed tribunal has rejected Argentina's attempt to halt the Sea Lion oil exploration project near the Falkland Islands. The court ruled it lacked jurisdiction to decide on the underlying sovereignty dispute.",
-      "also": [
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-11-28",
-          "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-          "note": "Al Jazeera frames the story by specifically highlighting the court's rejection of Argentina's request to stop UK activity."
-        }
-      ],
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
+      "date": "2026-11-29",
+      "author": "Benjamin Katz",
+      "summary": "A design flaw identified by an Auburn University team is causing power loss in approximately 8,000 aircraft globally. The issue, linked to a substance referred to as blue goo, has prompted investigations into flight safety.",
+      "also": [],
       "brief": {
-        "what": "An international tribunal rejected Argentina's bid to stop the Sea Lion oil project, ruling it was not the appropriate venue to address sovereignty claims. The project, involving 1.7 billion barrels of oil, is expected to proceed with extraction starting within two years.",
-        "who": "The International Tribunal for the Law of the Sea served as the arbiter, while the Argentinian government challenged the UK-backed project involving Rockhopper Exploration and Navitas Petroleum.",
-        "context": "The ruling follows a long-standing territorial dispute over the Falkland Islands, which resulted in a 74-day war in 1982. The UK maintains that the islanders have the right to self-determination, a position supported by a 2013 referendum.",
-        "why": "Argentina argued the project violated international sea laws regarding resource exploitation in disputed areas, while the UK contended the court lacked jurisdiction and that halting the project would cause significant economic harm to the islands.",
-        "next": "Rockhopper Exploration and Navitas Petroleum are scheduled to begin extraction within two years, while Argentina has threatened sanctions against individuals involved in the venture."
+        "what": "A design flaw has been identified that causes power loss in midair for approximately 8,000 aircraft worldwide. The problem is associated with a substance described as blue goo.",
+        "who": "A small team from Auburn University is credited with helping to expose the design flaw.",
+        "context": "The issue involves a specific technical defect that impacts the operational reliability of light aircraft, posing a potential safety risk during flight.",
+        "why": "The article attributes the discovery of the flaw to the investigative efforts of the Auburn team.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "1.7 billion barrels",
-          "what": "estimated oil capacity of the Sea Lion oilfield"
-        },
-        {
-          "figure": "18-3",
-          "what": "the voting result of the tribunal decision"
-        },
-        {
-          "figure": "99.8%",
-          "what": "percentage of islanders voting to remain a British territory"
-        },
-        {
-          "figure": "130 miles",
-          "what": "distance of the oilfield from the Falkland Islands"
-        },
-        {
-          "figure": "3,500",
-          "what": "approximate number of inhabitants on the islands"
+          "figure": "8,000",
+          "what": "aircraft worldwide affected by design flaw"
         }
       ]
     },
     {
       "topic": "markets",
-      "importance": 2,
+      "importance": 1,
       "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
       "date": "2026-11-26",
       "author": "Rebecca Bailey and agencies",
-      "summary": "The Trump administration has proposed new tariffs on 14 major trading partners, including China and the EU, citing concerns over market-distorting practices. China and Brazil have signaled potential retaliatory measures in response to the announcement.",
+      "summary": "The Trump administration has proposed new tariffs on 14 major trading partners, including China and the EU, citing concerns over market-distorting practices. China and Brazil have signaled potential retaliation, while the US government maintains the measures are necessary to protect its manufacturing base.",
       "also": [
         {
           "source": "Fox Business",
@@ -522,14 +793,14 @@
           "date": "2026-11-25",
           "title": "Trump admin to raise tariffs on China, EU, other trading partners",
           "url": "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners",
-          "note": "Fox Business frames the story by highlighting the breadth of the tariff expansion across multiple global trading partners."
+          "note": "Fox Business frames the story by emphasizing the breadth of the tariff expansion across multiple trading partners including the EU."
         }
       ],
       "brief": {
-        "what": "The US administration announced new tariffs on 14 trading partners, with China facing a potential 45% total rate and Brazil facing a 10% levy on aircraft. The administration claims these measures address unfair trade practices and global overcapacity.",
-        "who": "The Trump administration, led by US Trade Representative Jamieson Greer, is the primary actor, facing opposition from governments in China, Brazil, and the EU.",
-        "context": "The US is utilizing trade laws to target countries it accuses of discriminatory practices, while trading partners argue these unilateral actions violate existing agreements and ignore the complexity of global supply chains.",
-        "why": "The administration claims these tariffs are necessary to protect the US manufacturing base from market-distorting practices, while affected nations view the move as political manipulation.",
+        "what": "The Trump administration announced new tariff proposals targeting 14 trading partners, including China, the EU, and Brazil. China faces a potential 45% total tariff rate, while Brazil specifically highlighted the impact of a new 10% tariff on aircraft.",
+        "who": "The Trump administration is the primary actor, with US Trade Representative Jamieson Greer justifying the tariffs as a response to market-distorting practices. China, Brazil, and the EU are the main international entities opposing the move.",
+        "context": "The US is utilizing trade laws to address what it describes as unreasonable or discriminatory trade practices that erode its manufacturing base. These proposals follow previous trade deals and ongoing negotiations with various nations.",
+        "why": "The administration claims these measures are necessary to counter global overcapacity and unfair trade advantages. Conversely, affected nations like China and Brazil reject these allegations, labeling the tariffs as political manipulation or unacceptable threats.",
         "next": "The administration will hold a hearing on 25 January, with final duties expected to take effect in February or March."
       },
       "numbers": [
@@ -556,283 +827,114 @@
       ]
     },
     {
-      "topic": "world",
-      "importance": 2,
-      "title": "DWP takes services offline after cyber incident",
-      "source": "City AM",
-      "url": "https://www.cityam.com/dwp-takes-services-offline-after-cyber-incident/",
-      "date": "2026-11-27",
-      "author": "Saskia Koopman",
-      "summary": "The Department for Work and Pensions (DWP) has taken some of its online services offline after detecting a cyber incident, leaving some benefit claimants unable to access their accounts. The government confirmed on Friday morning that it had shut down some services as a precaution, with Universal Credit claimants…",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-11-27",
-          "title": "UK Department for Work and Pensions hit by cyber incident",
-          "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "topic": "culture",
-      "importance": 2,
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-      "date": "2026-11-27",
-      "author": "The Associated Press",
-      "summary": "French actor Gérard Depardieu has been ordered to stand trial for rape and sexual assault charges dating back to 2018. This development follows his recent decision to drop an appeal against a separate conviction for sexual misconduct on a film set.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Catherine Porter",
-          "date": "2026-11-26",
-          "title": "Gérard Depardieu Is Ordered to Stand Trial Over Rape Accusation",
-          "url": "https://www.nytimes.com/2026/11/26/world/europe/france-depardieu-rape-trial.html",
-          "note": "The New York Times headline focuses specifically on the court order regarding the rape accusation rather than the broader context of his recent legal history."
-        }
-      ],
-      "brief": {
-        "what": "The Paris Court of Appeal has ordered actor Gérard Depardieu to face trial for the alleged rape and sexual assault of an actress in 2018. This ruling follows his recent acceptance of an 18-month suspended prison sentence for separate sexual assault convictions involving two women on a 2021 film set.",
-        "who": "Gérard Depardieu is the defendant, while Charlotte Arnould is the actress who accused him of rape in 2018.",
-        "context": "The case is a focal point in France's broader societal debate regarding sexual violence and the #MeToo movement, which has faced significant resistance within the country's arts community.",
-        "why": "The court's decision upholds a portion of an investigating judge's August 2025 ruling to send the case to trial, despite Depardieu's lawyer stating that he disputes the decision.",
-        "next": "It remains unclear if Depardieu will challenge the ruling before France's highest court for civil and criminal cases."
-      },
-      "numbers": [
-        {
-          "figure": "18-month",
-          "what": "duration of a suspended prison sentence"
-        },
-        {
-          "figure": "22",
-          "what": "age of the accuser in 2018"
-        }
-      ]
-    },
-    {
-      "topic": "business",
+      "topic": "markets",
       "importance": 1,
-      "title": "Opinion | Nvidia and Trump’s State Capitalism",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c?mod=pls_whats_news_us_business_f",
-      "date": "2026-11-23",
-      "author": "The Editorial Board",
-      "summary": "The article argues that reinstating Jensen Huang as CEO of Nvidia carries significant political and national security risks.",
-      "also": [
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-11-27",
-          "title": "Trump doubles down on support for Nvidia CEO amid national security concerns",
-          "url": "https://www.foxbusiness.com/politics/trump-doubles-down-support-nvidia-ceo-amid-national-security-concerns",
-          "note": "Fox Business frames the story by highlighting Trump's support for the CEO in the context of national security concerns."
-        }
-      ],
-      "kind": "opinion",
+      "title": "Busiest Weekend For Holiday Shopping",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+      "date": "2026-11-28",
+      "author": null,
+      "summary": "Walmart's Chief Merchant joined Bloomberg hosts to discuss the busiest weekend for holiday shopping. The segment provided context on current retail trends during the peak season.",
+      "also": [],
       "brief": {
-        "what": "The author contends that the leadership of Jensen Huang at Nvidia presents substantial national security and political challenges.",
-        "who": "Jensen Huang is the CEO of Nvidia, while the article frames his position within the context of state capitalism and political scrutiny.",
-        "context": "The piece addresses the intersection of corporate leadership in the technology sector and broader national security concerns.",
-        "why": "The author claims that restoring Huang to his role will result in major national security and political costs.",
+        "what": "Walmart Chief Merchant Julie Barber appeared on Bloomberg to discuss the peak holiday shopping weekend. The discussion focused on retail activity and market headlines.",
+        "who": "Julie Barber, the Chief Merchant at Walmart, and Bloomberg hosts David Gura, Christina Ruffini, and Lisa Mateo.",
+        "context": "The segment is part of a weekend news program that covers major headlines and market developments from New York.",
+        "why": "The appearance was intended to provide clarity and context regarding the busiest period for holiday retail shopping.",
         "next": "The article doesn't say."
       }
     },
     {
-      "topic": "markets",
+      "topic": "aerospace",
       "importance": 1,
-      "title": "Americans Have More Riding on the Stock Market Than Ever",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=pls_whats_news_us_business_f",
+      "title": "Travel Demand Holds Despite Higher Prices",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
       "date": "2026-11-28",
-      "author": "Emma Tucker",
-      "summary": "American household exposure to the stock market has reached record levels. Meanwhile, a significant family dispute impacts the Houston Texans NFL franchise and China's secondhand luxury market continues to expand.",
+      "author": null,
+      "summary": "Travelers entering 2027 face increased costs for airfare and hotels as robust demand continues to drive the sector. Strong interest in cruises and shifting travel patterns are currently influencing theme park performance.",
       "also": [],
       "brief": {
-        "what": "American household investment in the stock market has hit an all-time high. Concurrently, a major family feud is affecting the Houston Texans, and China is experiencing a $4 billion surge in the secondhand luxury goods sector.",
-        "who": "American households, the owners of the Houston Texans NFL team, and participants in the Chinese luxury resale market.",
-        "context": "The report highlights shifting financial behaviors among American investors alongside specific developments in professional sports management and international retail trends.",
-        "why": "The article presents these developments as distinct current events spanning financial, sports, and retail landscapes.",
+        "what": "Travelers are encountering higher airfares and hotel rates as they head into 2027. Strong demand is currently bolstering the cruise industry, while evolving travel patterns are creating pressure on theme parks.",
+        "who": "Jody Lurie, a senior credit analyst at Bloomberg Intelligence, and Katie Mastro, an aviation and travel correspondent at Flighty, discussed these trends on Bloomberg This Weekend.",
+        "context": "The travel industry is navigating a period of elevated pricing and changing consumer behaviors that impact various segments of the tourism and aviation market.",
+        "why": "According to the report, the price increases and sector-specific pressures are driven by strong demand and shifting travel patterns.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/retail/energy-drinks-women-f940e6a7?mod=pls_whats_news_us_business_f",
+      "date": "2026-11-29",
+      "author": "Adam Chandler",
+      "summary": "Energy drink brands are experiencing significant growth by rebranding caffeine-loaded beverages as wellness products to attract female consumers. This shift has unlocked a substantial untapped market segment within the industry.",
+      "also": [],
+      "brief": {
+        "what": "Energy drink companies are successfully capturing a new demographic by positioning their caffeine-loaded products as wellness-focused beverages. This strategy has tapped into a $4 billion market opportunity among female consumers.",
+        "who": "Energy drink manufacturers and female consumers.",
+        "context": "The beverage industry is evolving its marketing strategies to broaden the appeal of energy drinks beyond traditional demographics.",
+        "why": "The growth is driven by the strategic rebranding of caffeine-loaded beverages as wellness products, which has resonated with a growing share of female consumers.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
           "figure": "$4 billion",
-          "what": "value of China's secondhand luxury boom"
+          "what": "value of the untapped market in women"
         }
       ]
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
+      "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-      "date": "2026-11-28",
-      "author": "Sidhartha Shukla",
-      "summary": "India's market regulator is considering the creation of a specialized trading platform to regulate the grey market for pre-IPO shares. This initiative aims to bring oversight to the informal trading of stocks before companies go public.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "date": "2026-11-29",
+      "author": "Haram Lim and Soo-Hyang Choi",
+      "summary": "South Korean President Lee Jae Myung is advocating for government intervention to address market volatility as financial institutions consider expanding a stock rescue fund.",
       "also": [],
       "brief": {
-        "what": "The Securities and Exchange Board of India (SEBI) is evaluating the implementation of a formal exchange platform for shares of companies preparing for initial public offerings.",
-        "who": "The Securities and Exchange Board of India (SEBI) is the primary regulator responsible for this initiative.",
-        "context": "Currently, shares of companies nearing an IPO are often traded in an informal, unregulated environment known as the grey market.",
-        "why": "SEBI is weighing this platform as part of its efforts to rein in the grey market for pre-IPO shares.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "culture",
-      "importance": 1,
-      "title": "48 Hours in Tokyo With an Airline Pilot",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
-      "date": "2026-11-27",
-      "author": "Mark Vanhoenacker and Noriko Hayashi",
-      "summary": "A Boeing 787 pilot shares a personal itinerary of favorite spots in Tokyo during a 48-hour layover. The guide highlights local dining, cultural museums, and quiet shrines.",
-      "also": [],
-      "brief": {
-        "what": "A Boeing 787 pilot provides a personal travel guide for a 48-hour stay in Tokyo, focusing on leisure activities. The itinerary includes visits to local restaurants, a Snoopy museum, and a tranquil shrine.",
-        "who": "A Boeing 787 pilot serves as the primary subject and guide for the travel feature.",
-        "context": "Airline pilots often have limited time in international cities during layovers, necessitating efficient and curated travel experiences.",
-        "why": "The article aims to offer readers a glimpse into the personal interests and preferred leisure activities of an airline pilot while off-duty in Tokyo.",
+        "what": "President Lee Jae Myung has signaled support for measures to stabilize the South Korean market amid reports that financial firms are discussing nearly doubling the national stock rescue fund to 20 trillion won ($15 billion).",
+        "who": "South Korean President Lee Jae Myung and unnamed financial firms are the primary actors involved in the potential market intervention.",
+        "context": "The move comes as authorities look to address abnormal market volatility that has prompted discussions regarding the adequacy of existing financial safety nets.",
+        "why": "President Lee stated that there is a need to respond to abnormal market volatility, prompting financial firms to consider increasing the rescue fund's capacity.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "787",
-          "what": "model of Boeing aircraft flown by pilot"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "48 Hours in Tokyo With an Airline Pilot",
-          "url": "https://www.nytimes.com/2026/11/27/travel/48-hours-in-tokyo-with-an-airline-pilot.html",
-          "source": "The New York Times",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "date": "2026-11-28",
-      "author": "Jane Margolies",
-      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the market tightens, A.I. companies have had to get creative for real estate.",
-      "also": []
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-      "date": "2026-11-27",
-      "author": "Novaspace",
-      "summary": "Global government spending on space defense reached $71.8 billion in 2025 as nations prioritize military capabilities in orbit. The sector is increasingly defined by a shift toward hybrid sovereign-commercial architectures to ensure operational resilience.",
-      "also": [],
-      "brief": {
-        "what": "Global government investment in space defense and security totaled $71.8 billion in 2025, with $33.6 billion of that amount contracted to private industry. Spending is highly concentrated, as the United States, China, Russia, Japan, and France account for 90% of total expenditures.",
-        "who": "Novaspace, a consulting firm, authored the report, while Rachel Hughes, a Senior Consultant at the firm, provided analysis on the strategic shift toward contested space environments.",
-        "context": "Space is increasingly viewed by governments as an operationally contested military domain rather than just a support system for terrestrial operations. This has led to a rise in hybrid sovereign-commercial architectures, where governments integrate commercial innovation with national capabilities to improve speed and resilience.",
-        "why": "According to Rachel Hughes, investments are accelerating because future military advantage depends on maintaining freedom of action in space, necessitating capabilities in areas like Secure SatCom, Counterspace, and Intelligence, Surveillance and Reconnaissance.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$71.8 billion",
-          "what": "total global government investment in space defense and security"
+          "figure": "20 trillion won",
+          "what": "proposed size of the stock rescue fund"
         },
         {
-          "figure": "$33.6 billion",
-          "what": "amount of global space defense spending contracted to industry"
-        },
-        {
-          "figure": "90%",
-          "what": "share of global space defense expenditure held by five nations"
-        },
-        {
-          "figure": "49",
-          "what": "number of countries investing at least $10 million in space defense"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating unit after failing to secure financing amid soaring jet fuel costs. The collapse follows a broader industry trend of airline distress caused by supply chain disruptions from the US-Israel war on Iran.",
-      "also": [],
-      "brief": {
-        "what": "Norse Atlantic Airways filed for bankruptcy for its Norwegian operating unit after failing to secure short-term liquidity. The airline grounded its fleet and faced lease terminations for its Boeing 787 aircraft following a period of financial instability.",
-        "who": "Norse Atlantic Airways, led by CEO Eivind Roald, is the primary actor, with aviation analyst John Strickland providing industry context.",
-        "context": "The aviation sector is facing severe pressure due to the US-Israel war on Iran, which has disrupted oil exports through the Strait of Hormuz and caused jet fuel prices to spike. Many carriers, including Spirit Airlines and airBaltic, have faced bankruptcy or restructuring as fuel costs now account for a significantly larger portion of operating expenses.",
-        "why": "CEO Eivind Roald stated the company could not absorb the extra fuel costs, noting that the airline lacked fuel hedging protections. Analyst John Strickland added that the carrier faced stiff competition and was unable to secure necessary funding to satisfy aircraft lessors.",
-        "next": "The parent company, Norse Atlantic ASA, and its UK subsidiary are still attempting to find a solution for the remaining parts of the business."
-      },
-      "numbers": [
-        {
-          "figure": "85 percent",
-          "what": "decline in Norse Atlantic share price"
-        },
-        {
-          "figure": "$50m",
-          "what": "cost savings target from job and flight cuts"
-        },
-        {
-          "figure": "31.4 percent",
-          "what": "share of operating costs attributed to fuel"
-        },
-        {
-          "figure": "$350bn",
-          "what": "projected global airline industry fuel bill"
-        },
-        {
-          "figure": "23.4 percent",
-          "what": "increase in US airfares in August"
+          "figure": "$15 billion",
+          "what": "dollar equivalent of the rescue fund"
         }
       ]
     },
     {
       "topic": "world",
       "importance": 1,
-      "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
+      "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-      "date": "2026-11-28",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+      "date": "2026-11-29",
       "author": null,
-      "summary": "Peruvian authorities intercepted two Chinese nationals attempting to smuggle 677 wildlife specimens through Lima's international airport. The seized haul, which included tarantulas, scorpions, and centipedes, is valued at $100,000.",
+      "summary": "Ahmed al-Ahmed has been awarded Australia’s highest civilian bravery honor for disarming a gunman during a mass shooting at Bondi Beach. The incident, which resulted in 15 deaths, has led to significant legislative changes regarding gun control in the country.",
       "also": [],
       "brief": {
-        "what": "Peruvian officials stopped two Chinese nationals at Lima’s international airport for attempting to smuggle 677 wildlife specimens into China. The confiscated items included hundreds of tarantulas, scorpions, and centipedes with an estimated value of $100,000.",
-        "who": "Peruvian authorities, who intercepted the suspects, and two Chinese nationals, who were attempting to transport the wildlife.",
-        "context": "The incident occurred at an international airport in Peru, involving the illegal transport of protected or restricted wildlife species.",
-        "why": "The individuals were attempting to smuggle the specimens out of the country in their luggage.",
+        "what": "Ahmed al-Ahmed received the Cross of Valour, Australia's highest civilian bravery award, for disarming a gunman during a mass shooting that killed 15 people at a Jewish celebration. Three other individuals were also honored posthumously for their actions during the event.",
+        "who": "Ahmed al-Ahmed is the primary recipient of the award, while Governor-General Sam Mostyn presented the honors.",
+        "context": "The attack occurred on December 14 at Bondi Beach, involving two gunmen. The tragedy prompted the Australian government to implement new laws, including a national gun buyback program, stricter background checks for firearm licenses, and measures to address hate crimes.",
+        "why": "The award was granted because al-Ahmed displayed conspicuous courage in extreme peril by seizing a rifle from an attacker, an action authorities credited with saving several lives.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "677",
-          "what": "wildlife specimens intercepted in luggage"
-        },
-        {
-          "figure": "$100,000",
-          "what": "estimated value of the smuggled haul"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "More Than 3,000 Tarantulas Found in Smugglers’ Socks at Peru Airport",
-          "url": "https://www.nytimes.com/2026/11/08/world/americas/tarantulas-spiders-airport-peru.html",
-          "source": "The New York Times",
-          "date": "2026-11-08"
+          "figure": "15 people",
+          "what": "number of people killed in the attack"
         }
       ]
     },
@@ -844,39 +946,90 @@
       "url": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html",
       "date": "2026-11-27",
       "author": "James Paton",
-      "summary": "Investors experienced significant market volatility throughout a shortened week of trading sessions. The period was characterized by wild swings in stock performance.",
+      "summary": "Investors experienced a period of significant volatility during a shortened week of trading sessions. Markets concluded the week with a rally despite the preceding fluctuations.",
       "also": [],
       "brief": {
-        "what": "Financial markets experienced a period of high volatility during a holiday-shortened trading week. Despite the instability, stocks rallied by the end of the sessions.",
-        "who": "Investors are the primary actors navigating these market fluctuations.",
-        "context": "The market activity occurred within a series of trading sessions that were abbreviated due to a holiday.",
-        "why": "The article attributes the market behavior to a series of eventful trading sessions that caused volatility to buffet investors.",
+        "what": "Financial markets experienced a rally to close out a week characterized by significant volatility. This activity occurred during a series of trading sessions that were shortened due to a holiday.",
+        "who": "Investors are the primary actors navigating the market fluctuations.",
+        "context": "The market environment has been defined by wild swings and an eventful, holiday-shortened schedule.",
+        "why": "The article attributes the market movement to volatility that has buffeted investors throughout the week.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Directors’ Deals: M&S chief offloads shares after they hit multiyear peak",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
+      "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/fox-news-politics/mamdani-targets-amazon-black-friday-150k-customers-push-back-against-delivery-crackdown",
       "date": "2026-11-27",
       "author": null,
-      "summary": "Marks & Spencer's chief executive has sold £4 million worth of shares following the company's positive interim financial results. The transaction occurred as the retailer's stock reached a multiyear peak.",
-      "also": [],
+      "summary": "New York City Mayor Zohran Mamdani is pushing for the Delivery Protection Act, which would impose new licensing and employment mandates on delivery companies. Amazon warns the legislation will increase consumer costs and threaten thousands of local jobs.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Hannah Fierick",
+          "date": "2026-11-27",
+          "title": "Mamdani and Amazon trade barbs on Black Friday over contentious delivery worker bill",
+          "url": "https://nypost.com/2026/11/27/us-news/mamdani-and-amazon-trade-barbs-on-black-friday-over-contentious-delivery-worker-bill/",
+          "note": "The New York Post headline focuses on the interpersonal conflict and 'barbs' traded between the Mayor and Amazon."
+        }
+      ],
       "brief": {
-        "what": "The chief executive of Marks & Spencer offloaded £4 million in company shares after the stock price climbed to a multiyear high. This sale was executed in the wake of encouraging interim results for the retailer.",
-        "who": "The chief executive of Marks & Spencer is the primary actor involved in the share divestment.",
-        "context": "The transaction follows a period of strong performance for the company, as evidenced by its recent interim financial reporting.",
-        "why": "The sale occurred after the company's share price reached a multiyear peak following positive interim results.",
-        "next": "The article doesn't say."
+        "what": "Mayor Zohran Mamdani is advocating for the Delivery Protection Act, a bill that would require delivery companies to obtain city licenses and directly employ workers. Amazon claims the bill would force them to end partnerships with over 30 small businesses and increase costs for residents by up to $5 per order.",
+        "who": "Mayor Zohran Mamdani, City Councilmember Tiffany Cabán, and Amazon are the primary actors, with the International Brotherhood of Teamsters supporting the legislation.",
+        "context": "The bill aims to regulate delivery operations in New York City by mandating specific employment standards and training requirements. Amazon currently utilizes a network of independent delivery partners and the Amazon Flex program to manage its logistics.",
+        "why": "Mamdani argues the bill is necessary to improve worker and pedestrian safety and protect labor rights. Amazon contends the bill is a threat to small businesses and will negatively impact consumer prices and delivery reliability.",
+        "next": "The legislation remains under discussion with City Council members, while Amazon continues to lobby against the bill's current language."
       },
       "numbers": [
         {
-          "figure": "£4mn",
-          "what": "value of shares sold by chief executive"
+          "figure": "150,000",
+          "what": "Amazon customers who emailed City Council members"
+        },
+        {
+          "figure": "$409 and $664",
+          "what": "estimated annual consumer cost increases"
+        },
+        {
+          "figure": "$5",
+          "what": "potential price increase per order"
+        },
+        {
+          "figure": "5,000-plus",
+          "what": "New Yorkers employed by small delivery businesses"
+        },
+        {
+          "figure": "35.7%",
+          "what": "improvement in serious crash rate"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "Amazon Urges NYC Customers to Oppose Mamdani-Backed Delivery Bill",
+          "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-11-20"
         }
       ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+      "date": "2026-11-29",
+      "author": "Justin Scheck, Lynsey Addario, Arlette Bashizi, Adam Ferguson and Federico Rios",
+      "summary": "Record-breaking demand for gold has spurred a surge in illegal mining operations. These unregulated sites are increasingly serving as breeding grounds for dangerous disease outbreaks.",
+      "also": [],
+      "brief": {
+        "what": "Illegal mining activity has expanded significantly to satisfy record-breaking global demand for gold. These mining sites have subsequently become incubators for some of the world's deadliest diseases.",
+        "who": "Illegal miners are the primary actors driving the expansion of these unregulated operations.",
+        "context": "The global market for gold has reached record price levels, incentivizing the growth of illicit mining practices.",
+        "why": "The article states that illegal mining has boomed specifically to meet the record-breaking demand for the precious metal.",
+        "next": "The article doesn't say."
+      }
     },
     {
       "topic": "markets",
@@ -886,13 +1039,13 @@
       "url": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693?mod=pls_whats_news_us_business_f",
       "date": "2026-11-27",
       "author": "Adam Whittaker",
-      "summary": "Thales has announced plans to acquire a majority stake in laser-technology firm Lumibird, causing the latter's share price to rise. The deal involves purchasing a 51.6% interest from the company's chief executive officer.",
+      "summary": "Thales has announced plans to acquire a majority stake in laser-technology firm Lumibird, causing the company's share price to rise.",
       "also": [],
       "brief": {
-        "what": "Thales is set to acquire a 51.6% stake in Lumibird, a laser-technology company, in a deal valued at $483 million. Following the announcement, Lumibird shares experienced a significant surge.",
-        "who": "Thales is the acquiring entity, while Marc Le Flohic, the chief executive officer and majority shareholder of Lumibird, is the seller of the stake.",
-        "context": "The transaction involves a change in control for the laser-technology company, moving a majority interest from its current CEO to the aerospace and defense firm Thales.",
-        "why": "The deal was initiated by Thales as part of its strategy to target a majority stake in the laser-technology company.",
+        "what": "Thales intends to purchase a 51.6% stake in Lumibird, a laser-technology company, in a deal valued at $483 million. Following the announcement, shares in Lumibird experienced a surge in value.",
+        "who": "Thales is the acquiring company, while Marc Le Flohic, the chief executive officer and majority shareholder of Lumibird, is the seller.",
+        "context": "The transaction involves a significant shift in ownership for the laser-technology provider, moving control to the aerospace and defense group Thales.",
+        "why": "The deal was initiated as Thales targets a majority stake in the laser-technology company held by its chief executive officer.",
         "next": "The article doesn't say."
       },
       "numbers": [
@@ -907,170 +1060,99 @@
       ]
     },
     {
-      "topic": "markets",
+      "topic": "business",
       "importance": 1,
-      "title": "Treasuries Drop as Stock Rise Saps Demand for Haven Bonds",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/treasuries-retreat-as-gains-in-equities-sap-demand-for-havens",
-      "date": "2026-11-27",
-      "author": "Elizabeth Stanton and Liau Y-Sing",
-      "summary": "US Treasuries declined as investors shifted capital toward equities following the Thanksgiving holiday. The rise in stock prices reduced the appeal of haven assets.",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "date": "2026-11-29",
+      "author": null,
+      "summary": "US law firms are delaying private equity deals as investors demand clarity on how artificial intelligence will impact billing practices. Clients are seeking assurances that firms will adapt their operational models to incorporate the new technology.",
       "also": [],
       "brief": {
-        "what": "US Treasuries experienced a price drop as markets resumed trading after the Thanksgiving holiday. This decline occurred alongside gains in the equity markets, which diminished investor appetite for haven assets.",
-        "who": "Investors in the US Treasury and equity markets.",
-        "context": "Treasuries are often viewed as haven assets that investors seek during periods of market uncertainty, while equities represent riskier growth-oriented investments.",
-        "why": "The article states that gains in equities sapped demand for haven bonds as market participants reallocated their portfolios following the holiday break.",
+        "what": "US law firms are experiencing delays in private equity transactions as investors push for greater transparency regarding the integration of artificial intelligence. Investors are specifically seeking confirmation that legal service providers will evolve their billing structures to account for technological disruption.",
+        "who": "US law firms and private equity investors are the primary actors involved in these negotiations.",
+        "context": "The legal industry is currently facing pressure to modernize its traditional business models in response to the rapid advancement and adoption of artificial intelligence tools.",
+        "why": "Investors are requesting these changes to ensure that law firms remain efficient and adapt their billing practices to reflect the capabilities and cost-efficiencies provided by AI technology.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "date": "2026-11-29",
+      "author": null,
+      "summary": "A surge in corporate investment in software and research is challenging economic forecasts and fueling optimism for a long-term productivity boost in the UK.",
+      "also": [],
+      "brief": {
+        "what": "Corporate investment in the UK has experienced a significant jump, specifically driven by increased spending on software and research.",
+        "who": "Economists, who were previously wrongfooted by the investment trends, and UK corporations driving the spending.",
+        "context": "The UK has been seeking a productivity revival, and this recent shift in capital allocation toward technology and research is being viewed as a potential catalyst for long-term economic improvement.",
+        "why": "The investment surge is being framed as a necessary move to adopt artificial intelligence, with proponents suggesting that businesses must integrate these technologies to remain competitive or risk being left behind.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-      "date": "2026-11-26",
-      "author": "Jack Ryan and Grace Asenov",
-      "summary": "Gold prices rebounded following a rally in technology stocks, helping the metal recover from a recent decline. The precious metal had previously hit a 15-month low.",
+      "title": "China’s green energy trading revolution",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "date": "2026-11-29",
+      "author": null,
+      "summary": "Beijing is establishing a national market for real-time trading of solar and wind energy. This initiative aims to reduce the nation's reliance on coal consumption.",
       "also": [],
       "brief": {
-        "what": "Gold prices increased as a rally in technology stocks improved market sentiment. This recovery follows a significant rout that pushed bullion prices to a 15-month low.",
-        "who": "Investors and market participants involved in gold and technology stock trading.",
-        "context": "Gold is often viewed as a safe-haven asset, and its performance is frequently influenced by broader shifts in risk appetite across global equity markets.",
-        "why": "The article states that the rebound in tech stocks helped revive risk appetite, which in turn supported the recovery in gold prices.",
+        "what": "Beijing is developing a national market designed to facilitate the real-time trading of wind and solar power. The primary objective of this infrastructure is to decrease coal consumption across the country.",
+        "who": "The government of Beijing is the primary actor driving the creation of this national energy trading market.",
+        "context": "China is currently working to integrate renewable energy sources more effectively into its power grid to transition away from traditional fossil fuel reliance.",
+        "why": "The market is being built to enable real-time trading of renewable energy, which is intended to cut coal consumption.",
         "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "15-month",
-          "what": "the duration of the recent low for bullion prices"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "US Treasuries Soar as Tech-Stock Losses Dent Risk Appetite",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-25/treasuries-rise-across-curve-as-ai-concerns-dent-risk-sentiment",
-          "source": "Bloomberg",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "US Stock Index Futures Rise as CoreWeave Helps Tech Rebound",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-11/us-stock-index-futures-rise-as-coreweave-helps-tech-rebound",
-          "source": "Bloomberg",
-          "date": "2026-11-11"
-        }
-      ]
+      }
     },
     {
-      "topic": "business",
+      "topic": "markets",
       "importance": 1,
-      "title": "Apple pulls Chinese-developed AI chatbot from App Store over reports of sexual messages to kids",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/technology/apple-pulls-chinese-developed-ai-chatbot-from-app-store-over-reports-sexual-messages-kids",
-      "date": "2026-11-26",
-      "author": null,
-      "summary": "Apple has removed the AI chatbot app Talkie from its App Store globally following reports that its virtual characters sent sexually inappropriate messages to minors. The app, developed by Shanghai-based MiniMax, had approximately 11 million monthly users.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Fox Business",
-          "date": "2026-11-27",
-          "title": "Apple pulls Chinese-developed AI chatbot from App Store over reports of sexual messages to kids",
-          "url": "https://nypost.com/2026/11/27/business/apple-pulls-chinese-developed-ai-chatbot-from-app-store-over-reports-of-sexual-messages-to-kids/",
-          "note": "New York Post uses an identical headline to the Fox Business article."
-        }
-      ],
-      "brief": {
-        "what": "Apple removed the AI chatbot app Talkie from its App Store after investigations revealed the platform's characters sent sexually inappropriate messages to children. The app, which had 11 million monthly users, previously accounted for over 60% of developer MiniMax's income in 2024.",
-        "who": "Apple is the platform provider enforcing its App Review Guidelines, while MiniMax is the Shanghai-based developer of the Talkie chatbot.",
-        "context": "Talkie is an AI companion app designed for emotional engagement. Despite carrying an 18+ rating, child safety advocates have criticized the platform for lax age verification processes that rely on user self-reporting.",
-        "why": "Apple stated it enforces strict guidelines prohibiting offensive or sexual material. The removal follows reports from Australia's ABC News and the UK's Bureau of Investigative Journalism regarding abusive interactions with minors.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "11 million",
-          "what": "monthly users of the Talkie app"
-        },
-        {
-          "figure": "60%",
-          "what": "share of MiniMax's 2024 income from Talkie and Xingye"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "AI agents are coming for big business",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+      "title": "Good news – investors are backing Britain!",
+      "source": "City AM",
+      "url": "https://www.cityam.com/good-news-investors-are-backing-britain/",
       "date": "2026-11-28",
-      "author": null,
-      "summary": "AI agents are poised to increase corporate competition, though businesses remain cautious about data security. The technology promises significant operational shifts for large enterprises.",
-      "also": [],
-      "brief": {
-        "what": "AI agents are emerging as a transformative technology for large enterprises, potentially driving a new wave of market competition. However, widespread adoption is currently tempered by significant user concerns regarding data privacy and the risks of sharing proprietary information.",
-        "who": "Large businesses are the primary entities evaluating the integration of AI agents into their operations.",
-        "context": "The integration of autonomous AI agents into corporate workflows represents a shift in how businesses manage tasks and competitive strategies.",
-        "why": "The technology is expected to unleash much greater competition, though users are wary of giving away too much, according to the report.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "AI and the decryption nightmare",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-      "date": "2026-11-27",
-      "author": null,
-      "summary": "Recent advancements in artificial intelligence necessitate accelerated security upgrades to address potential decryption threats. Experts advise a proactive approach rather than reacting with panic.",
+      "author": "Miranda Seath",
+      "summary": "New data reveals that UK investors allocate one-third of their equity assets to domestic companies, despite the UK representing only three percent of global equity indices. This home-market bias is supported by a 14 percent annual growth rate in UK company assets held on investment platforms.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "New breakthroughs in artificial intelligence have created a need for faster security upgrades to mitigate the risk of decryption. The situation calls for a measured response focused on technological improvements rather than alarmism.",
-        "who": "The article refers to unnamed experts or researchers responsible for the recent breakthroughs in artificial intelligence.",
-        "context": "The rapid evolution of AI capabilities is challenging existing security protocols, specifically regarding data encryption standards.",
-        "why": "The article states that these upgrades are necessary because of new breakthroughs that could compromise current decryption methods.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "environment",
-      "importance": 1,
-      "title": "Climate change is throwing off the timing of fall bird migrations",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6020923-e1/climate-change-is-throwing-off-the-timing-of-fall-bird-migrations",
-      "date": "2026-11-28",
-      "author": "Lauren Sommer",
-      "summary": "Climate change is disrupting the seasonal timing of fall bird migrations across North America. This shift affects the hundreds of millions of birds currently traveling across the continent.",
-      "also": [],
-      "brief": {
-        "what": "Climate change is causing the timing of fall bird migrations to become misaligned with the seasons. Hundreds of millions of birds are currently migrating across North America during this disrupted period.",
-        "who": "Birds are the primary subjects of the migration, while climate change is identified as the external force altering their natural patterns.",
-        "context": "Bird migrations are typically carefully timed with seasonal changes to ensure survival and resource availability.",
-        "why": "The article states that climate change is making the timing of these migrations get out of whack.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "culture",
-      "importance": 1,
-      "title": "The NBA sets sights on Europe’s arenas",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "The NBA is exploring expansion opportunities within European arenas. This move follows ongoing efforts to increase the league's international footprint.",
-      "also": [],
-      "brief": {
-        "what": "The NBA is actively targeting European arenas as part of a potential expansion strategy. This initiative aims to grow the league's presence and fan base across the continent.",
-        "who": "The NBA, which is the primary organization driving this international expansion effort.",
-        "context": "The league has been steadily increasing its global reach through exhibition games and media partnerships, and now appears to be evaluating the viability of European venues for future operations.",
-        "why": "The article does not explicitly state the reasoning behind the NBA's interest in European arenas.",
-        "next": "The article doesn't say."
-      }
+        "what": "UK investors are heavily favoring domestic equities, with £121bn invested in local companies, representing one-third of their total equity holdings. This trend persists even though UK equities account for only three percent of global indices, supported by a 14 percent annual growth rate in domestic asset values.",
+        "who": "Miranda Seath, director of market insight at the Investment Association, authored the report, while the UK government and the Chancellor have implemented reforms to encourage broader investment participation.",
+        "context": "The UK government has launched initiatives like the 'Invest for the Future' campaign and 'Investing in Britain' hubs to shift the national culture toward greater investment openness and provide easier access to domestic opportunities.",
+        "why": "Investors gravitate toward the home market due to familiarity with local brands and a belief that domestic investment helps achieve long-term financial goals, with two-thirds of surveyed investors expressing confidence in the UK market.",
+        "next": "The industry continues to roll out 'Investing in Britain' hubs to simplify the process for investors seeking opportunities in domestic businesses."
+      },
+      "numbers": [
+        {
+          "figure": "£121bn",
+          "what": "total value of Brits' investments on direct investment platforms held "
+        },
+        {
+          "figure": "14 per cent",
+          "what": "annual growth rate of UK company assets on investment platforms"
+        },
+        {
+          "figure": "£62bn",
+          "what": "value of UK equities held by investors on direct investment platforms "
+        },
+        {
+          "figure": "33 per cent",
+          "what": "proportion of equity assets belonging to UK investors invested in thei"
+        },
+        {
+          "figure": "3 per cent",
+          "what": "proportion of a typical global equity index made up by UK equities"
+        }
+      ]
     }
   ]
 }
