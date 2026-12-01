@@ -1,1050 +1,887 @@
 {
-  "generated": "2026-11-30",
-  "window": "2026-11-23 to 2026-11-30",
+  "generated": "2026-12-01",
+  "window": "2026-11-24 to 2026-12-01",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-11-30",
-    "label": "Mon 30 Nov · change on the day",
+    "asof": "2026-12-02",
+    "label": "Wed 02 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "7,328.39",
-        "change": "+0.42%"
+        "value": "7,404.20",
+        "change": "+0.81%"
       },
       {
         "name": "Dow",
-        "value": "50,814.14",
-        "change": "+0.08%"
+        "value": "50,935.33",
+        "change": "+0.22%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,349.571",
-        "change": "+0.91%"
+        "value": "24,800.047",
+        "change": "+1.31%"
       },
       {
         "name": "CAC 40",
-        "value": "8,170.07",
-        "change": "+0.17%"
+        "value": "8,217.69",
+        "change": "+0.83%"
       },
       {
         "name": "DAX",
-        "value": "25,422.61",
-        "change": "-0.07%"
+        "value": "25,558.80",
+        "change": "+0.73%"
       },
       {
         "name": "Brent oil",
-        "value": "$96.18",
-        "change": "+0.78%"
+        "value": "$94.76",
+        "change": "+4.78%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "4.97%",
-        "change": "+0.04 pt"
+        "value": "5.066%",
+        "change": "+0.01 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.0873",
-        "change": "-0.5579%"
+        "value": "1.086",
+        "change": "+0.0368%"
       }
     ]
   },
   "week": [
     {
-      "text": "Tesla and SpaceX are reportedly nearing a merger that would create the largest corporate transaction in history, while facing scrutiny over board conflicts and political challenges to SpaceX's expansion in Texas.",
+      "text": "Warren Buffett, the renowned investor and longtime leader of Berkshire Hathaway, has died at the age of 96. He is remembered for his patient value-investing philosophy and for transforming a struggling textile firm into a trillion-dollar holding company.",
       "urls": [
-        "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
-        "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
-        "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
-        "https://www.bloomberg.com/news/videos/2026-11-30/tesla-spacex-merger-talks-novartis-skin-treatment-video"
+        "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss"
       ]
     },
     {
-      "text": "US technology stocks experienced a volatile month, ending with a rebound as investors grapple with fading momentum in AI-related trades and broader market concerns.",
+      "text": "Nvidia CEO Jensen Huang testified before Congress, denying he shared sensitive company information with a suspected Chinese intelligence asset during an extramarital affair. The hearing also addressed concerns regarding the potential diversion of advanced Nvidia chips to restricted Chinese entities.",
       "urls": [
-        "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
-        "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-        "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+        "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "text": "Regulators closed United Fidelity Bank in the largest US bank failure since 2024, while the UK subsidiary of Iran's Bank Sepah collapsed following international sanctions.",
+      "text": "Ford will cease vehicle production at its historic Cologne factory by 2028, citing persistent unprofitability and intense competition from Chinese manufacturers. The decision impacts 2,300 jobs and marks the end of over a century of German carmaking for the company.",
       "urls": [
-        "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/",
-        "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1"
+        "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "text": "Former leaders Rodrigo Duterte and Nicolas Sarkozy face significant legal challenges, with Duterte pleading not guilty to ICC charges and Sarkozy losing an appeal in a campaign financing case.",
+      "text": "Commerce Secretary Howard Lutnick is reportedly refusing to testify before lawmakers regarding chip exports to China. The situation follows a scandal involving Nvidia's sales in the region.",
       "urls": [
-        "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+        "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
       ]
     },
     {
-      "text": "Embraer achieved a milestone with the first airliner certified for automatic takeoff, while aviation operations faced disruptions including a runway overrun by a FedEx freighter and a technical incident at Edinburgh Airport.",
+      "text": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating subsidiary after failing to secure necessary short-term funding. The move follows the termination of lease agreements for the airline's entire fleet of Boeing 787-9 aircraft.",
       "urls": [
-        "https://www.aerotime.aero/articles/embraer-e195-e2-automatic-takeoff-certification",
-        "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-        "https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport"
+        "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy"
       ]
     }
   ],
-  "watch": [
-    {
-      "date": "2026-12-01",
-      "when": "",
-      "label": "United Fidelity Bank branches expected to reopen",
-      "url": "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/"
-    },
-    {
-      "date": "2026-12-02",
-      "when": "",
-      "label": "Vote expected on Indian parliamentary expansion and women's quota",
-      "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss"
-    },
-    {
-      "date": "2026-12-07",
-      "when": "Next week",
-      "label": "Federal Reserve meeting on interest rates",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting"
-    },
-    {
-      "date": "2026-12-31",
-      "when": "Late Dec",
-      "label": "Spanish parliament convenes to elect speaker",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2026-12-31",
-      "when": "End of year",
-      "label": "Potential finalization of SpaceX-Tesla merger",
-      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f"
-    },
-    {
-      "date": "2029-01-01",
-      "when": "2029",
-      "label": "NASA and ESA deployment of lunar navigation craft",
-      "url": "https://www.nature.com/articles/d41586-026-03889-0"
-    }
-  ],
+  "watch": [],
   "items": [
     {
-      "topic": "world",
+      "topic": "business",
       "importance": 3,
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30",
+      "title": "Warren Buffett",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
+      "date": "2026-12-01",
       "author": null,
-      "summary": "Former Philippine President Rodrigo Duterte has pleaded not guilty to charges of crimes against humanity at the International Criminal Court. The trial centers on his anti-drugs campaign, which resulted in the deaths of thousands of alleged dealers.",
+      "summary": "Warren Buffett, the renowned investor and longtime leader of Berkshire Hathaway, has died at the age of 96. He is remembered for his patient value-investing philosophy and for transforming a struggling textile firm into a trillion-dollar holding company.",
       "also": [
         {
-          "source": "The New York Times",
-          "author": "Verena Hölzl, Aie Balagtas See and Jeanna Smialek",
-          "date": "2026-11-30",
-          "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
-          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-          "note": "The New York Times focuses on the plea and the procedural nature of the trial."
+          "source": "Wall Street Journal",
+          "author": "Will Flannigan",
+          "date": "2026-12-01",
+          "title": "Legendary Investor Warren Buffett Dead at 96",
+          "url": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal, Bloomberg, and New York Post headlines all emphasize his status as a 'legendary' investor and his age at death."
         },
         {
-          "source": "NPR",
-          "author": "Howard Johnson",
-          "date": "2026-11-30",
-          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-          "note": "NPR frames the story around the broader implications for international justice and public faith."
+          "source": "Bloomberg",
+          "author": "Noah Buhayar and Alex Rajbhandari",
+          "date": "2026-12-01",
+          "title": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
         },
         {
-          "source": "Washington Examiner",
-          "author": "Mike Brest",
-          "date": "2026-11-30",
-          "title": "Former Philippine President Rodrigo Duterte pleads not guilty to ICC charges of crimes against humanity",
-          "url": "https://www.washingtonexaminer.com/news/world/4817367/rodrigo-duterte-philippines-pleads-not-guilty-icc/",
-          "note": "Washington Examiner emphasizes the specific legal charges of crimes against humanity."
+          "source": "New York Post",
+          "author": "Ariel Zilber",
+          "date": "2026-12-01",
+          "title": "Legendary investor Warren Buffett dead at 96",
+          "url": "https://nypost.com/2026/12/01/business/legendary-investor-warren-buffett-dead-at-96/"
         }
       ],
       "brief": {
-        "what": "Rodrigo Duterte, the former president of the Philippines, is standing trial at the International Criminal Court (ICC) in The Hague to face charges of crimes against humanity. These allegations arise from his government's anti-drugs campaign, during which thousands of suspected drug dealers were shot and killed.",
-        "who": "Rodrigo Duterte is the primary defendant and the first Asian leader to be indicted by the ICC.",
-        "context": "The ICC is an international tribunal that prosecutes individuals for the most serious crimes of concern to the international community. Duterte is the first former head of state or government to face a potential conviction at this court.",
-        "why": "The trial is occurring because Duterte is accused of overseeing a violent anti-drugs campaign that led to widespread fatalities among alleged dealers.",
-        "next": "If found guilty, Duterte would be the first former head of state or government to be convicted by the ICC."
-      }
-    },
-    {
-      "topic": "world",
-      "importance": 3,
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "Spain's conservative People's Party is seeking a coalition with the far-right Vox party after winning the general election, prompting Prime Minister Pedro Sánchez to resign as Socialist leader. The shift signals a significant political realignment as the right-wing bloc secures a projected 10-seat parliamentary majority.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Carlos Barragán",
-          "date": "2026-11-30",
-          "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-          "note": "The New York Times headlines focus more explicitly on the far-right's breakthrough and the specific electoral defeat of Sánchez."
-        },
-        {
-          "source": "The New York Times",
-          "author": "Carlos Barragán",
-          "date": "2026-11-30",
-          "title": "Spain’s Far Right Makes an Electoral Breakthrough: What to Know",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
-        },
-        {
-          "source": "The New York Times",
-          "author": "Jason Horowitz and Carlos Barragán",
-          "date": "2026-11-30",
-          "title": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
-        }
-      ],
-      "brief": {
-        "what": "The conservative People's Party (PP) won the Spanish general election, securing enough support with the far-right Vox party to potentially form a government. Following the defeat, Prime Minister Pedro Sánchez announced his resignation as leader of the Socialist Party.",
-        "who": "Alberto Núñez Feijóo leads the conservative PP, while Santiago Abascal leads the far-right Vox party. Pedro Sánchez is the outgoing Prime Minister and former leader of the Socialist Party.",
-        "context": "This election marks the first time a far-right party could hold national power in Spain since the end of the Franco dictatorship in 1975. The result follows a period of high inflation and political polarization.",
-        "why": "Feijóo attributed the victory to a national desire for change, while voters cited concerns over the cost of living, corruption scandals, and immigration. Sánchez stated his progressive bloc was not strong enough to maintain power.",
-        "next": "The parties must negotiate a formal coalition agreement before the new parliament convenes in late December to elect a speaker and eventually vote on a new prime minister in January."
+        "what": "Warren Buffett, the chairman emeritus of Berkshire Hathaway, has passed away at 96. Under his leadership, the company achieved an average annual return of 20 percent and reached a $1 trillion valuation in 2024.",
+        "who": "Warren Buffett was a legendary investor and the longtime CEO of Berkshire Hathaway. Greg Abel, his hand-picked successor, took over as CEO in late 2025.",
+        "context": "Buffett was known for 'value investing,' a philosophy learned from Benjamin Graham that focuses on holding undervalued stocks for long-term growth. He transformed Berkshire Hathaway from a textile manufacturer into a massive holding company for diverse industries.",
+        "why": "Buffett died at 96, with his company stating he passed away peacefully. He had previously stepped down as CEO in May 2025, noting in a final letter that his health was in a downward slope.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "48.6%",
-          "what": "combined vote share of PP and Vox"
+          "figure": "$150bn",
+          "what": "net worth at the time of death"
         },
         {
-          "figure": "10-seat",
-          "what": "projected parliamentary majority for the right-wing"
+          "figure": "$1 trillion",
+          "what": "valuation reached by Berkshire Hathaway in 2024"
         },
         {
-          "figure": "108%",
-          "what": "increase in house prices since 2013"
+          "figure": "20 percent",
+          "what": "average annual return achieved by Berkshire Hathaway"
         },
         {
-          "figure": "350-seat",
-          "what": "total capacity of the lower house"
+          "figure": "$60bn",
+          "what": "value of charitable donations in stock"
         },
         {
-          "figure": "176",
-          "what": "absolute majority of votes required"
+          "figure": "0.2 percent",
+          "what": "decline in Berkshire Hathaway's popular share class"
         }
       ]
     },
     {
-      "topic": "world",
+      "topic": "business",
       "importance": 3,
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01",
       "author": null,
-      "summary": "A Paris appeals court has upheld the conviction and five-year prison sentence of former French President Nicolas Sarkozy regarding illegal campaign financing. Sarkozy plans to challenge this ruling at France's highest criminal court, delaying his return to prison.",
+      "summary": "Nvidia CEO Jensen Huang testified before Congress, denying he shared sensitive company information with a suspected Chinese intelligence asset during an extramarital affair. The hearing also addressed concerns regarding the potential diversion of advanced Nvidia chips to restricted Chinese entities.",
       "also": [
         {
-          "source": "The New York Times",
-          "author": "Ségolène Le Stradic",
-          "date": "2026-11-30",
-          "title": "Former President of France Loses Appeal in Graft Case",
-          "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
-          "note": "The New York Times frames the story by focusing on the 'graft' aspect of the case."
+          "source": "Wall Street Journal",
+          "author": "Amrith Ramkumar",
+          "date": "2026-12-01",
+          "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+          "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headline focuses specifically on the CEO's denial regarding the individual, whereas the Financial Times headline emphasizes the denial of sharing sensitive information."
         },
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-11-30",
-          "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-          "note": "Al Jazeera emphasizes the confirmation of the specific five-year sentence in its headline."
-        }
-      ],
-      "brief": {
-        "what": "A Paris appeals court rejected Nicolas Sarkozy's appeal against his conviction for attempting to secure Libyan funds for his 2007 election campaign. While the five-year sentence was upheld, the former president will remain free while he appeals to France's highest criminal court.",
-        "who": "Nicolas Sarkozy, the former President of France, is the primary defendant, while the Paris appeals court serves as the judicial body upholding the conviction.",
-        "context": "Sarkozy was previously convicted of criminal association and has faced other legal challenges, including convictions for overspending during his 2012 re-election bid and attempting to influence a judge. He is the first former French head of state to serve prison time since Philippe Pétain.",
-        "why": "The court ruled that Sarkozy played a decisive role in an unprecedented scheme to solicit funds from the late Libyan leader Muammar Gaddafi, though the defense argued there was no evidence money entered campaign coffers.",
-        "next": "Sarkozy intends to appeal the ruling at France's highest criminal court, and he is scheduled to face trial next year regarding charges related to the retraction of witness testimony."
-      },
-      "numbers": [
-        {
-          "figure": "20 days",
-          "what": "time served in prison before the appeal"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
-      "title": "FTSE 100 Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
-      "source": "City AM",
-      "url": "https://www.cityam.com/scottish-mortgage-fraudulent-liquidation-notice/",
-      "date": "2026-11-30",
-      "author": "Maisie Grice",
-      "summary": "Scottish Mortgage Investment Trust has alerted investors to fraudulent online claims stating the firm was in liquidation and its assets were being sold. The company confirmed these reports are entirely false and is working with law enforcement to address the situation.",
-      "also": [
         {
           "source": "Financial Times",
           "author": null,
-          "date": "2026-11-30",
-          "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
-          "url": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
-          "note": "The Financial Times headline is identical to the City AM headline."
+          "date": "2026-12-01",
+          "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+          "note": "The Financial Times headline frames the story by highlighting the denial of sharing sensitive information with a suspected spy."
         }
       ],
       "brief": {
-        "what": "Scottish Mortgage Investment Trust, a FTSE 100 member, reported that fraudulent announcements falsely claimed the company was in liquidation and had sold its £21.9bn portfolio. The fake releases, distributed via Globe Newswire, also alleged the board was bankrupt and the manager, Baillie Gifford, had been terminated.",
-        "who": "Scottish Mortgage Investment Trust is the target, managed by Baillie Gifford, while P9 Holdings B.V. is identified as the entity behind the fraudulent release.",
-        "context": "Scottish Mortgage is the UK’s largest investment trust, known for providing exposure to private companies like SpaceX. The London Stock Exchange confirmed the erroneous announcements did not originate from its Regulatory News Service (RNS).",
-        "why": "The company stated the announcements were not issued by or on behalf of the trust and should be disregarded entirely. The firm is currently engaging with advisers and law enforcement agencies to investigate the source of the misinformation.",
-        "next": "The company is working with advisers and law enforcement, while trading in the trust continues as normal."
+        "what": "Nvidia CEO Jensen Huang appeared before two congressional committees to address allegations that he shared confidential information with a suspected Chinese spy and to answer questions about whether the company's advanced chips were illicitly diverted to China. Following his recent reinstatement as CEO, Huang denied providing sensitive data to the individual and maintained that Nvidia has complied with all national security and export control laws.",
+        "who": "Jensen Huang, the CEO of Nvidia; Alice Huang, a former executive at Nvidia customer Megaspeed; and members of the US Congress.",
+        "context": "Huang was recently forced to resign following revelations of extramarital affairs but was reinstated with support from President Donald Trump, who cited concerns over a potential market collapse. The company is currently under scrutiny regarding its compliance with US export controls on high-end technology.",
+        "why": "The hearing was convened to investigate national security risks and determine what the company's leadership knew about potential technology diversion to banned entities. Huang stated he was never briefed by the government about the individual's alleged intelligence ties.",
+        "next": "Nvidia is expanding its national security and export control compliance programs, including the appointment of a new chief compliance officer and a vice president of global intelligence."
       },
       "numbers": [
         {
-          "figure": "£21.9bn",
-          "what": "claimed sale price of the entire portfolio"
+          "figure": "2.7%",
+          "what": "increase in Nvidia share price during Tuesday trading"
         },
         {
-          "figure": "£17.1bn",
-          "what": "claimed non-repayable cash gift amount"
-        },
-        {
-          "figure": "£17bn",
-          "what": "assets managed by the investment trust"
-        },
-        {
-          "figure": "1,490.5p",
-          "what": "current share trading price"
-        },
-        {
-          "figure": "2.1 per cent",
-          "what": "increase in share price"
+          "figure": "33 years",
+          "what": "time since Jensen Huang co-founded Nvidia"
         }
       ]
     },
     {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Embraer E195-E2 becomes world’s first airliner certified for automatic takeoff",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/embraer-e195-e2-automatic-takeoff-certification",
-      "date": "2026-11-30",
-      "author": "Clement Charpentreau",
-      "summary": "Embraer's E195-E2 has become the first commercial airliner certified for an automatic takeoff system. The technology aims to improve takeoff consistency and increase payload capacity at airports with short runways.",
-      "also": [
-        {
-          "source": "Simple Flying",
-          "author": "Louis Hardiman",
-          "date": "2026-11-30",
-          "title": "Embraer's E195-E2 Becomes The World's First Airliner Certified With An Automatic Takeoff System",
-          "url": "https://simpleflying.com/embraer-e195-e2-automatic-takeoff-system-certified/",
-          "note": "Simple Flying focuses specifically on the system's certification status as the world's first."
-        }
-      ],
-      "brief": {
-        "what": "Brazil’s National Civil Aviation Agency (ANAC) certified Embraer’s Auto Takeoff System (EATS) for the E195-E2, enabling the aircraft to perform automated rotation and initial climb. The system assists pilots by managing pitch and rudder inputs during takeoff, potentially allowing for increased passenger or cargo loads at restrictive airports.",
-        "who": "Embraer is the manufacturer, while ANAC serves as the primary regulator that certified the technology. The US Federal Aviation Administration (FAA) is currently reviewing similar special conditions for the system.",
-        "context": "Current takeoff standards rely on pilots manually raising the nose at specific speeds. ANAC had to create new airworthiness requirements, specifically Resolution No. 812, to account for software-controlled rotation speeds.",
-        "why": "Embraer states the technology reduces pilot workload and improves takeoff consistency. By optimizing the takeoff sequence, the manufacturer expects to reduce required runway length, enabling operations at airports like London City and Key West.",
-        "next": "The FAA is currently evaluating the system for US operations following a public comment period that concluded in late 2026."
-      },
-      "numbers": [
-        {
-          "figure": "650 kilometers",
-          "what": "additional range potential from London City"
-        },
-        {
-          "figure": "1%",
-          "what": "maximum allowed takeoff distance deviation"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
-      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
-      "date": "2026-11-30",
-      "author": "Megan Cheah",
-      "summary": "Asian equity markets opened the week with gains, following a positive trend in U.S. markets driven by a rebound in technology stocks.",
-      "also": [
-        {
-          "source": "Bloomberg",
-          "author": "Rita Nazareth",
-          "date": "2026-11-29",
-          "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-          "note": "Bloomberg frames the story by specifically highlighting the role of artificial intelligence in driving the current market rally."
-        }
-      ],
-      "brief": {
-        "what": "Asian stock markets began the week on an upward trajectory, mirroring recent gains observed in U.S. markets. This movement is characterized by a continued rebound within the technology sector.",
-        "who": "Asian equity markets and U.S. markets are the primary entities involved in this trend.",
-        "context": "The current market activity follows a broader trend of recovery in technology stocks that has recently gained momentum in the United States.",
-        "why": "The rise is attributed to a continued rebound in the technology sector, which has successfully tracked gains from U.S. markets.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
-      "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/",
-      "date": "2026-11-29",
-      "author": "Taz Ali",
-      "summary": "Regulators have closed United Fidelity Bank, marking the largest U.S. bank failure since 2024. First Citizens Bank has agreed to assume the failed institution's assets and deposits.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Reuters",
-          "date": "2026-11-28",
-          "title": "Feds shut down United Fidelity Bank in $6B failure, largest in 2 years, First Citizens buys assets",
-          "url": "https://nypost.com/2026/11/28/business/united-fidelity-bank-shut-in-biggest-us-bank-failure-in-2-years-first-citizens-buys-assets/",
-          "note": "The New York Post headline emphasizes the $6 billion failure amount and specifies the two-year timeframe for the scale of the collapse."
-        }
-      ],
-      "brief": {
-        "what": "United Fidelity Bank has been closed by regulators, representing the largest bank failure in the United States since 2024. First Citizens Bank will take over the failed lender's deposits and assets, with 22 branches scheduled to reopen on Monday.",
-        "who": "United Fidelity Bank is the failed institution, while First Citizens Bank is the acquiring entity.",
-        "context": "The closure follows a period of instability in the banking sector, with First Citizens Bank stepping in to manage the transition of the failed bank's operations.",
-        "why": "The article does not explicitly state the cause of the failure beyond noting that regulators closed the institution.",
-        "next": "The 22 branches are expected to reopen on Monday."
-      },
-      "numbers": [
-        {
-          "figure": "22 branches",
-          "what": "number of bank locations expected to reopen"
-        }
-      ]
-    },
-    {
-      "topic": "world",
-      "importance": 2,
-      "title": "Modi government advances bid to expand parliament, set quota for women",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "The Indian government has introduced legislation to expand the Lok Sabha by 50 percent and reserve one-third of seats for women. The proposal faces opposition from parties concerned about the impact on regional representation.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Jeremy W. Peters and Hari Kumar",
-          "date": "2026-11-30",
-          "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-          "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-          "note": "The New York Times headline frames the story by focusing on the scale of the expansion, using the term 'supersize' to describe the plan."
-        }
-      ],
-      "brief": {
-        "what": "Prime Minister Narendra Modi’s government is pushing legislation to increase the number of Lok Sabha seats from 543 to approximately 850, a 50 percent expansion. The bill also mandates that one-third of these seats be reserved for women, with the government aiming to implement these changes by the 2029 national election.",
-        "who": "Prime Minister Narendra Modi and his Bharatiya Janata Party (BJP) are the primary proponents, while opposition leaders like Rahul Gandhi of the Congress Party are leading the criticism.",
-        "context": "The proposal involves redrawing electoral boundaries, which critics argue favors the densely populated northern states where the BJP holds significant power. Opposition parties in southern states fear this will diminish their political influence and have labeled the process as gerrymandering.",
-        "why": "The government states the move is intended to ensure greater political representation for women and address national destiny. Opposition parties claim the expansion threatens Indian democracy by unfairly shifting power toward the BJP's northern strongholds.",
-        "next": "A vote is expected as early as Tuesday, with the government expressing confidence that it will secure the 360 votes required for passage."
-      },
-      "numbers": [
-        {
-          "figure": "543",
-          "what": "current elected seats in the Lok Sabha"
-        },
-        {
-          "figure": "850",
-          "what": "proposed number of Lok Sabha seats"
-        },
-        {
-          "figure": "360",
-          "what": "votes needed for legislative passage"
-        },
-        {
-          "figure": "240 million",
-          "what": "population of Uttar Pradesh state"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
+      "topic": "business",
+      "importance": 3,
+      "title": "Ford to end car production in Germany after more than 100 years",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01",
       "author": null,
-      "summary": "Edinburgh Airport has resumed operations following an emergency response to a landing EasyJet flight that experienced a technical issue. The incident, which involved a flight from Belfast, resulted in passengers disembarking on the runway.",
-      "also": [],
-      "brief": {
-        "what": "Edinburgh Airport temporarily halted operations after an EasyJet flight from Belfast experienced a technical issue, reportedly involving a front wheel. While the aircraft landed safely and passengers disembarked, the airport warned of subsequent schedule disruptions.",
-        "who": "EasyJet is the airline involved in the incident, while Edinburgh Airport managed the emergency response and subsequent operational recovery.",
-        "context": "This event follows a separate incident on Thursday evening where an EasyJet flight to London Gatwick aborted its departure after a loud bang was heard.",
-        "why": "EasyJet stated the emergency response was a precaution taken in line with standard safety procedures, noting that the airline operates its fleet in strict compliance with manufacturer guidelines.",
-        "next": "The aircraft involved is currently undergoing an inspection to assess the technical issue."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Texas ‘blue wave’ threatens Musk’s SpaceX expansion",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "SpaceX faces increased scrutiny regarding its permits and incentives in Texas following a recent Democratic electoral victory. The shift in political landscape threatens the company's ongoing expansion efforts in the region.",
-      "also": [],
-      "brief": {
-        "what": "SpaceX is encountering heightened regulatory and political pressure in Texas after a Democratic victory in the region. This shift has placed the company's existing permits and financial incentives under new scrutiny.",
-        "who": "Elon Musk, the owner of SpaceX, and the Democratic party, whose recent electoral success has altered the political environment for the company's operations.",
-        "context": "SpaceX has historically benefited from favorable permits and incentives while expanding its operations within Texas.",
-        "why": "The article states that the change in political leadership has led to a re-evaluation of the benefits previously enjoyed by Musk’s companies.",
-        "next": "The article doesn't say."
-      },
-      "earlier": [
+      "summary": "Ford will cease vehicle production at its historic Cologne factory by 2028, citing persistent unprofitability and intense competition from Chinese manufacturers. The decision impacts 2,300 jobs and marks the end of over a century of German carmaking for the company.",
+      "also": [
         {
-          "title": "What the Blue Wave in Texas Means for Elon Musk’s Tesla and SpaceX",
-          "url": "https://www.wsj.com/tech/what-the-blue-wave-in-texas-means-for-elon-musks-tesla-and-spacex-af0985ae?mod=pls_whats_news_us_business_f",
           "source": "Wall Street Journal",
-          "date": "2026-11-19"
+          "author": "The Editorial Board",
+          "date": "2026-12-01",
+          "title": "Opinion | The End of Ford in Germany",
+          "url": "https://www.wsj.com/opinion/germany-ford-cologne-closes-electric-vehicles-21681ae0?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal frames the story as an opinion piece in one instance, while the other headline focuses on the historical significance of the century-long tenure."
+        },
+        {
+          "source": "Wall Street Journal",
+          "author": "Dominic Chopping",
+          "date": "2026-12-01",
+          "title": "Ford to End a Century of Vehicle Production in Germany",
+          "url": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f"
+        }
+      ],
+      "brief": {
+        "what": "Ford is ending car production at its flagship Cologne plant by June 2028, a site that previously received a £1.5bn investment to support an annual capacity of 250,000 electric vehicles. The move impacts 2,300 employees and concludes over 100 years of German manufacturing for the automaker.",
+        "who": "Ford, the US automotive giant, is the primary actor, while Chinese manufacturers like BYD and Chery are identified as key competitive pressures.",
+        "context": "The European automotive sector is facing significant headwinds, including high operational costs and rising market share for Chinese brands. This follows a broader industry trend of factory closures, such as Volkswagen's recent decision to shutter its Dresden facility.",
+        "why": "Ford stated that high labour, energy, and material costs, combined with regulatory requirements, make Germany an expensive manufacturing location. The company also cited intense competition from Chinese manufacturers that benefit from lower costs and government support.",
+        "next": "Ford will continue to operate its Merkenich facility in Cologne for engineering, parts, sales, and marketing, and plans to continue producing parts at the main site beyond 2028."
+      },
+      "numbers": [
+        {
+          "figure": "2,300",
+          "what": "jobs affected by the production closure"
+        },
+        {
+          "figure": "250,000",
+          "what": "annual electric vehicle production capacity"
+        },
+        {
+          "figure": "£1.5bn",
+          "what": "investment to convert the facility for EVs"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 2,
+      "title": "Senator Says Lutnick Refusing to Testify On Chip Exports",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+      "date": "2026-12-01",
+      "author": "Robert Jimison and Ana Swanson",
+      "summary": "Commerce Secretary Howard Lutnick is reportedly refusing to testify before lawmakers regarding chip exports to China. The situation follows a scandal involving Nvidia's sales in the region.",
+      "also": [
+        {
+          "source": "The Washington Post",
+          "author": "Riley Beggin",
+          "date": "2026-12-01",
+          "title": "GOP senator floats Lutnick subpoena in Nvidia case",
+          "url": "https://www.washingtonpost.com/business/2026/12/01/gop-senator-floats-lutnick-subpoena-nvidia-case/",
+          "note": "The Washington Post highlights the potential use of a subpoena, whereas the New York Times focuses on the refusal to testify."
+        },
+        {
+          "source": "New York Post",
+          "author": "Taylor Herzlich",
+          "date": "2026-12-01",
+          "title": "Commerce Secretary Howard Lutnick refuses to testify about China chip sales, senator says",
+          "url": "https://nypost.com/2026/12/01/business/commerce-secretary-howard-lutnick-refuses-to-testify-about-china-chip-sales-senator-says/",
+          "note": "The New York Post explicitly names Howard Lutnick in the headline and emphasizes the specific topic of China chip sales."
+        }
+      ],
+      "brief": {
+        "what": "Commerce Secretary Howard Lutnick is reportedly declining to testify before lawmakers concerning chip exports to China. This development follows a scandal involving Nvidia's sales practices in the Chinese market.",
+        "who": "Howard Lutnick, the Commerce Secretary, is the primary subject, while lawmakers are seeking his testimony regarding the chip export controversy.",
+        "context": "The inquiry stems from a scandal involving Nvidia and its sales of chips to China, which has drawn scrutiny from government officials regarding export compliance and national security.",
+        "why": "The article states that lawmakers intended to question the Commerce Secretary about chip sales to China following the Nvidia scandal.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Norse Atlantic’s Norwegian operating subsidiary files for bankruptcy",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
+      "date": "2026-11-27",
+      "author": "Miquel Ros",
+      "summary": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating subsidiary after failing to secure necessary short-term funding. The move follows the termination of lease agreements for the airline's entire fleet of Boeing 787-9 aircraft.",
+      "also": [
+        {
+          "source": "Wall Street Journal",
+          "author": "Dominic Chopping",
+          "date": "2026-12-01",
+          "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+          "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headlines emphasize the airline's status as a budget carrier and the timing of its operational halt on Thanksgiving, whereas AeroTime focuses specifically on the legal filing of the subsidiary."
+        },
+        {
+          "source": "Wall Street Journal",
+          "author": "Benjamin Katz",
+          "date": "2026-11-26",
+          "title": "The Five-Year-Old Budget Airline That Halted Operations on Thanksgiving",
+          "url": "https://www.wsj.com/business/airlines/the-five-year-old-budget-airliner-that-halted-operations-on-thanksgiving-adca4a2f?mod=pls_whats_news_us_business_f"
+        }
+      ],
+      "brief": {
+        "what": "Norse Atlantic Airways filed for bankruptcy for its Norwegian operating subsidiary, Norse Atlantic Airways AS, after being unable to meet short-term financial obligations. This action occurred after the Oslo Stock Exchange notified the carrier that lessors had terminated lease agreements for its entire fleet of Boeing 787-9 aircraft.",
+        "who": "Norse Atlantic Airways is the parent company, with CEO Eivind Roald leading the effort to find solutions for the remaining business segments.",
+        "context": "The airline had already grounded its entire fleet and ceased operations earlier in the week prior to the bankruptcy filing at the Agder District Court.",
+        "why": "CEO Eivind Roald stated the filing was necessary because the subsidiary could not secure sufficient funds to cover its short-term financial obligations.",
+        "next": "The company is currently in conversations with several parties to find a solution for the remaining parts of the business."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01",
+      "author": null,
+      "summary": "Israeli extremists set fire to two Palestinian churches in the West Bank, causing extensive damage and prompting condemnation from US and Israeli officials. The attacks occurred amid a surge in settler violence in the region.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Fatima AbdulKarim, Aaron Boxerman and Gabby Sobelman",
+          "date": "2026-12-01",
+          "title": "Israeli Extremists Attack 2 Churches in West Bank",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+          "note": "The New York Times headline focuses specifically on the number of churches attacked, whereas the BBC headline emphasizes the US envoy's condemnation."
+        }
+      ],
+      "brief": {
+        "what": "Extremists set fire to the Melkite Greek Catholic church in Taybeh and attempted to attack a church in Aboud using petrol bombs and four burning tyres. The incidents resulted in severe damage to the Taybeh church, including the destruction of a nativity scene and pews.",
+        "who": "The attacks were carried out by unidentified extremists, while US Ambassador Mike Huckabee, Prime Minister Benjamin Netanyahu, and politician Gadi Eisenkot condemned the violence. The Israel Defense Forces (IDF) are currently investigating the incidents.",
+        "context": "The attacks occur against a backdrop of rising settler violence in the West Bank, where residents report constant harassment and the establishment of unauthorized outposts. Settlements are considered illegal under international law.",
+        "why": "The Palestinian presidency and the Latin Patriarchate of Jerusalem described the events as acts of terror aimed at the Christian presence in the region. Local priests suggest the violence is intended to pressure Palestinians to emigrate.",
+        "next": "The IDF and Israeli police are working to locate those involved, while Gadi Eisenkot has proposed reintroducing administrative detention for perpetrators of extremist settler violence."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01",
+      "author": null,
+      "summary": "A powerful winter storm is bringing heavy rainfall and flash flooding risks to Southern California. Meteorologists warn that some regions could receive a month's worth of precipitation within a 24-hour period.",
+      "also": [
+        {
+          "source": "The Guardian",
+          "author": "Guardian staff",
+          "date": "2026-12-01",
+          "title": "Powerful storm in California brings floods, water rescues and torrential rain - in pictures",
+          "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
+          "note": "The Guardian focuses on the visual impact of the storm and the resulting emergency water rescues."
+        }
+      ],
+      "brief": {
+        "what": "A deep low-pressure winter storm is impacting Southern California with gusty winds, thunderstorms, and significant flooding risks. Rainfall totals are expected to reach 3in to 6in in major areas, with up to 12in possible in elevated terrain.",
+        "who": "The US National Weather Service is monitoring the storm, while local emergency services are responding to incidents such as vehicle rescues.",
+        "context": "The region is experiencing a severe weather event characterized by a deep area of low pressure, which is being intensified by warm Pacific waters linked to a strong El Niño.",
+        "why": "The storm is producing disruptive hazards because of the combination of heavy rainfall and high-pressure dynamics, leading to dangerous conditions like motorway accidents.",
+        "next": "The storm is expected to continue through Tuesday and overnight into Wednesday."
+      },
+      "numbers": [
+        {
+          "figure": "3in to 6in",
+          "what": "expected rainfall totals in Los Angeles, Ventura and Santa Barbara"
+        },
+        {
+          "figure": "12in",
+          "what": "potential rainfall totals over south-west facing hills"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "date": "2026-12-01",
+      "author": "Guardian staff and agencies",
+      "summary": "The Canadian government has detected AI-enabled unauthorized activity in its digital networks, prompting warnings that some public websites may be temporarily taken offline for security patching.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Ian Austen",
+          "date": "2026-12-01",
+          "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+          "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+          "note": "The New York Times headline focuses on the potential suspension of services as a direct consequence of the attack."
+        }
+      ],
+      "brief": {
+        "what": "Canada has detected unauthorized activity within its digital networks linked to AI-enabled cyber threats, leading to potential precautionary shutdowns of public websites. Foreign affairs minister Anita Anand confirmed a specific breach in an online system used for export permits, which was temporarily taken offline.",
+        "who": "The Office of the Chief Information Officer and Foreign Affairs Minister Anita Anand are leading the response, while the Canadian Centre for Cyber Security is monitoring the threat landscape.",
+        "context": "The incident occurs amid a global surge in AI-driven hacking, where automated tools are being used to identify software vulnerabilities and execute cyber intrusions more rapidly than traditional methods.",
+        "why": "The government stated that AI-enabled tools allow threat actors to find and exploit vulnerabilities more quickly, leaving organizations with less time to respond to potential breaches.",
+        "next": "The government will notify individuals or organizations if their information is determined to have been affected by the unauthorized activity."
+      },
+      "numbers": [
+        {
+          "figure": "$6bn",
+          "what": "amount stolen from cryptocurrency exchange Binance"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+      "date": "2026-12-01",
+      "author": "Associated Press",
+      "summary": "A faulty router installation on a fiber optic line triggered a cascading network failure, resulting in the first nationwide US flight ground stop since 2001. The incident impacted radar and communications systems across 17 regional air traffic control centers.",
+      "also": [],
+      "brief": {
+        "what": "A nationwide ground stop of US flights occurred after the improper installation of a router in El Dorado, Arkansas, overwhelmed the FAA network with a flood of signaling data. This technical failure caused instability in radar and communications systems across 17 of the 22 regional air traffic control centers.",
+        "who": "FAA Administrator Bryan Bedford testified before Congress regarding the failure, while contractor L3Harris, responsible for the network upgrades, attributed the event to an incompatibility between router types.",
+        "context": "The FAA is currently undergoing a major overhaul of its outdated air traffic control system. The incident represents the most significant nationwide ground stop since the September 11 attacks.",
+        "why": "According to Bedford, an engineer forced a router installation despite configuration issues caused by a faulty fiber optic line, triggering a cascading event on backup copper lines. L3Harris stated the issue stemmed from an incompatibility that flooded the network with messages.",
+        "next": "The FAA is working to strengthen network resilience through investments in enhanced monitoring, detection, and resolution of technical issues."
+      },
+      "numbers": [
+        {
+          "figure": "17",
+          "what": "number of key air traffic control centers affected by system instabili"
+        },
+        {
+          "figure": "22",
+          "what": "total number of regional air traffic control centers in the network"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "The Mounting Toll of the Nationwide Ground Stop: 20,000 Flights and Counting",
+          "url": "https://www.wsj.com/business/airlines/faa-groundstop-cost-7a7e22c3?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+      "date": "2026-12-01",
+      "author": "Ana Swanson, Paul Abowd, Shawn Paik, Jon Hazell, Pierre Kattar and Thomas Vollkommer",
+      "summary": "The New York Times investigates how Nvidia's advanced artificial intelligence chips are reaching China despite export restrictions and executive claims regarding the difficulty of smuggling such large hardware.",
+      "also": [],
+      "kind": "analysis",
+      "brief": {
+        "what": "The report examines the methods by which Nvidia's A.I. systems are being smuggled into China, challenging previous assertions by leadership that the hardware was too large to be effectively trafficked.",
+        "who": "Nvidia CEO Jensen Huang, who previously claimed the chips were too big to smuggle, and New York Times trade reporter Ana Swanson.",
+        "context": "The United States has implemented strict export controls on high-end A.I. chips to prevent China from advancing its technological and military capabilities using American hardware.",
+        "why": "The investigation seeks to reconcile the reality of illicit chip distribution with the public statements made by Nvidia's leadership regarding the logistical constraints of smuggling their systems.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "Overnight US Stock Trading Has More Fans in Asia Than Wall Street",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/overnight-us-stock-trading-has-more-fans-in-asia-than-wall-street",
+      "date": "2026-12-01",
+      "author": "Sarah Holder",
+      "summary": "Nasdaq and other US exchanges are launching overnight stock trading this Sunday. The development highlights a growing interest in extended trading hours among Asian market participants compared to Wall Street.",
+      "also": [],
+      "brief": {
+        "what": "Nasdaq and various US exchanges are initiating overnight stock trading services starting this Sunday. This expansion aims to facilitate trading activity outside of traditional US market hours.",
+        "who": "Nasdaq and other US exchanges are the primary entities launching the service, while Asian traders are identified as a key demographic showing interest in these extended hours.",
+        "context": "The initiative represents a shift in the accessibility of US equity markets, potentially bridging the gap between different global time zones and trading sessions.",
+        "why": "The article notes that the move is intended to address the needs of Asian traders who have shown more interest in overnight US stock trading than their counterparts on Wall Street.",
+        "next": "The article doesn't say."
+      },
+      "earlier": [
+        {
+          "title": "Asia’s Stock Rescue Efforts Gather Pace After Wall Street Plunge",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-22/china-lowers-margin-requirement-to-80-to-boost-stock-liquidity",
+          "source": "Bloomberg",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-01",
+      "author": "Elias Schisgall",
+      "summary": "Johnson & Johnson has lowered its full-year adjusted earnings guidance by 90 cents per share. This adjustment accounts for the company's recent acquisition of Ollin Biosciences.",
+      "also": [],
+      "brief": {
+        "what": "Johnson & Johnson updated its financial outlook, now projecting adjusted earnings between $10.15 and $10.25 per share for the fiscal year. This represents a reduction of 90 cents from previous expectations.",
+        "who": "Johnson & Johnson is the primary actor, having initiated the acquisition of Ollin Biosciences.",
+        "context": "The company is adjusting its financial guidance to incorporate the fiscal impact of its recent purchase of Ollin Biosciences.",
+        "why": "The guidance was lowered specifically to account for the costs and financial implications associated with the Ollin Biosciences acquisition.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$10.15 and $10.25",
+          "what": "expected adjusted earnings per share"
+        },
+        {
+          "figure": "90 cents",
+          "what": "decrease in adjusted earnings per share"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
+      "date": "2026-12-01",
+      "author": "Toby Alder",
+      "summary": "Asian stock markets are expected to rise following a surge in US semiconductor shares driven by artificial intelligence optimism. This shift in investor sentiment has led to a decline in Treasury bond prices.",
+      "also": [],
+      "brief": {
+        "what": "Asian stocks are poised to extend their longest winning streak since September, fueled by a rally in US semiconductor companies. Concurrently, Treasury bonds are experiencing a decline as investors pivot toward riskier assets.",
+        "who": "Investors in Asian and US equity markets are the primary actors driving these shifts in asset allocation.",
+        "context": "The movement follows a broader market trend where enthusiasm for artificial intelligence technology has bolstered semiconductor valuations, impacting global investor behavior.",
+        "why": "The rally in US semiconductor shares has improved overall market sentiment, prompting investors to move capital away from the relative safety of bonds.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+      "date": "2026-12-01",
+      "author": "Edward Bolingbroke",
+      "summary": "Traders are accumulating significant options positions betting on potential Federal Reserve interest rate cuts by late 2027. This strategy persists despite broader market expectations for near-term rate hikes.",
+      "also": [],
+      "brief": {
+        "what": "Investors are building a large position in the options market that would profit if the Federal Reserve begins cutting interest rates within a year. This activity occurs simultaneously with market expectations for rate increases in the immediate future.",
+        "who": "Traders in the options market are the primary actors driving this speculative activity regarding Federal Reserve policy.",
+        "context": "The Federal Reserve manages monetary policy, and market participants frequently use options to hedge or speculate on future interest rate adjustments.",
+        "why": "The article does not explicitly state why traders are making these bets, only that the position is building despite expectations for near-term rate increases.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
+      "date": "2026-12-01",
+      "author": null,
+      "summary": "Marvell Technology has increased its revenue outlook, contributing to a broader rally in artificial intelligence-related chip stocks.",
+      "also": [],
+      "brief": {
+        "what": "Marvell Technology raised its revenue forecast, helping to sustain a three-day rally for artificial intelligence chip stocks.",
+        "who": "Marvell Technology is the primary company driving the market movement.",
+        "context": "The broader market is currently experiencing a period of increased investor interest in companies associated with artificial intelligence hardware.",
+        "why": "The article attributes the market activity to Marvell's updated financial outlook and the ongoing positive momentum in the AI chip sector.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+      "date": "2026-12-01",
+      "author": "Osom Studio",
+      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on…",
+      "also": []
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "date": "2026-12-01",
+      "author": "Proteus Space",
+      "summary": "Lockheed Martin Ventures and In-Q-Tel have invested in Proteus Space to accelerate the company's AI-enabled, rapid custom spacecraft engineering platform. The technology aims to streamline the design and production of mission-specific spacecraft for commercial and defense sectors.",
+      "also": [],
+      "brief": {
+        "what": "Proteus Space secured strategic investments from Lockheed Martin Ventures and In-Q-Tel to scale its AI-enabled engineering platform. The system generates hundreds of spacecraft designs in minutes using 300+ flight-heritage components, achieving preliminary design review status in under 100 days.",
+        "who": "Proteus Space is the recipient of the investment, led by CEO David Kervin. Lockheed Martin Ventures and In-Q-Tel serve as the strategic investors supporting the company's growth.",
+        "context": "The aerospace industry is increasingly moving toward rapid, custom spacecraft engineering to meet the specific requirements of diverse payloads, moving away from traditional standard bus models.",
+        "why": "Lockheed Martin Ventures and IQT invested to support the digital transformation of spacecraft engineering and to leverage Proteus Space's ability to design custom solutions for demanding missions in both commercial and defense environments.",
+        "next": "Proteus Space plans to use the investments to scale its operations and expand its customer base across government and commercial sectors."
+      },
+      "numbers": [
+        {
+          "figure": "300+ flight-heritage com",
+          "what": "number of flight-heritage components used in design"
+        },
+        {
+          "figure": "70 OEM suppliers",
+          "what": "number of original equipment manufacturer suppliers"
+        },
+        {
+          "figure": "100 days",
+          "what": "time to produce preliminary design review deliverables"
+        },
+        {
+          "figure": "10 minutes",
+          "what": "input time required for the engineering platform"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+      "date": "2026-12-01",
+      "author": "Andrew Ross Sorkin and Michael J. de la Merced",
+      "summary": "Warren Buffett, the renowned billionaire investor and leader of Berkshire Hathaway, has passed away at the age of 96. He was widely respected across both Main Street and Wall Street for his investment philosophies.",
+      "also": [],
+      "brief": {
+        "what": "Warren Buffett, the billionaire investor who led Berkshire Hathaway, has died. He was recognized globally for his financial acumen and practical approach to investing.",
+        "who": "Warren Buffett was a prominent billionaire investor and the head of Berkshire Hathaway.",
+        "context": "Buffett was a central figure in the financial world, known for his long-term investment strategies that garnered admiration from both individual investors on Main Street and institutional players on Wall Street.",
+        "why": "The article reports his death but does not provide specific details regarding the cause or circumstances surrounding his passing.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "date": "2026-12-01",
+      "author": null,
+      "summary": "BlackRock has upgraded its outlook on US stocks, citing the broader adoption of artificial intelligence as a key driver for renewed appeal. This shift follows a period where the investment group had previously downgraded its view in October.",
+      "also": [],
+      "brief": {
+        "what": "BlackRock has shifted to a bullish stance on US equities following a recent sell-off in the technology sector. The firm previously downgraded its outlook in October but now believes the widespread integration of artificial intelligence has improved the market's attractiveness.",
+        "who": "BlackRock, the world's largest investment group, is the primary actor driving this change in market sentiment.",
+        "context": "The firm had adopted a more cautious position on US stocks during the previous autumn, but it has now reversed that stance.",
+        "why": "BlackRock attributes this renewed optimism to the broader adoption of artificial intelligence, which it believes has enhanced the appeal of the US stock market.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
       "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
       "source": "Wall Street Journal",
       "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
       "date": "2026-11-30",
       "author": "Becky Peterson",
-      "summary": "A potential merger between SpaceX and Tesla faces scrutiny due to the extensive financial and personal ties between Elon Musk and the board members overseeing the deal. This proposed combination would represent the largest corporate tie-up in history.",
+      "summary": "Potential merger discussions between SpaceX and Tesla face scrutiny due to the significant financial and personal ties between board members and Elon Musk. This proposed deal would represent the largest corporate tie-up in history.",
       "also": [],
       "brief": {
-        "what": "A potential merger between SpaceX and Tesla is being complicated by the fact that most board members have financial or personal connections to Elon Musk. This proposed transaction would be the largest corporate tie-up ever recorded.",
-        "who": "Elon Musk and the boards of directors at SpaceX and Tesla are the primary actors involved in navigating the potential merger.",
-        "context": "The situation highlights concerns regarding corporate independence when board members maintain close relationships with the company's leadership during major structural changes.",
-        "why": "The article states that the board's financial and personal bonds with Musk are testing the independence of the corporate governance process.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "MTU Aero Engines Sees Revenue Surging by 2030 on Aviation, Defense Demand",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/earnings/mtu-aero-engines-sees-revenue-surging-by-2030-on-aviation-defense-demand-9842db77?mod=pls_whats_news_us_business_f",
-      "date": "2026-11-30",
-      "author": "Andrea Figueras",
-      "summary": "MTU Aero Engines projects a significant increase in revenue by 2030, driven by robust demand in the aviation sector and rising defense expenditures across Europe.",
-      "also": [],
-      "brief": {
-        "what": "MTU Aero Engines anticipates a surge in revenue in the coming years, citing strong growth opportunities within the aviation industry and increased defense spending throughout Europe.",
-        "who": "MTU Aero Engines is the primary company driving this growth forecast.",
-        "context": "The company is positioning itself to capitalize on current market trends characterized by high demand for aviation services and elevated defense budgets in the European region.",
-        "why": "The company expects revenue to surge because it is capitalizing on significant growth opportunities stemming from strong demand in the aviation sector and high defense spending in Europe.",
+        "what": "A potential merger between SpaceX and Tesla is being complicated by the close financial and personal relationships between board members and Elon Musk. The proposed transaction would be the largest corporate tie-up ever recorded.",
+        "who": "Elon Musk is the central figure, while the boards of SpaceX and Tesla are the primary entities whose independence is being tested.",
+        "context": "Corporate governance standards require boards to act independently, particularly during major mergers and acquisitions, to ensure the interests of all shareholders are protected.",
+        "why": "The article states that the board ties are testing corporate independence, which is a critical factor in evaluating the legitimacy and fairness of such a massive corporate consolidation.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "aerospace",
       "importance": 1,
-      "title": "FedEx MD-11 overruns runway at Miami airport, triggering ground stop",
+      "title": "Lawmakers question increase in FAA funding request following ground stop",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/house/4818907/congress-lawmakers-50-billion-faa-funding-request-air-traffic-control-ground-stop/",
+      "date": "2026-12-01",
+      "author": "Anna Giaritelli",
+      "summary": "Lawmakers are questioning the FAA's fluctuating funding requests for air traffic control modernization following a recent nationwide ground stop.",
+      "also": [],
+      "brief": {
+        "what": "FAA Administrator Bryan Bedford faced congressional scrutiny regarding the Trump administration's request for $50 billion to overhaul air traffic control systems, a figure that increased from an initial $30 billion request just days prior.",
+        "who": "FAA Administrator Bryan Bedford, Transportation Secretary Sean Duffy, and members of the House Transportation and Infrastructure Subcommittee on Aviation.",
+        "context": "The hearing follows a historic ground stop that occurred last month, which has heightened legislative concern regarding the agency's operational stability and financial planning.",
+        "why": "Lawmakers are demanding clarity on the significant discrepancy in the funding requirements presented by the administration to complete the air traffic control project.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$50 billion",
+          "what": "funding requested to finish the project"
+        },
+        {
+          "figure": "$30 billion",
+          "what": "initial funding requested from Congress"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 1,
+      "title": "Democrats do not want any real immigration enforcement, even at airports",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4819101/democrats-do-not-want-immigration-enforcement-anywhere/",
+      "date": "2026-12-01",
+      "author": "Zachary Faria",
+      "summary": "Representative Pramila Jayapal has publicly called for Immigration and Customs Enforcement to cease operations at airports following the detention of two individuals at Seattle-Tacoma International Airport.",
+      "also": [],
+      "kind": "opinion",
+      "brief": {
+        "what": "Representative Pramila Jayapal (D-WA) stated on X that Immigration and Customs Enforcement (ICE) should not operate within airports after two illegal immigrants were detained at Seattle-Tacoma International Airport. The author argues that this reflects a broader Democratic Party position against immigration enforcement.",
+        "who": "Rep. Pramila Jayapal is a progressive Democrat who opposes the presence of ICE in airports and the deportation of individuals who overstay their visas.",
+        "context": "The incident occurred at Seattle-Tacoma International Airport, a major transit hub where federal agencies perform customs checks and immigration enforcement.",
+        "why": "The author claims that the Democratic Party mainstream position is that immigration enforcement should not exist, citing the detention of two illegal immigrants as the catalyst for Jayapal's statement.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Islander maker Britten-Norman collapses, with 125 jobs lost",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport",
-      "date": "2026-11-26",
-      "author": "Clement Charpentreau",
-      "summary": "A FedEx MD-11 freighter overran a runway at Miami International Airport, causing a temporary ground stop and significant flight disruptions. No injuries were reported among the two crew members on board.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Francesca Regalado and David Ovalle",
-          "date": "2026-11-26",
-          "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
-          "url": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-          "note": "The New York Times headline focuses on the broader impact of flight disruptions at the airport rather than the specific aircraft type involved."
-        }
-      ],
+      "url": "https://www.aerotime.aero/articles/britten-norman-islander-administration-job-losses",
+      "date": "2026-12-01",
+      "author": "Stephen Pope",
+      "summary": "British aircraft manufacturer Britten-Norman has entered administration, resulting in the loss of 125 jobs. The company failed to secure sufficient orders to maintain its recently revived UK production line.",
+      "also": [],
       "brief": {
-        "what": "A FedEx MD-11F freighter overran Runway 26R at Miami International Airport, forcing the closure of three of the airport's four runways and triggering an FAA ground stop. The incident resulted in flight delays lasting into the following morning, though no injuries were reported among the two crew members.",
-        "who": "FedEx Express operated the flight, while the Federal Aviation Administration (FAA) managed the resulting ground stop and investigation coordination.",
-        "context": "This incident follows a series of recent safety events at Miami International Airport, including a fatal freighter overrun in September 2026 and a ground collision between two cargo aircraft in November 2026.",
-        "why": "The aircraft overran the shortest runway at the airport, measuring 2,621 meters, during a landing attempt. FedEx stated they are coordinating with investigators to determine the cause of the event.",
-        "next": "The article doesn't say."
+        "what": "Britten-Norman has entered administration, leading to 125 job losses and the closure of its Southampton office. Administrators from PwC are currently winding down operations while evaluating potential asset sales.",
+        "who": "Britten-Norman is the aircraft manufacturer, while PwC serves as the administrator managing the insolvency process.",
+        "context": "This marks the second insolvency for the business in under three years, following a 2024 rescue led by 4D Capital Partners. The company had recently moved full Islander production back to the Isle of Wight in 2023.",
+        "why": "PwC stated the company could not secure enough new aircraft orders to sustain production. Additionally, directors cited rising energy and labor costs and an inability to raise further investment as primary drivers for the collapse.",
+        "next": "Administrators are assessing whether parts of the business can be sold, leaving the status of remaining aircraft and future factory support for operators uncertain."
       },
       "numbers": [
         {
-          "figure": "2,621 meters",
-          "what": "length of the runway where the overrun occurred"
+          "figure": "125",
+          "what": "jobs lost following the company's collapse"
+        },
+        {
+          "figure": "150",
+          "what": "people employed by the company"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
-      "date": "2026-11-29",
-      "author": "Becky Peterson",
-      "summary": "SpaceX and Tesla are reportedly nearing a merger agreement that would consolidate Elon Musk's corporate holdings. This potential deal is projected to be the largest transaction in history.",
-      "also": [],
-      "brief": {
-        "what": "SpaceX and Tesla are moving toward a merger to consolidate Elon Musk's business empire. The deal is currently positioned to become the largest ever recorded.",
-        "who": "SpaceX and Tesla are the primary entities involved in the potential consolidation of Elon Musk's business interests.",
-        "context": "The companies are currently working toward a deal that would bring together Musk's aerospace and automotive ventures under a single corporate structure.",
-        "why": "The article does not specify the underlying strategic rationale for the merger beyond the goal of consolidating Musk's empire.",
-        "next": "The deal could be finalized before the end of the year."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-      "date": "2026-11-30",
-      "author": "Victor Swezey",
-      "summary": "US Treasury prices declined as investors anticipate further interest rate hikes from the Federal Reserve. The move follows gains in equity and oil markets that increase pressure on central bank policy.",
-      "also": [],
-      "brief": {
-        "what": "Treasury prices fell as traders braced for upcoming jobs data and the Federal Reserve's next policy meeting. The market is currently pricing in a minimum interest rate increase of a quarter-point.",
-        "who": "The Federal Reserve, which is under pressure to adjust monetary policy, and traders who are reacting to broader market trends.",
-        "context": "The Federal Reserve is tasked with managing inflation and economic stability, often utilizing interest rate adjustments to influence market conditions.",
-        "why": "According to the report, gains in US stocks and oil prices are maintaining pressure on the Federal Reserve to continue raising interest rates.",
-        "next": "The Federal Reserve will hold its meeting next week to determine the path of interest rates."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-30/tesla-spacex-merger-talks-novartis-skin-treatment-video",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "Tesla and SpaceX are reportedly nearing a merger agreement following recent reports. Meanwhile, ASML Holding faces potential revenue declines due to proposed US trade restrictions.",
-      "also": [],
-      "brief": {
-        "what": "Tesla and SpaceX are reportedly in discussions regarding a potential merger, while ASML Holding faces a projected 10% revenue shortfall for 2028 linked to proposed US restrictions.",
-        "who": "Elon Musk, who leads both Tesla and SpaceX, and ASML Holding, a semiconductor equipment manufacturer.",
-        "context": "The news follows a weekend report from the Wall Street Journal regarding the potential consolidation of Musk's aerospace and automotive ventures.",
-        "why": "The potential revenue impact for ASML is attributed to proposed US restrictions on trade, while the merger talks are reported as being in the closing stages.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "10%",
-          "what": "potential reduction in ASML Holding 2028 revenue"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Wells Fargo Makes Flurry of Hires in Commodities-Trading Push",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/wells-fargo-makes-flurry-of-hires-in-commodities-trading-push",
-      "date": "2026-11-30",
-      "author": "Devika Krishna Kumar and Yizhu Wang",
-      "summary": "Wells Fargo is expanding its commodities trading division by hiring nearly a dozen new staff members. This initiative is part of a strategic effort to improve the bank's standing among major Wall Street investment firms.",
-      "also": [],
-      "brief": {
-        "what": "Wells Fargo & Co. has recruited nearly a dozen new employees, including senior traders, to bolster its commodities trading operations. This hiring spree occurred over the past year as the firm seeks to enhance its competitive position in the investment banking sector.",
-        "who": "Wells Fargo & Co. is the primary actor, acting to strengthen its market presence.",
-        "context": "The bank is currently executing a broader strategy to climb the ranks of Wall Street's largest investment banks.",
-        "why": "The hiring push is part of a deliberate effort to expand the bank's commodities business and improve its overall standing in the investment banking industry.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-      "date": "2026-11-30",
-      "author": "Joe Rennison and Eshe Nelson",
-      "summary": "The S&P 500 is heading toward its third consecutive month of losses as the recent momentum behind artificial intelligence investments begins to fade. Despite a late-month rally, the index is recording its weakest performance since March.",
+      "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+      "date": "2026-12-01",
+      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe and Sri Muppidi",
+      "summary": "Investors continue to pour capital into Anthropic despite its CEO's public advocacy for stricter government regulation of the artificial intelligence industry.",
       "also": [],
       "brief": {
-        "what": "The S&P 500 is currently on track to conclude its third straight month of declines. This downturn follows a period where the index struggled despite a late-month rally, marking its worst performance since March.",
-        "who": "The S&P 500, a benchmark index representing the performance of large-cap companies in the United States.",
-        "context": "The market is experiencing a shift in sentiment as the previously dominant trade surrounding artificial intelligence begins to unravel, impacting broader equity performance.",
-        "why": "The article attributes the market's poor monthly performance to the unraveling of the artificial intelligence trade.",
+        "what": "Anthropic CEO Dario Amodei has publicly requested that the government implement more rigorous guardrails for the artificial intelligence sector. Despite these calls for increased oversight, investors have continued to purchase shares in the company.",
+        "who": "Dario Amodei, the chief executive of Anthropic, and the investors who remain committed to the firm.",
+        "context": "The artificial intelligence industry is currently facing a debate regarding the balance between rapid technological advancement and the implementation of safety regulations.",
+        "why": "The article does not explicitly state why investors are ignoring the CEO's calls for regulation, noting only that they continue to pile into the company's shares.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Shares in Bovis Homes owner plunge as housebuilder races to raise cash",
+      "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/665f3045-1136-404e-84db-d09370345cce?syn-25a6b1a6=1",
-      "date": "2026-11-30",
+      "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
+      "date": "2026-12-01",
       "author": null,
-      "summary": "Bovis Homes owner is seeking to raise capital to address debt obligations and support ongoing operations amid a stagnant UK housing market. The company's share price dropped significantly following the announcement.",
+      "summary": "Aliko Dangote has successfully raised $2 billion through an initial public offering for his refinery project in Nigeria. The offering attracted significant interest from millions of ordinary Nigerian investors following an extensive advertising campaign.",
       "also": [],
       "brief": {
-        "what": "The owner of Bovis Homes has announced plans to raise funds to reduce its debt burden and maintain operational liquidity. This move comes as the company faces a stagnant UK housing market.",
-        "who": "The embattled housebuilder is the primary actor, seeking to stabilize its financial position.",
-        "context": "The company is operating within a challenging UK housing sector characterized by stagnation, which has necessitated a strategic effort to improve its balance sheet.",
-        "why": "The company is raising funds to reduce debt and fund operations because the UK house market is currently stagnating.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "The UK subsidiary of the Iranian state-owned Bank Sepah has collapsed following the imposition of international sanctions. The lender previously provided financial services to both the Iranian armed forces and the general public.",
-      "also": [],
-      "brief": {
-        "what": "The UK arm of Bank Sepah has collapsed after being targeted by sanctions. The institution was previously responsible for serving the Iranian armed forces and the wider public.",
-        "who": "Bank Sepah, a Tehran-owned lender, is the primary entity involved in the collapse.",
-        "context": "Bank Sepah is a state-owned financial institution based in Tehran that maintains a presence in international markets while serving the Iranian military and civilian sectors.",
-        "why": "The collapse occurred as a direct result of the bank being hit by international sanctions.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
-      "date": "2026-11-28",
-      "author": null,
-      "summary": "President Trump is set to break ground on a major expansion of TSMC's Phoenix semiconductor hub, part of a $265 billion investment initiative to bolster U.S. chip manufacturing. The project is expected to create 21,000 total jobs and address supply chain shortages in the tech and automotive sectors.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Fox Business",
-          "date": "2026-11-28",
-          "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
-          "url": "https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/",
-          "note": "The New York Post headline is nearly identical to the Fox Business headline, framing the story with the same focus on job creation."
-        }
-      ],
-      "brief": {
-        "what": "President Trump will visit Phoenix to initiate the fifth phase of TSMC's semiconductor hub expansion. This project is part of a massive $265 billion investment aimed at increasing domestic chip production, with the administration projecting the creation of 10,000 direct and 11,000 indirect jobs.",
-        "who": "President Donald Trump, TSMC, and Nvidia CEO Jensen Huang are the primary figures, with TSMC serving as the manufacturer expanding its U.S. footprint.",
-        "context": "The expansion follows previous investments, including a $40 billion commitment after the CHIPS and Science Act and a $65 billion pledge supported by federal grants and loans. The site produces logic chips for major tech firms including Nvidia, Apple, and AMD.",
-        "why": "The expansion is intended to address an AI-driven shortage that is currently straining American technology and automotive supply chains.",
+        "what": "Aliko Dangote, Africa's richest man, secured $2 billion in funding for his refinery through a bumper initial public offering. The float saw participation from millions of ordinary Nigerians, driven by a widespread advertising blitz.",
+        "who": "Aliko Dangote is the primary actor behind the refinery project and the associated public offering.",
+        "context": "The refinery project is a major industrial development in Nigeria, and the IPO represents a significant effort to raise capital from both institutional and retail investors.",
+        "why": "The capital was raised to support the development of the refinery, with the high level of participation attributed to an intensive advertising campaign targeting the general public.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "$265 billion",
-          "what": "total investment in U.S. chipmaking capacity"
-        },
-        {
-          "figure": "21,000",
-          "what": "total direct and indirect jobs generated"
-        },
-        {
-          "figure": "40,000",
-          "what": "unique advanced technology construction and trade workers"
-        },
-        {
-          "figure": "12,000 to 15,000",
-          "what": "construction workers employed for the south campus"
-        },
-        {
-          "figure": "$40 billion",
-          "what": "TSMC's tripled investment following the CHIPS Act"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "US tech stocks rise at end of bruising month",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-      "date": "2026-11-30",
-      "author": null,
-      "summary": "US technology stocks experienced a rebound at the conclusion of a volatile month for investors. Market sentiment has been tested by shifting convictions regarding the artificial intelligence trade.",
-      "also": [],
-      "brief": {
-        "what": "US technology stocks rose at the end of November, a month characterized by significant market volatility. This late-month recovery followed a period where investor confidence in the artificial intelligence sector faced notable strain.",
-        "who": "Investors are the primary actors, as their changing conviction regarding the AI trade has driven recent market fluctuations.",
-        "context": "The technology sector has navigated a bruising month of trading, with the broader market grappling with uncertainty surrounding the sustainability and performance of AI-related investments.",
-        "why": "According to the report, the volatility was driven by investors' wavering conviction in the artificial intelligence trade throughout the month.",
-        "next": "The article doesn't say."
-      },
-      "earlier": [
-        {
-          "title": "US Stock Index Futures Rise as CoreWeave Helps Tech Rebound",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-11/us-stock-index-futures-rise-as-coreweave-helps-tech-rebound",
-          "source": "Bloomberg",
-          "date": "2026-11-11"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "S&P 500 November Rout: Insider Buying Surges to Highest Since 2025",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/insider-buying-hits-highest-since-trade-war-as-us-stocks-swoon",
-      "date": "2026-11-30",
-      "author": "Geoffrey Morgan",
-      "summary": "Corporate insiders are aggressively purchasing company stock during the ongoing November market decline. This buying activity has reached its highest level since 2025.",
-      "also": [],
-      "brief": {
-        "what": "Corporate insiders have been purchasing company stocks at a high rate during the November market rout. This surge in insider buying represents the highest level of activity observed since 2025.",
-        "who": "Corporate insiders are the primary actors identified as purchasing stocks during the current market downturn.",
-        "context": "The S&P 500 has experienced a significant decline throughout November, prompting a notable response from company insiders.",
-        "why": "The article indicates that insiders are frantically buying stocks in response to the month's market rout.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit unclaimed: 'We can do better'",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/politics/michael-dell-urges-parents-act-90-25m-trump-accounts-sit-unclaimed-we-can-do-better",
-      "date": "2026-11-29",
-      "author": null,
-      "summary": "Michael Dell is urging parents to activate Trump Accounts for their children, noting that over 90% of the 25 million funded accounts remain unclaimed. The initiative, which includes contributions from figures like Elon Musk, aims to promote financial literacy and long-term investment.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Thomas English",
-          "date": "2026-11-29",
-          "title": "Shockingly few Americans have claimed $250 in Trump accounts for their kids, Michael Dell says — how to do it explained",
-          "url": "https://nypost.com/2026/11/29/us-news/shockingly-few-americans-have-claimed-250-in-trump-accounts-for-their-kids-michael-dell-says/",
-          "note": "The New York Post headline focuses on the specific dollar amount per account and provides a how-to framing for the reader."
-        }
-      ],
-      "brief": {
-        "what": "Michael Dell reported that more than 90% of the 25 million Trump Accounts funded by him and his wife remain unclaimed by parents. These accounts, which received a $250 initial deposit, are invested in S&P 500 tracking funds to encourage financial literacy and long-term wealth building.",
-        "who": "Michael and Susan Dell are the primary donors, with additional support from figures like Elon Musk and SpaceX, who have pledged stock contributions to active accounts.",
-        "context": "Trump Accounts are tax-advantaged investment vehicles for American children under 18. The program includes federal contributions for children born between 2025 and 2028 and allows for private donations to help build a generation of investors.",
-        "why": "Dell stated that the low activation rate is a missed opportunity for families to teach children about compound interest and the power of capitalism, noting that at current activation rates, it would take seven years to process all accounts.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "90%",
-          "what": "percentage of funded Trump Accounts currently unclaimed"
-        },
-        {
-          "figure": "25 million",
-          "what": "number of children's accounts funded by the Dells"
-        },
-        {
-          "figure": "$6.25 billion",
-          "what": "total contribution committed by Michael and Susan Dell"
-        },
-        {
-          "figure": "$250",
-          "what": "amount deposited per eligible child by the Dells"
-        },
-        {
-          "figure": "$1 billion",
-          "what": "total family contributions reached for Trump Accounts"
+          "figure": "$2 billion",
+          "what": "capital raised for the refinery project"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Treasury warns against public sector ‘premium’ over private sector",
-      "source": "City AM",
-      "url": "https://www.cityam.com/treasury-warns-against-public-sector-premium-over-private-sector/",
-      "date": "2026-11-30",
-      "author": "Maurício Alencar",
-      "summary": "The UK Treasury has mandated that public sector pay increases must be funded through existing departmental budgets to avoid additional fiscal strain. Officials warn that exceeding current provisions could necessitate service cuts or job losses.",
-      "also": [],
-      "brief": {
-        "what": "The Treasury has instructed government departments to fund pay rises from existing budgets, explicitly blocking the use of infrastructure funds or rainy day reserves. This directive follows data showing public sector pay growth has reached its highest premium over the private sector since the pandemic, creating an estimated £2bn in additional costs for 2027-28.",
-        "who": "Chancellor John Healey and Treasury officials are managing the fiscal policy, while Pay Review Bodies are tasked with advising on wage settlements.",
-        "context": "The UK government is managing rising debt interest and borrowing pressures, with economists noting that inflation could reach nearly five per cent by mid-2025. The Treasury argues that productivity improvements are the only sustainable path to higher real wages.",
-        "why": "The Treasury claims that large wage increases without corresponding productivity gains threaten frontline services and employment levels. Officials state that current pay awards have already exceeded initial affordability assumptions.",
-        "next": "The upcoming Spending Review will be a critical juncture for the Chancellor as he balances union demands for wage growth against the need for fiscal restraint."
-      },
-      "numbers": [
-        {
-          "figure": "£2bn",
-          "what": "estimated extra costs for 2027-28"
-        },
-        {
-          "figure": "0.4 per cent",
-          "what": "amount public sector employees earned more than business counterparts"
-        },
-        {
-          "figure": "0.9 percentage points",
-          "what": "upward revision of pay estimates"
-        }
-      ]
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "Biologists are learning to love quantum computers. Here’s why",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03882-7",
-      "date": "2026-11-30",
-      "author": "Michael Brooks",
-      "summary": "Life scientists are increasingly exploring quantum computing to model complex biological systems, such as gene regulatory networks and genomic assembly. Researchers are leveraging quantum properties to handle the inherent messiness and interdependence of biological data more effectively than classical methods.",
-      "also": [],
-      "brief": {
-        "what": "Biologists are integrating quantum computing into life sciences to address complex problems that classical computers struggle to solve. Recent milestones include simulating gene regulatory networks and successfully loading a 1,700-base viral genome onto a 156-qubit IBM quantum computer using a new compression technique.",
-        "who": "Lara Jehi of the Cleveland Clinic, Jeannette Garcia of IBM Research, biologist James Cai, and computer scientist Sergii Strelchuk are leading efforts to apply quantum systems to biological research.",
-        "context": "Quantum computing utilizes phenomena like superposition and entanglement to process information differently than classical computers. While large-scale, fault-tolerant quantum machines are not yet available, researchers are developing hybrid approaches and algorithms to improve data-intensive biological modeling.",
-        "why": "Experts like Jeannette Garcia argue that the chaotic, interconnected nature of biology is better suited for quantum simulation than classical computing, which often requires over-simplification of complex interactions.",
-        "next": "Researchers aim to refine these techniques to eventually achieve a practical quantum advantage in various life-science applications."
-      },
-      "numbers": [
-        {
-          "figure": "1,700-base",
-          "what": "length of the hepatitis D virus genome"
-        },
-        {
-          "figure": "117 qubits",
-          "what": "number of qubits used to load genomic data"
-        },
-        {
-          "figure": "156-qubit",
-          "what": "total capacity of the IBM quantum computer"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03889-0",
-      "date": "2026-11-30",
-      "author": "Elizabeth Gibney",
-      "summary": "Space agencies and metrologists are debating the establishment of a standardized lunar time zone to support upcoming moon missions. Disagreements persist over whether to prioritize mathematical precision or operational practicality for navigation systems.",
-      "also": [],
-      "brief": {
-        "what": "Global space agencies and metrologists are struggling to define an official lunar time standard, which is necessary because lunar clocks run 56 microseconds faster per day than Earth clocks due to general relativity. Without a unified system, navigation errors could reach 17 kilometres, complicating future lunar operations.",
-        "who": "NASA, the European Space Agency (ESA), and the International Bureau of Weights and Measurements (BIPM) are the primary organizations attempting to resolve the standard.",
-        "context": "As lunar exploration increases, current reliance on Earth-based Coordinated Universal Time (UTC) is becoming insufficient. Relativistic effects caused by the Moon's lower mass require specialized timing adjustments for satellite navigation.",
-        "why": "Metrologists prefer a mathematically simple reference based on the Moon's center, while space agencies favor a practical system based on the lunar geoid to simplify operational conversions.",
-        "next": "NASA and the ESA plan to deploy satellite-navigation craft by 2029 that will require a functional lunar time standard."
-      },
-      "numbers": [
-        {
-          "figure": "56 microseconds per day",
-          "what": "rate at which lunar clocks run faster"
-        },
-        {
-          "figure": "17 kilometres",
-          "what": "potential navigation error without relativistic adjustments"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Science spies: researchers have long been at the centre of espionage",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03771-z",
-      "date": "2026-11-30",
-      "author": "Elizabeth Gibney",
-      "summary": "Recent reports regarding Nvidia's CEO highlight how leading technology firms have become primary targets for global espionage. Historical cases demonstrate that scientific and technical intelligence has long been used to gain strategic, military, and economic advantages.",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "date": "2026-12-01",
+      "author": "Tonya Mosley",
+      "summary": "Treasury Secretary Scott Bessent is leveraging his background as a former hedge fund manager to execute aggressive economic policies, including efforts to dismantle Iran's oil revenue. Despite public skepticism regarding the economy, Bessent maintains that data-driven indicators suggest underlying prosperity.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "Allegations that Nvidia CEO Jensen Huang was targeted in a Chinese intelligence operation have underscored the vulnerability of major tech companies to espionage. While evidence of direct foreign security service involvement remains unconfirmed, experts note that AI and advanced technology are now critical assets for global profit and influence.",
-        "who": "Jensen Huang, CEO of Nvidia; Emily de La Bruyère of Horizon Advisory; and historical figures including Klaus Fuchs, Adolf Tolkachev, and Melita Norwood.",
-        "context": "Espionage has historically targeted scientific knowledge to secure military or economic superiority, as seen in Cold War-era leaks involving nuclear research and radar electronics. These activities often aimed to accelerate domestic programs or provide strategic advantages to rival nations.",
-        "why": "According to Emily de La Bruyère, technology firms are targeted because advances in science and technology are essential for capturing markets and global influence. Historically, spies like Tolkachev acted out of personal resentment or ideological alignment, while others sought to shift the balance of power.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "US$2 billion",
-          "what": "estimated savings for the US military by stopping or reorienting resea"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "date": "2026-11-29",
-      "author": "Justin Scheck, Lynsey Addario, Arlette Bashizi, Adam Ferguson and Federico Rios",
-      "summary": "Record-breaking demand for gold has spurred a surge in illegal mining operations. These unregulated sites are increasingly serving as breeding grounds for lethal disease outbreaks.",
-      "also": [],
-      "brief": {
-        "what": "Illegal mining activity has expanded significantly to satisfy record-breaking global demand for gold. These mining sites are now acting as incubators for some of the world's most dangerous diseases.",
-        "who": "Illegal miners are the primary actors driving the expansion of these unregulated operations.",
-        "context": "The global market for gold has reached record price levels, creating a strong economic incentive for illicit extraction activities.",
-        "why": "The article states that the boom in illegal mining is a direct response to the record-breaking demand for the precious metal.",
+        "what": "Treasury Secretary Scott Bessent is actively managing U.S. economic policy and international sanctions, specifically targeting Iran's oil exports to force political concessions. He has also diverged from traditional norms by engaging in extensive, independent campaigning for Republican congressional candidates.",
+        "who": "Scott Bessent is the U.S. Treasury Secretary and a former investor for George Soros who has become a prominent figure in the MAGA movement. Jason Zengerle is a New Yorker staff writer who profiled Bessent's economic strategies and political evolution.",
+        "context": "Bessent transitioned from a successful career on Wall Street to a key role in the Trump administration, positioning himself as a champion of 'Main Street' interests. His approach relies on 'revealed preference' data from financial institutions to argue that the economy is stronger than public sentiment suggests.",
+        "why": "Bessent believes that aggressive economic pressure will eventually cause the Iranian economy to collapse, and he views his market-based strategies as a necessary pushback against 'elite consensus.'",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/fox-news-politics/mamdani-targets-amazon-black-friday-150k-customers-push-back-against-delivery-crackdown",
-      "date": "2026-11-27",
-      "author": null,
-      "summary": "New York City Mayor Zohran Mamdani is pushing for the Delivery Protection Act, a bill that would impose new licensing and employment requirements on delivery companies. Amazon warns the legislation will increase consumer costs, threaten local jobs, and disrupt delivery operations.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Hannah Fierick",
-          "date": "2026-11-27",
-          "title": "Mamdani and Amazon trade barbs on Black Friday over contentious delivery worker bill",
-          "url": "https://nypost.com/2026/11/27/us-news/mamdani-and-amazon-trade-barbs-on-black-friday-over-contentious-delivery-worker-bill/",
-          "note": "The New York Post headline focuses on the interpersonal conflict and the specific legislative dispute between the Mayor and the company."
-        }
-      ],
+      "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/earnings/okta-lifts-outlook-as-revenue-grows-ai-offerings-ramp-up-36fe0fd8?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-01",
+      "author": "Elias Schisgall",
+      "summary": "Okta has raised its financial outlook following strong performance in its core identity management business. The company is also seeing increased momentum from its expanding artificial intelligence offerings.",
+      "also": [],
       "brief": {
-        "what": "Mayor Zohran Mamdani is advocating for the Delivery Protection Act, which would mandate new licensing and direct employment requirements for delivery operators in New York City. Amazon claims the bill would force them to end partnerships with over 40 small delivery businesses and increase costs for consumers by up to $664 annually.",
-        "who": "Mayor Zohran Mamdani and City Councilmember Tiffany Cabán are the primary proponents of the legislation, while Amazon and the International Brotherhood of Teamsters are key stakeholders involved in the debate over labor practices and operational costs.",
-        "context": "The legislation aims to regulate delivery operations by requiring direct employment and city licensing, which Amazon argues would effectively dismantle its current subcontracting model and the Amazon Flex program.",
-        "why": "Mamdani argues the bill is necessary to improve worker and pedestrian safety and protect labor rights. Conversely, Amazon asserts the bill is economically damaging, citing potential job losses and price hikes, and claims the city has ignored invitations to tour its facilities to understand the current operational model.",
-        "next": "The legislation remains under discussion with City Council members, and Amazon continues to lobby against the bill as written."
+        "what": "Okta reported positive financial results and subsequently raised its outlook for the company. This growth is attributed to the successful execution of its core identity management business and the scaling of new AI-driven products.",
+        "who": "Eric Kelleher, the President and Operating Chief of Okta, provided the update on the company's performance.",
+        "context": "Okta operates within the cybersecurity sector, focusing specifically on identity management solutions for enterprise clients.",
+        "why": "According to Eric Kelleher, the improved outlook and results are a direct reflection of strong execution within the company's core business segments.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "environment",
+      "importance": 1,
+      "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-01",
+      "author": "Costas Paris",
+      "summary": "The International Maritime Organization failed to adopt a proposed net-zero emissions framework for the shipping industry. Despite support from approximately 80 countries, the initiative did not secure enough backing to move forward.",
+      "also": [],
+      "brief": {
+        "what": "The International Maritime Organization (IMO) has delayed the implementation of new green shipping regulations. A proposal to establish a net-zero emissions framework failed to pass during a special meeting, despite receiving support from 80 countries.",
+        "who": "The International Maritime Organization, the global body responsible for regulating shipping, and the coalition of 80 countries that advocated for the new environmental framework.",
+        "context": "The maritime industry is under increasing pressure to reduce its carbon footprint, with various nations pushing for stricter international standards to reach net-zero emissions.",
+        "why": "The proposal failed because the support from the 80 participating countries was insufficient to meet the requirements for adopting the new framework at the special meeting.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "150,000",
-          "what": "Amazon customers who emailed City Council members opposing the bill"
-        },
-        {
-          "figure": "$409 to $664",
-          "what": "estimated annual consumer cost increase per household"
-        },
-        {
-          "figure": "5,000-plus",
-          "what": "New Yorkers employed by small delivery businesses working with Amazon"
-        },
-        {
-          "figure": "$5",
-          "what": "potential price increase per order cited by Amazon"
-        },
-        {
-          "figure": "35.7%",
-          "what": "improvement in Amazon's serious crash rate in New York City"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Amazon Urges NYC Customers to Oppose Mamdani-Backed Delivery Bill",
-          "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54?mod=pls_whats_news_us_business_f",
-          "source": "Wall Street Journal",
-          "date": "2026-11-20"
+          "figure": "80 countries",
+          "what": "nations supporting the net-zero emissions framework"
         }
       ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Youngsters are AI-proofing their future careers",
+      "source": "The Economist",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+      "date": "2026-12-01",
+      "author": null,
+      "summary": "Young professionals are proactively adjusting their educational focus to mitigate the potential impact of artificial intelligence on future career prospects. This shift in learning priorities is occurring even before the technology fully disrupts the broader labor market.",
+      "also": [],
+      "brief": {
+        "what": "Young workers are actively changing their educational paths and skill acquisition strategies in anticipation of future AI-driven disruptions to the labor market.",
+        "who": "Young professionals are the primary actors, adapting their learning behaviors to navigate an evolving technological landscape.",
+        "context": "The integration of artificial intelligence into the workplace is expected to fundamentally alter job requirements and professional roles.",
+        "why": "The shift is occurring as a preemptive measure to ensure career resilience before AI technology fully transforms the jobs market.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 1,
+      "title": "Rick Scott looking at ways to ‘best serve the country’ as book release raises 2028 speculation",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/senate/4819449/rick-scott-looking-at-ways-to-best-serve-the-country-as-book-release-raises-2028-speculation/",
+      "date": "2026-12-01",
+      "author": "Ramsey Touchberry",
+      "summary": "Senator Rick Scott is fueling speculation about a potential 2028 presidential run following the announcement of an upcoming book release. The Florida Republican is currently evaluating his future political path while other potential candidates follow similar strategies.",
+      "also": [],
+      "brief": {
+        "what": "Senator Rick Scott is generating political speculation regarding a 2028 presidential bid as he prepares to release a new book. He has publicly stated he is currently looking at ways he can best serve the country.",
+        "who": "Rick Scott, a second-term senator from Florida, former governor, and Navy veteran, is the primary subject of the report.",
+        "context": "The release of memoirs by political figures is a common precursor to campaign announcements, with various potential contenders on both sides of the aisle currently engaging in similar activities.",
+        "why": "Scott is evaluating his future role in government, though he has not explicitly confirmed a presidential campaign.",
+        "next": "The article doesn't say."
+      }
     }
   ]
 }
