@@ -1,278 +1,366 @@
 {
-  "generated": "2026-12-01",
-  "window": "2026-11-24 to 2026-12-01",
+  "generated": "2026-12-03",
+  "window": "2026-11-26 to 2026-12-03",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-02",
-    "label": "Wed 02 Dec · change on the day",
+    "asof": "2026-12-03",
+    "label": "Thu 03 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "7,404.20",
-        "change": "+0.81%"
+        "value": "7,401.26",
+        "change": "-0.04%"
       },
       {
         "name": "Dow",
-        "value": "50,935.33",
-        "change": "+0.22%"
+        "value": "51,257.32",
+        "change": "+0.63%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,800.047",
-        "change": "+1.31%"
+        "value": "24,689.012",
+        "change": "-0.45%"
       },
       {
         "name": "CAC 40",
-        "value": "8,217.69",
-        "change": "+0.83%"
+        "value": "8,359.09",
+        "change": "UNCH"
       },
       {
         "name": "DAX",
-        "value": "25,558.80",
-        "change": "+0.73%"
+        "value": "25,801.24",
+        "change": "UNCH"
       },
       {
         "name": "Brent oil",
-        "value": "$94.76",
-        "change": "+4.78%"
+        "value": "$95.29",
+        "change": "-0.04%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "5.066%",
+        "value": "5.084%",
         "change": "+0.01 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.086",
-        "change": "+0.0368%"
+        "value": "1.0815",
+        "change": "-0.203%"
       }
     ]
   },
   "week": [
     {
-      "text": "Warren Buffett, the renowned investor and longtime leader of Berkshire Hathaway, has died at the age of 96. He is remembered for his patient value-investing philosophy and for transforming a struggling textile firm into a trillion-dollar holding company.",
+      "text": "Nvidia faces increased scrutiny and market volatility following CEO Jensen Huang's testimony regarding the smuggling of AI chips into China. This development coincides with broader concerns about the impact of AI on the labor market and corporate stability.",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss"
+        "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+        "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+        "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1"
       ]
     },
     {
-      "text": "Nvidia CEO Jensen Huang testified before Congress, denying he shared sensitive company information with a suspected Chinese intelligence asset during an extramarital affair. The hearing also addressed concerns regarding the potential diversion of advanced Nvidia chips to restricted Chinese entities.",
+      "text": "The aviation industry is grappling with significant operational and financial challenges, including Ford's massive vehicle recall, Norse Atlantic's bankruptcy, and new FAA safety restrictions on Airbus A220s. Additionally, the Trump administration is pressuring L3Harris over recent nationwide ground stops.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+        "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
+        "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction",
+        "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f"
       ]
     },
     {
-      "text": "Ford will cease vehicle production at its historic Cologne factory by 2028, citing persistent unprofitability and intense competition from Chinese manufacturers. The decision impacts 2,300 jobs and marks the end of over a century of German carmaking for the company.",
+      "text": "Media and technology companies are undergoing significant restructuring, with Business Insider and Flock announcing major layoffs linked to AI disruption and regulatory backlash. Meanwhile, the UK Supreme Court has overturned a major patent ruling against Apple.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+        "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+        "https://www.cityam.com/supreme-court-scraps-apples-374m-patent-bill-in-optis-battle/"
       ]
     },
     {
-      "text": "Commerce Secretary Howard Lutnick is reportedly refusing to testify before lawmakers regarding chip exports to China. The situation follows a scandal involving Nvidia's sales in the region.",
+      "text": "Vietnam is actively pursuing a trade agreement with the United States to maintain its position as a key manufacturing hub amid shifting global supply chains. Concurrently, the Canadian government is responding to an AI-enabled cyberattack on its public digital infrastructure.",
       "urls": [
-        "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+        "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+        "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+        "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
       ]
     },
     {
-      "text": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating subsidiary after failing to secure necessary short-term funding. The move follows the termination of lease agreements for the airline's entire fleet of Boeing 787-9 aircraft.",
+      "text": "The investment community is mourning the death of Warren Buffett while observing shifts in global market strategies, including a move toward Japanese equities and a cooling of the AI-driven stock rally. In the political sphere, Israel's government formation remains deadlocked.",
       "urls": [
-        "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy"
+        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
+        "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+        "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
       ]
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-12-06",
+      "when": "",
+      "label": "Deadline for Gadi Eisenkot to form an Israeli government",
+      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+    },
+    {
+      "date": "2026-12-21",
+      "when": "",
+      "label": "Deadline for operators to incorporate Airbus A220 flight manual restrictions",
+      "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction"
+    },
+    {
+      "date": "2027-01-01",
+      "when": "January 2027",
+      "label": "Earliest possible resumption of Army helicopter flights in DC",
+      "url": "https://www.washingtonexaminer.com/policy/defense/4805462/pentagon-delay-dc-helicopter-flights-faa/"
+    },
+    {
+      "date": "2027-03-31",
+      "when": "Q1 2027",
+      "label": "Business Insider to launch new premium subscription tier",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+    },
+    {
+      "date": "2027-06-30",
+      "when": "First half of 2027",
+      "label": "Supreme Court decision expected on assault-style rifle bans",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2027-12-31",
+      "when": "Late 2027",
+      "label": "Basalt Space to launch Lux-1 mission and participate in Talisman Sabre",
+      "url": "https://spacenews.com/basalt-space-why-were-here/"
+    }
+  ],
   "items": [
     {
       "topic": "business",
       "importance": 3,
-      "title": "Warren Buffett",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
-      "date": "2026-12-01",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02",
       "author": null,
-      "summary": "Warren Buffett, the renowned investor and longtime leader of Berkshire Hathaway, has died at the age of 96. He is remembered for his patient value-investing philosophy and for transforming a struggling textile firm into a trillion-dollar holding company.",
+      "summary": "Warren Buffett, the legendary investor and former CEO of Berkshire Hathaway, has died at age 96. He is remembered for his value investing philosophy and his commitment to philanthropy.",
       "also": [
         {
-          "source": "Wall Street Journal",
-          "author": "Will Flannigan",
-          "date": "2026-12-01",
-          "title": "Legendary Investor Warren Buffett Dead at 96",
-          "url": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal, Bloomberg, and New York Post headlines all emphasize his status as a 'legendary' investor and his age at death."
+          "source": "The New York Times",
+          "author": "Keith Collins and Michael J. de la Merced",
+          "date": "2026-12-02",
+          "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
+          "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
+          "note": "The New York Times focuses on the specific brands owned by Berkshire Hathaway in one headline and his status as a billionaire investor in another."
         },
         {
-          "source": "Bloomberg",
-          "author": "Noah Buhayar and Alex Rajbhandari",
-          "date": "2026-12-01",
-          "title": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
-        },
-        {
-          "source": "New York Post",
-          "author": "Ariel Zilber",
-          "date": "2026-12-01",
-          "title": "Legendary investor Warren Buffett dead at 96",
-          "url": "https://nypost.com/2026/12/01/business/legendary-investor-warren-buffett-dead-at-96/"
+          "source": "The New York Times",
+          "author": "Andrew Ross Sorkin and Michael J. de la Merced",
+          "date": "2026-12-02",
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
         }
       ],
       "brief": {
-        "what": "Warren Buffett, the chairman emeritus of Berkshire Hathaway, has passed away at 96. Under his leadership, the company achieved an average annual return of 20 percent and reached a $1 trillion valuation in 2024.",
-        "who": "Warren Buffett was a legendary investor and the longtime CEO of Berkshire Hathaway. Greg Abel, his hand-picked successor, took over as CEO in late 2025.",
-        "context": "Buffett was known for 'value investing,' a philosophy learned from Benjamin Graham that focuses on holding undervalued stocks for long-term growth. He transformed Berkshire Hathaway from a textile manufacturer into a massive holding company for diverse industries.",
-        "why": "Buffett died at 96, with his company stating he passed away peacefully. He had previously stepped down as CEO in May 2025, noting in a final letter that his health was in a downward slope.",
+        "what": "Warren Buffett, the renowned investor who transformed Berkshire Hathaway into a trillion-dollar conglomerate, has died at 96. His career was defined by a value investing strategy that focused on long-term fundamentals, and he was widely celebrated for his integrity and commitment to donating 99% of his wealth.",
+        "who": "Warren Buffett was the long-time CEO and chairman of Berkshire Hathaway, a company he built into a massive holding firm. His son, Howard Buffett, currently serves as the chairman of the board.",
+        "context": "Buffett was a global icon in finance, known as the 'Oracle of Omaha' for his investment success and his annual letters to shareholders. He recently stepped down from his leadership roles at Berkshire Hathaway, with Greg Abel succeeding him as CEO.",
+        "why": "Buffett died peacefully, according to a statement from Berkshire Hathaway. Tributes from global leaders and business figures highlighted his influence on modern capitalism and his personal humility.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "$150bn",
-          "what": "net worth at the time of death"
+          "figure": "$157.5bn",
+          "what": "net worth at the time of leaving Berkshire Hathaway"
         },
         {
-          "figure": "$1 trillion",
-          "what": "valuation reached by Berkshire Hathaway in 2024"
+          "figure": "99%",
+          "what": "percentage of his fortune pledged to be given away"
         },
         {
-          "figure": "20 percent",
-          "what": "average annual return achieved by Berkshire Hathaway"
+          "figure": "$1.3bn",
+          "what": "amount committed by his son to Ukraine humanitarian relief"
         },
         {
-          "figure": "$60bn",
-          "what": "value of charitable donations in stock"
-        },
+          "figure": "$31,500",
+          "what": "purchase price of his Omaha home 70 years ago"
+        }
+      ],
+      "earlier": [
         {
-          "figure": "0.2 percent",
-          "what": "decline in Berkshire Hathaway's popular share class"
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+          "source": "The New York Times",
+          "date": "2026-12-01"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 3,
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02",
       "author": null,
-      "summary": "Nvidia CEO Jensen Huang testified before Congress, denying he shared sensitive company information with a suspected Chinese intelligence asset during an extramarital affair. The hearing also addressed concerns regarding the potential diversion of advanced Nvidia chips to restricted Chinese entities.",
+      "summary": "Ford is recalling over 700,000 vehicles in the U.S. due to a defect that may cause carbon monoxide to leak into the cabin. The issue is potentially linked to two deaths and affects specific Ford Escape and Bronco Sport models.",
       "also": [
         {
-          "source": "Wall Street Journal",
-          "author": "Amrith Ramkumar",
-          "date": "2026-12-01",
-          "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
-          "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal headline focuses specifically on the CEO's denial regarding the individual, whereas the Financial Times headline emphasizes the denial of sharing sensitive information."
+          "source": "The New York Times",
+          "author": "Aruni Soni",
+          "date": "2026-12-02",
+          "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+          "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+          "note": "The New York Times focuses on the safety defect aspect, while the Wall Street Journal highlights the specific link to two fatalities."
         },
         {
-          "source": "Financial Times",
+          "source": "Wall Street Journal",
+          "author": "Sean O’Kane",
+          "date": "2026-12-02",
+          "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+          "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "source": "Wall Street Journal",
+          "author": "Sean O’Kane",
+          "date": "2026-12-02",
+          "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+          "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
+        }
+      ],
+      "brief": {
+        "what": "Ford has issued a recall for 704,152 vehicles, specifically 2020-2022 Ford Escape SUVs and 2021-2024 Ford Bronco Sport models, due to a potential carbon monoxide leak. The defect involves a crack in the engine's catalytic converter inlet cone, which can allow exhaust fumes to enter the cabin during extended idling.",
+        "who": "Ford is the manufacturer issuing the recall, while the National Highway Traffic Safety Administration (NHTSA) is the regulatory agency overseeing the safety defect reports.",
+        "context": "The recall follows an investigation triggered by reports of exhaust odors and noise, which was later expanded after Ford's legal team was informed of two deaths involving a 2022 Bronco Sport.",
+        "why": "Ford initiated the recall after identifying a potential defect in the catalytic converter inlet cone that poses a risk of carbon monoxide poisoning, particularly when vehicles are idling for long periods.",
+        "next": "Owners are advised to check their vehicle identification numbers on Ford's website and contact dealers if they notice exhaust odors, noise, or warning lights."
+      },
+      "numbers": [
+        {
+          "figure": "704,152 vehicles",
+          "what": "total number of vehicles included in the recall"
+        },
+        {
+          "figure": "18%",
+          "what": "percentage of recalled vehicles believed to have the defect"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 3,
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02",
+      "author": null,
+      "summary": "The US Supreme Court heard arguments regarding the constitutionality of state-level bans on assault-style rifles. The ruling could determine the future of firearm regulations across the country.",
+      "also": [
+        {
+          "source": "NPR",
+          "author": "Nina Totenberg",
+          "date": "2026-12-02",
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+          "note": "NPR frames the story as a test of AR-15-style weapon bans."
+        },
+        {
+          "source": "Al Jazeera",
           "author": null,
-          "date": "2026-12-01",
-          "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-          "note": "The Financial Times headline frames the story by highlighting the denial of sharing sensitive information with a suspected spy."
+          "date": "2026-12-03",
+          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+          "note": "Al Jazeera focuses on the court weighing a challenge to the bans."
+        },
+        {
+          "source": "Reason",
+          "author": "Liz Wolfe",
+          "date": "2026-12-02",
+          "title": "Court Weighs Gun Bans",
+          "url": "https://reason.com/2026/12/02/court-weighs-gun-bans/",
+          "note": "Reason frames the story as the court weighing gun bans."
         }
       ],
       "brief": {
-        "what": "Nvidia CEO Jensen Huang appeared before two congressional committees to address allegations that he shared confidential information with a suspected Chinese spy and to answer questions about whether the company's advanced chips were illicitly diverted to China. Following his recent reinstatement as CEO, Huang denied providing sensitive data to the individual and maintained that Nvidia has complied with all national security and export control laws.",
-        "who": "Jensen Huang, the CEO of Nvidia; Alice Huang, a former executive at Nvidia customer Megaspeed; and members of the US Congress.",
-        "context": "Huang was recently forced to resign following revelations of extramarital affairs but was reinstated with support from President Donald Trump, who cited concerns over a potential market collapse. The company is currently under scrutiny regarding its compliance with US export controls on high-end technology.",
-        "why": "The hearing was convened to investigate national security risks and determine what the company's leadership knew about potential technology diversion to banned entities. Huang stated he was never briefed by the government about the individual's alleged intelligence ties.",
-        "next": "Nvidia is expanding its national security and export control compliance programs, including the appointment of a new chief compliance officer and a vice president of global intelligence."
+        "what": "The Supreme Court is reviewing challenges to state and local bans on assault-style rifles, specifically the AR-15. These laws are currently in effect in 11 states and the District of Columbia.",
+        "who": "The case involves pro-gun challengers and government representatives from Connecticut and Cook County, Illinois, with the Trump administration's Solicitor General arguing against the bans.",
+        "context": "The court is navigating the precedent set by the 2008 District of Columbia vs. Heller case, which established that private gun ownership for self-defense is constitutionally protected, while debating whether assault-style rifles fall under 'common use' or 'dangerous and unusual' categories.",
+        "why": "The court is examining whether these specific firearms are protected under the Second Amendment, with justices weighing arguments about their lethality versus their popularity among law-abiding citizens.",
+        "next": "A decision is expected in the first half of next year."
       },
       "numbers": [
         {
-          "figure": "2.7%",
-          "what": "increase in Nvidia share price during Tuesday trading"
-        },
-        {
-          "figure": "33 years",
-          "what": "time since Jensen Huang co-founded Nvidia"
+          "figure": "11 US states",
+          "what": "number of states that have banned AR-15-style rifles"
         }
       ]
     },
     {
-      "topic": "business",
-      "importance": 3,
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01",
-      "author": null,
-      "summary": "Ford will cease vehicle production at its historic Cologne factory by 2028, citing persistent unprofitability and intense competition from Chinese manufacturers. The decision impacts 2,300 jobs and marks the end of over a century of German carmaking for the company.",
-      "also": [
-        {
-          "source": "Wall Street Journal",
-          "author": "The Editorial Board",
-          "date": "2026-12-01",
-          "title": "Opinion | The End of Ford in Germany",
-          "url": "https://www.wsj.com/opinion/germany-ford-cologne-closes-electric-vehicles-21681ae0?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal frames the story as an opinion piece in one instance, while the other headline focuses on the historical significance of the century-long tenure."
-        },
-        {
-          "source": "Wall Street Journal",
-          "author": "Dominic Chopping",
-          "date": "2026-12-01",
-          "title": "Ford to End a Century of Vehicle Production in Germany",
-          "url": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f"
-        }
-      ],
-      "brief": {
-        "what": "Ford is ending car production at its flagship Cologne plant by June 2028, a site that previously received a £1.5bn investment to support an annual capacity of 250,000 electric vehicles. The move impacts 2,300 employees and concludes over 100 years of German manufacturing for the automaker.",
-        "who": "Ford, the US automotive giant, is the primary actor, while Chinese manufacturers like BYD and Chery are identified as key competitive pressures.",
-        "context": "The European automotive sector is facing significant headwinds, including high operational costs and rising market share for Chinese brands. This follows a broader industry trend of factory closures, such as Volkswagen's recent decision to shutter its Dresden facility.",
-        "why": "Ford stated that high labour, energy, and material costs, combined with regulatory requirements, make Germany an expensive manufacturing location. The company also cited intense competition from Chinese manufacturers that benefit from lower costs and government support.",
-        "next": "Ford will continue to operate its Merkenich facility in Cologne for engineering, parts, sales, and marketing, and plans to continue producing parts at the main site beyond 2028."
-      },
-      "numbers": [
-        {
-          "figure": "2,300",
-          "what": "jobs affected by the production closure"
-        },
-        {
-          "figure": "250,000",
-          "what": "annual electric vehicle production capacity"
-        },
-        {
-          "figure": "£1.5bn",
-          "what": "investment to convert the facility for EVs"
-        }
-      ]
-    },
-    {
-      "topic": "business",
+      "topic": "aerospace",
       "importance": 2,
-      "title": "Senator Says Lutnick Refusing to Testify On Chip Exports",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-      "date": "2026-12-01",
-      "author": "Robert Jimison and Ana Swanson",
-      "summary": "Commerce Secretary Howard Lutnick is reportedly refusing to testify before lawmakers regarding chip exports to China. The situation follows a scandal involving Nvidia's sales in the region.",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "Orange County officials voted to rename John Wayne Airport back to its original title following controversy over the actor's past racist remarks. The decision faces opposition from federal officials and local representatives who seek to maintain the current branding.",
       "also": [
         {
-          "source": "The Washington Post",
-          "author": "Riley Beggin",
-          "date": "2026-12-01",
-          "title": "GOP senator floats Lutnick subpoena in Nvidia case",
-          "url": "https://www.washingtonpost.com/business/2026/12/01/gop-senator-floats-lutnick-subpoena-nvidia-case/",
-          "note": "The Washington Post highlights the potential use of a subpoena, whereas the New York Times focuses on the refusal to testify."
-        },
-        {
-          "source": "New York Post",
-          "author": "Taylor Herzlich",
-          "date": "2026-12-01",
-          "title": "Commerce Secretary Howard Lutnick refuses to testify about China chip sales, senator says",
-          "url": "https://nypost.com/2026/12/01/business/commerce-secretary-howard-lutnick-refuses-to-testify-about-china-chip-sales-senator-says/",
-          "note": "The New York Post explicitly names Howard Lutnick in the headline and emphasizes the specific topic of China chip sales."
+          "source": "Simple Flying",
+          "author": "Paul Hartley",
+          "date": "2026-12-02",
+          "title": "John Wayne Airport To Be Renamed Over Racial Comments, LA 2028 Olympics Recognition",
+          "url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
+          "note": "Simple Flying frames the story by highlighting the connection to the upcoming LA 2028 Olympics and the broader context of the renaming decision."
         }
       ],
       "brief": {
-        "what": "Commerce Secretary Howard Lutnick is reportedly declining to testify before lawmakers concerning chip exports to China. This development follows a scandal involving Nvidia's sales practices in the Chinese market.",
-        "who": "Howard Lutnick, the Commerce Secretary, is the primary subject, while lawmakers are seeking his testimony regarding the chip export controversy.",
-        "context": "The inquiry stems from a scandal involving Nvidia and its sales of chips to China, which has drawn scrutiny from government officials regarding export compliance and national security.",
-        "why": "The article states that lawmakers intended to question the Commerce Secretary about chip sales to China following the Nvidia scandal.",
-        "next": "The article doesn't say."
-      }
+        "what": "The Orange County Board of Supervisors voted 3-2 to rename John Wayne Airport (SNA) back to Orange County Airport. The move follows resurfaced 1971 interview comments by the actor regarding white supremacy and other discriminatory views.",
+        "who": "The Orange County Board of Supervisors, President Donald Trump, and Representative Ken Calvert are the primary actors involved in the dispute over the airport's identity.",
+        "context": "The airport was originally named after John Wayne in 1979 to honor his local roots. The current effort to rebrand is being challenged by Republican officials who view the change as politically motivated cancel culture.",
+        "why": "Board Chairman Doug Chaffee stated the rebrand aims to promote the county by focusing on location rather than a specific individual. Conversely, opponents argue the move is an unnecessary political action.",
+        "next": "The decision requires approval from the Federal Aviation Administration, while Representative Ken Calvert has introduced legislation to mandate the airport retain its current name for federal purposes."
+      },
+      "numbers": [
+        {
+          "figure": "3-2",
+          "what": "vote count by Orange County officials"
+        },
+        {
+          "figure": "9ft",
+          "what": "height of the bronze statue"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Pentagon delays DC helicopter flights amid FAA safety standoff",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/defense/4805462/pentagon-delay-dc-helicopter-flights-faa/",
+      "date": "2026-12-03",
+      "author": "Sophia Bangura",
+      "summary": "The U.S. Army has postponed the resumption of helicopter training flights near Ronald Reagan Washington National Airport until at least 2027. This decision follows significant opposition from federal aviation regulators and lawmakers regarding safety concerns.",
+      "also": [
+        {
+          "source": "AeroTime",
+          "author": "Stephen Pope",
+          "date": "2026-12-02",
+          "title": "US Army delays restart of helicopter training flights near Reagan National",
+          "url": "https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay",
+          "note": "AeroTime frames the story specifically around the impact on Army training schedules rather than the broader political standoff."
+        }
+      ],
+      "brief": {
+        "what": "The U.S. Army has officially delayed the restart of helicopter training flights near Ronald Reagan Washington National Airport, pushing the timeline to at least January 2027. This move follows a period of intense backlash from lawmakers and federal aviation regulators.",
+        "who": "The U.S. Army is the primary actor, while the Federal Aviation Administration and Senate aviation subcommittee chairman Sen. Jerry Moran are the key regulatory and legislative figures involved.",
+        "context": "The Army had initially proposed a December restart for these training operations, but the plan faced scrutiny regarding safety and airspace management near the busy Washington D.C. airport.",
+        "why": "The delay is occurring to allow for additional interagency coordination, with the Army confirming that no flights will proceed without formal approval from the Federal Aviation Administration.",
+        "next": "The Army will continue coordination efforts, with no flight operations expected to resume before January 2027."
+      },
+      "numbers": [
+        {
+          "figure": "January 2027",
+          "what": "earliest potential restart date for flights"
+        }
+      ]
     },
     {
       "topic": "business",
@@ -290,7 +378,7 @@
           "date": "2026-12-01",
           "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
           "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal headlines emphasize the airline's status as a budget carrier and the timing of its operational halt on Thanksgiving, whereas AeroTime focuses specifically on the legal filing of the subsidiary."
+          "note": "The Wall Street Journal headlines emphasize the airline's status as a budget carrier and the timing of its operational halt on Thanksgiving, whereas AeroTime focuses specifically on the legal status of the Norwegian subsidiary."
         },
         {
           "source": "Wall Street Journal",
@@ -301,86 +389,346 @@
         }
       ],
       "brief": {
-        "what": "Norse Atlantic Airways filed for bankruptcy for its Norwegian operating subsidiary, Norse Atlantic Airways AS, after being unable to meet short-term financial obligations. This action occurred after the Oslo Stock Exchange notified the carrier that lessors had terminated lease agreements for its entire fleet of Boeing 787-9 aircraft.",
-        "who": "Norse Atlantic Airways is the parent company, with CEO Eivind Roald leading the effort to find solutions for the remaining business segments.",
+        "what": "Norse Atlantic Airways filed for bankruptcy for its Norwegian subsidiary, Norse Atlantic Airways AS, after being unable to meet short-term financial obligations. This action occurred shortly after the Oslo Stock Exchange notified the company that lessors had terminated lease agreements for its entire fleet of Boeing 787-9 aircraft.",
+        "who": "Norse Atlantic Airways is the parent company, with CEO Eivind Roald leading the efforts to find a solution for the remaining business segments.",
         "context": "The airline had already grounded its entire fleet and ceased operations earlier in the week prior to the bankruptcy filing at the Agder District Court.",
-        "why": "CEO Eivind Roald stated the filing was necessary because the subsidiary could not secure sufficient funds to cover its short-term financial obligations.",
-        "next": "The company is currently in conversations with several parties to find a solution for the remaining parts of the business."
+        "why": "The bankruptcy was triggered by an inability to secure sufficient funds to cover short-term financial obligations and the loss of the company's entire fleet due to lease terminations.",
+        "next": "The company is currently engaged in ongoing conversations with several parties to find a solution for the remaining parts of the business."
       }
     },
     {
-      "topic": "world",
+      "topic": "aerospace",
       "importance": 2,
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "title": "FAA restricts Airbus A220 takeoffs in freezing fog over engine stall risk",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction",
       "date": "2026-12-01",
-      "author": null,
-      "summary": "Israeli extremists set fire to two Palestinian churches in the West Bank, causing extensive damage and prompting condemnation from US and Israeli officials. The attacks occurred amid a surge in settler violence in the region.",
+      "author": "Clement Charpentreau",
+      "summary": "The FAA has issued a new airworthiness directive prohibiting Airbus A220 takeoffs in freezing fog conditions with visibility below 150 meters. This measure aims to mitigate potential engine stall risks linked to the aircraft's Pratt & Whitney geared turbofan engines.",
       "also": [
         {
-          "source": "The New York Times",
-          "author": "Fatima AbdulKarim, Aaron Boxerman and Gabby Sobelman",
-          "date": "2026-12-01",
-          "title": "Israeli Extremists Attack 2 Churches in West Bank",
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-          "note": "The New York Times headline focuses specifically on the number of churches attacked, whereas the BBC headline emphasizes the US envoy's condemnation."
+          "source": "Fox Business",
+          "author": null,
+          "date": "2026-12-02",
+          "title": "FAA bars Delta, JetBlue and Breeze Airbus A220 jets from taking off in freezing fog over engine stall risk",
+          "url": "https://www.foxbusiness.com/lifestyle/faa-bars-delta-jetblue-breeze-airbus-a220-jets-taking-off-freezing-fog-engine-stall-risk",
+          "note": "Fox Business frames the story by explicitly naming the specific airlines impacted by the new FAA directive."
         }
       ],
       "brief": {
-        "what": "Extremists set fire to the Melkite Greek Catholic church in Taybeh and attempted to attack a church in Aboud using petrol bombs and four burning tyres. The incidents resulted in severe damage to the Taybeh church, including the destruction of a nativity scene and pews.",
-        "who": "The attacks were carried out by unidentified extremists, while US Ambassador Mike Huckabee, Prime Minister Benjamin Netanyahu, and politician Gadi Eisenkot condemned the violence. The Israel Defense Forces (IDF) are currently investigating the incidents.",
-        "context": "The attacks occur against a backdrop of rising settler violence in the West Bank, where residents report constant harassment and the establishment of unauthorized outposts. Settlements are considered illegal under international law.",
-        "why": "The Palestinian presidency and the Latin Patriarchate of Jerusalem described the events as acts of terror aimed at the Christian presence in the region. Local priests suggest the violence is intended to pressure Palestinians to emigrate.",
-        "next": "The IDF and Israeli police are working to locate those involved, while Gadi Eisenkot has proposed reintroducing administrative detention for perpetrators of extremist settler violence."
-      }
-    },
-    {
-      "topic": "world",
-      "importance": 2,
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01",
-      "author": null,
-      "summary": "A powerful winter storm is bringing heavy rainfall and flash flooding risks to Southern California. Meteorologists warn that some regions could receive a month's worth of precipitation within a 24-hour period.",
-      "also": [
-        {
-          "source": "The Guardian",
-          "author": "Guardian staff",
-          "date": "2026-12-01",
-          "title": "Powerful storm in California brings floods, water rescues and torrential rain - in pictures",
-          "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
-          "note": "The Guardian focuses on the visual impact of the storm and the resulting emergency water rescues."
-        }
-      ],
-      "brief": {
-        "what": "A deep low-pressure winter storm is impacting Southern California with gusty winds, thunderstorms, and significant flooding risks. Rainfall totals are expected to reach 3in to 6in in major areas, with up to 12in possible in elevated terrain.",
-        "who": "The US National Weather Service is monitoring the storm, while local emergency services are responding to incidents such as vehicle rescues.",
-        "context": "The region is experiencing a severe weather event characterized by a deep area of low pressure, which is being intensified by warm Pacific waters linked to a strong El Niño.",
-        "why": "The storm is producing disruptive hazards because of the combination of heavy rainfall and high-pressure dynamics, leading to dangerous conditions like motorway accidents.",
-        "next": "The storm is expected to continue through Tuesday and overnight into Wednesday."
+        "what": "The FAA is restricting A220-100 and A220-300 takeoffs in freezing fog when visibility is under 150 meters. This directive impacts 228 US-registered aircraft and requires operators to update flight manuals at a cost of $85 per plane.",
+        "who": "The FAA is the primary regulator, while Airbus Canada and Pratt & Whitney provide the aircraft and engine technology involved.",
+        "context": "The directive follows similar restrictions placed on the A320neo family in 2025 due to engine stall risks in icing conditions. Regulators identified design similarities between the A320neo's PW1100G-JM engines and the A220's PW1500G engines.",
+        "why": "The FAA stated the rule is necessary to prevent potential loss of thrust or dual engine shutdown during critical flight phases, citing safety concerns that necessitated rapid implementation without prior public consultation.",
+        "next": "Operators must incorporate the restriction into their flight manuals within seven days of December 14, 2026."
       },
       "numbers": [
         {
-          "figure": "3in to 6in",
-          "what": "expected rainfall totals in Los Angeles, Ventura and Santa Barbara"
+          "figure": "228",
+          "what": "US-registered aircraft affected by the directive"
         },
         {
-          "figure": "12in",
-          "what": "potential rainfall totals over south-west facing hills"
+          "figure": "150 meters",
+          "what": "visibility threshold for takeoff prohibition"
+        },
+        {
+          "figure": "$85",
+          "what": "cost per aircraft for manual revision"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-03",
+      "author": "Amrith Ramkumar",
+      "summary": "Nvidia CEO Jensen Huang made an unexpected appearance at a company conference shortly before a scheduled Senate hearing. Lawmakers have raised concerns regarding potential discrepancies between the CEO's statements and testimony provided by the company's general counsel.",
+      "also": [
+        {
+          "source": "Fox Business",
+          "author": null,
+          "date": "2026-12-02",
+          "title": "Jensen Huang makes surprise appearance at Nvidia developer conference: 'Great to be back'",
+          "url": "https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back",
+          "note": "Fox Business frames the story by highlighting the CEO's positive sentiment about returning to the conference."
+        }
+      ],
+      "brief": {
+        "what": "Nvidia CEO Jensen Huang appeared at a developer conference one day before a Senate hearing, while the company's general counsel briefed House members on the same matter.",
+        "who": "Jensen Huang is the CEO of Nvidia, and the company's general counsel is the legal representative who briefed House members.",
+        "context": "The appearance occurred amid heightened scrutiny from lawmakers regarding the company's internal accounts of events.",
+        "why": "A lawmaker stated that the general counsel's account of events differed from Huang's, which led to questions regarding the CEO's honesty.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-03",
+      "author": "Andrew Tangel",
+      "summary": "The Trump administration is increasing pressure on L3Harris following a nationwide ground stop caused by contractor and configuration errors. The FAA faces challenges in replacing the company due to its critical role in operating the aging air-traffic network.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Karoun Demirjian and Qasim Nauman",
+          "date": "2026-12-01",
+          "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
+          "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+          "note": "The New York Times focuses on the specific technical causes of the failure, whereas the Wall Street Journal emphasizes the political pressure being applied to the contractor."
+        }
+      ],
+      "brief": {
+        "what": "The Trump administration is intensifying scrutiny of L3Harris after the contractor was linked to a nationwide ground stop. The FAA chief identified contractor and configuration errors as the primary causes of the system failure.",
+        "who": "L3Harris, the contractor responsible for the air-traffic network, and the FAA, the regulatory body overseeing the system.",
+        "context": "L3Harris has been paid billions of dollars to manage the nation's aging air-traffic infrastructure, creating a situation where the FAA currently lacks viable alternatives for system operations.",
+        "why": "The administration is turning up the heat because the contractor's errors led to a significant disruption of the national airspace, highlighting vulnerabilities in the current infrastructure management.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "Former Israeli Prime Minister Naftali Bennett has blocked the formation of a government backed by Arab-led parties, complicating Gadi Eisenkot's efforts to replace Benjamin Netanyahu. This decision forces Eisenkot to seek alternative coalition partners before his Sunday deadline.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "David M. Halbfinger",
+          "date": "2026-12-02",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "note": "The New York Times headline focuses on the potential for a new government, whereas Al Jazeera emphasizes the specific political obstacle created by Bennett."
+        }
+      ],
+      "brief": {
+        "what": "Naftali Bennett announced he will not support a government reliant on the Arab-led Joint List, removing a potential path for Gadi Eisenkot to secure a majority. Eisenkot currently holds 48 of the 120 parliamentary seats, leaving him short of the 61-seat threshold required to form a stable government.",
+        "who": "Naftali Bennett is the leader of the Beyachad party, Gadi Eisenkot is the politician tasked with forming a new government, and Benjamin Netanyahu is the incumbent prime minister.",
+        "context": "President Isaac Herzog has set a deadline of Sunday for Eisenkot to form a government. Eisenkot's bloc faces significant hurdles in negotiating with parties like the ultra-Orthodox United Torah Judaism, which demands conscription exemptions that Bennett opposes.",
+        "why": "Bennett stated that a government relying on the Joint List cannot effectively decide the country's future, claiming its members identify with Israel's enemies. Joint List leader Yousef Jabareen countered that Bennett's remarks are a racist smokescreen intended to keep Netanyahu in power.",
+        "next": "Eisenkot must secure alternative coalition deals with parties like United Torah Judaism or Ra'am to meet his Sunday deadline."
+      },
+      "numbers": [
+        {
+          "figure": "7",
+          "what": "lawmakers commanded by Naftali Bennett"
+        },
+        {
+          "figure": "48",
+          "what": "seats held by Eisenkot and his partners"
+        },
+        {
+          "figure": "120",
+          "what": "total seats in the Israeli parliament"
+        },
+        {
+          "figure": "61",
+          "what": "seats required for a parliamentary majority"
+        },
+        {
+          "figure": "11",
+          "what": "seats held by the Joint List"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Unpacking Warren Buffett’s remarkable record",
+      "source": "The Economist",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+      "date": "2026-12-02",
+      "author": null,
+      "summary": "Warren Buffett established a remarkable investment record by consistently identifying undervalued assets that the broader market eventually recognized. His strategy centered on deep value analysis and long-term holding.",
+      "also": [
+        {
+          "source": "National Review",
+          "author": "Philip Klein",
+          "date": "2026-12-02",
+          "title": "Warren Buffett, R.I.P.",
+          "url": "https://www.nationalreview.com/article/warren-buffett-r-i-p",
+          "note": "National Review frames the story as an obituary, whereas The Economist focuses on the analytical breakdown of his investment record."
+        }
+      ],
+      "kind": "analysis",
+      "brief": {
+        "what": "Warren Buffett built a legacy defined by his ability to identify intrinsic value in companies, a skill that consistently aligned with eventual market consensus.",
+        "who": "Warren Buffett, the legendary investor known for his disciplined approach to capital allocation.",
+        "context": "The article reflects on the investment philosophy of Buffett, who became synonymous with value investing and long-term wealth creation.",
+        "why": "Buffett succeeded because he possessed a unique capacity to understand what to value, often positioning himself ahead of broader market trends.",
+        "next": "The article doesn't say."
+      },
+      "earlier": [
+        {
+          "title": "Warren Buffett",
+          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "topic": "environment",
+      "importance": 2,
+      "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "date": "2026-11-30",
+      "author": "Carbon Brief Staff",
+      "summary": "Spain's incoming right-wing coalition government, led by the People's Party and Vox, is expected to slow or reverse climate policies established by the outgoing administration. The new leadership prioritizes industrial competitiveness and energy system stability over current decarbonization targets.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Lisa Friedman",
+          "date": "2026-12-02",
+          "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
+          "url": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html",
+          "note": "The New York Times frames the transition as an 'uncertain moment' for the country's clean energy sector."
+        }
+      ],
+      "kind": "analysis",
+      "brief": {
+        "what": "Spain's centre-left government is being replaced by a right-wing coalition between the People's Party (PP) and the far-right Vox party. The new government plans to review climate policies, potentially reversing bans on combustion engines and reconsidering the phase-out of nuclear power to prioritize industrial competitiveness.",
+        "who": "Prime Minister Pedro Sánchez (outgoing), the People's Party (PP), and the Vox party.",
+        "context": "Over the last eight years, the Sánchez administration significantly expanded renewable energy, reduced carbon emissions by 21%, and established a 2050 carbon neutrality goal. The country currently benefits from some of Europe's lowest wholesale power prices due to high solar and wind penetration.",
+        "why": "The PP and Vox argue that current climate policies threaten Spanish businesses, industry, and employment. They intend to remove what they describe as 'impossible deadlines' and 'unnecessary obligations' to ensure energy policy is compatible with economic growth.",
+        "next": "The new coalition will likely review the pace of the low-carbon transition and may dismantle existing climate-change agencies or funding for low-emission zones."
+      },
+      "numbers": [
+        {
+          "figure": "21%",
+          "what": "reduction in Spanish carbon dioxide emissions between 2018 and 2025"
+        },
+        {
+          "figure": "75%",
+          "what": "share of electricity supply from low-carbon sources in 2025"
+        },
+        {
+          "figure": "€42/MWh",
+          "what": "average wholesale power price in Spain in March 2026"
+        },
+        {
+          "figure": "€9 billion",
+          "what": "funding announced for a social climate plan in May"
+        },
+        {
+          "figure": "0.4%",
+          "what": "share of coal in the electricity mix in 2025"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Supreme Court scraps Apple’s £374m patent bill in Optis battle",
+      "source": "City AM",
+      "url": "https://www.cityam.com/supreme-court-scraps-apples-374m-patent-bill-in-optis-battle/",
+      "date": "2026-12-02",
+      "author": "Rosie Harris-Davison",
+      "summary": "The UK Supreme Court has overturned a $502 million patent infringement ruling against Apple, citing flaws in the valuation process. The case has been returned to the High Court to determine a new, fair licensing rate.",
+      "also": [
+        {
+          "source": "Financial Times",
+          "author": null,
+          "date": "2026-12-02",
+          "title": "UK Supreme Court overturns Apple’s $500mn patent bill",
+          "url": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
+          "note": "The Financial Times headline focuses on the dollar amount, framing the story specifically around the scale of the financial reversal."
+        }
+      ],
+      "brief": {
+        "what": "The UK Supreme Court invalidated a Court of Appeal ruling that ordered Apple to pay $502 million (£374 million) to Optis Cellular Technology for cellular patent licenses. The court determined the previous valuation was flawed and ordered the High Court to conduct a limited review to establish a new rate.",
+        "who": "Apple, the tech giant defending against patent claims, and Optis Cellular Technology, the Texas-based patent holder that initiated the lawsuit.",
+        "context": "The dispute involves the interpretation of FRAND terms, which govern how patent holders license technology essential for mobile connectivity, such as 4G, to manufacturers.",
+        "why": "Lord Leggatt stated the appeals judge had set up the valuation task to fail. Apple argued the previous demand was unreasonable, while Optis claimed Apple engaged in hold-out practices that negatively influenced license rates.",
+        "next": "The case will return to the High Court for a limited review hearing to establish a new FRAND rate for the patent portfolio."
+      },
+      "numbers": [
+        {
+          "figure": "$502m",
+          "what": "the patent license bill overturned by the court"
+        },
+        {
+          "figure": "£374m",
+          "what": "the sterling equivalent of the overturned patent bill"
+        },
+        {
+          "figure": "$56.43m",
+          "what": "the original patent bill amount before the appeal"
+        },
+        {
+          "figure": "£42m",
+          "what": "the sterling equivalent of the original patent bill"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+      "date": "2026-12-02",
+      "author": "Maya Yang",
+      "summary": "Business Insider is laying off approximately 25% of its workforce as the publisher contends with declining website traffic and the rise of artificial intelligence. The company plans to pivot toward a franchise-based model focused on specialized coverage areas.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Emily Lang",
+          "date": "2026-12-02",
+          "title": "Business Insider axes 25% of its staff — third round of cuts this year",
+          "url": "https://nypost.com/2026/12/02/business/business-insider-axes-25-of-its-staff-third-round-of-cuts-this-year/",
+          "note": "The New York Post headline emphasizes the specific percentage of staff cut and highlights that this is the third round of layoffs this year."
+        }
+      ],
+      "brief": {
+        "what": "Business Insider announced a 25% reduction in its workforce, marking its third round of layoffs this year. The publisher intends to restructure into a franchise model centered on specialized topics like venture capital and legal AI.",
+        "who": "CEO Christian Baesler is leading the restructuring, while the publisher is owned by the German media group Axel Springer.",
+        "context": "The media industry is facing significant disruption from AI and shifting traffic patterns, leading to repeated rounds of job cuts at Business Insider over the past two years.",
+        "why": "CEO Christian Baesler stated the cuts are necessary due to decreased site traffic and the rise of AI, noting the company must become smaller and reorganize to remain viable.",
+        "next": "The company plans to launch a new premium subscription tier in Q1 and introduce a model by 2027 that allows franchise anchors to share in the value their work generates."
+      },
+      "numbers": [
+        {
+          "figure": "25%",
+          "what": "percentage of the workforce being cut"
+        },
+        {
+          "figure": "21%",
+          "what": "workforce reduction in 2025"
+        },
+        {
+          "figure": "8%",
+          "what": "workforce reduction in 2024"
+        },
+        {
+          "figure": "5%",
+          "what": "percentage of global newsroom staff laid off in May"
+        },
+        {
+          "figure": "20",
+          "what": "product and technology roles cut in September"
         }
       ]
     },
     {
       "topic": "world",
-      "importance": 2,
+      "importance": 1,
       "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
       "date": "2026-12-01",
       "author": "Guardian staff and agencies",
-      "summary": "The Canadian government has detected AI-enabled unauthorized activity in its digital networks, prompting warnings that some public websites may be temporarily taken offline for security patching.",
+      "summary": "The Canadian government has detected AI-enabled unauthorized activity within its digital networks, prompting warnings that some public websites may be temporarily taken offline for security patching. Foreign affairs minister Anita Anand confirmed a specific breach involving an online export permit system.",
       "also": [
         {
           "source": "The New York Times",
@@ -388,15 +736,15 @@
           "date": "2026-12-01",
           "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
           "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-          "note": "The New York Times headline focuses on the potential suspension of services as a direct consequence of the attack."
+          "note": "The New York Times headline focuses specifically on the potential suspension of online services rather than the broader detection of the intrusion."
         }
       ],
       "brief": {
-        "what": "Canada has detected unauthorized activity within its digital networks linked to AI-enabled cyber threats, leading to potential precautionary shutdowns of public websites. Foreign affairs minister Anita Anand confirmed a specific breach in an online system used for export permits, which was temporarily taken offline.",
-        "who": "The Office of the Chief Information Officer and Foreign Affairs Minister Anita Anand are leading the response, while the Canadian Centre for Cyber Security is monitoring the threat landscape.",
-        "context": "The incident occurs amid a global surge in AI-driven hacking, where automated tools are being used to identify software vulnerabilities and execute cyber intrusions more rapidly than traditional methods.",
-        "why": "The government stated that AI-enabled tools allow threat actors to find and exploit vulnerabilities more quickly, leaving organizations with less time to respond to potential breaches.",
-        "next": "The government will notify individuals or organizations if their information is determined to have been affected by the unauthorized activity."
+        "what": "Canada has identified AI-enabled intrusions into its digital networks, leading to potential precautionary shutdowns of public services to facilitate security patching. Foreign affairs minister Anita Anand confirmed that an online system used for export permits was breached and temporarily taken offline.",
+        "who": "The Office of the Chief Information Officer and Foreign affairs minister Anita Anand are managing the response, while the Canadian Centre for Cyber Security is monitoring the threat landscape.",
+        "context": "The incident occurs amid a global surge in AI-driven hacking, where automated tools are being used to identify software vulnerabilities and execute cyberattacks more rapidly. This follows similar disruptions reported in the UK and other international government sectors.",
+        "why": "The government stated the activity appears to be the result of malicious cyber threats using AI-enabled tools. The Canadian Centre for Cyber Security noted that AI allows threat actors to find and exploit known vulnerabilities more quickly, reducing response times for organizations.",
+        "next": "The government will notify individuals or organizations if their information has been affected and will continue to perform security patching as necessary."
       },
       "numbers": [
         {
@@ -407,481 +755,338 @@
     },
     {
       "topic": "aerospace",
-      "importance": 2,
-      "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
-      "date": "2026-12-01",
-      "author": "Associated Press",
-      "summary": "A faulty router installation on a fiber optic line triggered a cascading network failure, resulting in the first nationwide US flight ground stop since 2001. The incident impacted radar and communications systems across 17 regional air traffic control centers.",
+      "importance": 1,
+      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-02",
+      "author": "Dominic Chopping",
+      "summary": "French aerospace firm Safran is currently in negotiations to acquire the night-vision and thermal-imaging manufacturer Theon International. The potential deal values the Amsterdam-listed company at approximately $4 billion.",
       "also": [],
       "brief": {
-        "what": "A nationwide ground stop of US flights occurred after the improper installation of a router in El Dorado, Arkansas, overwhelmed the FAA network with a flood of signaling data. This technical failure caused instability in radar and communications systems across 17 of the 22 regional air traffic control centers.",
-        "who": "FAA Administrator Bryan Bedford testified before Congress regarding the failure, while contractor L3Harris, responsible for the network upgrades, attributed the event to an incompatibility between router types.",
-        "context": "The FAA is currently undergoing a major overhaul of its outdated air traffic control system. The incident represents the most significant nationwide ground stop since the September 11 attacks.",
-        "why": "According to Bedford, an engineer forced a router installation despite configuration issues caused by a faulty fiber optic line, triggering a cascading event on backup copper lines. L3Harris stated the issue stemmed from an incompatibility that flooded the network with messages.",
-        "next": "The FAA is working to strengthen network resilience through investments in enhanced monitoring, detection, and resolution of technical issues."
+        "what": "Safran, a French aerospace company, has entered into discussions to purchase Theon International, a manufacturer specializing in night-vision and thermal-imaging systems. The proposed acquisition values the Amsterdam-listed firm at $4 billion.",
+        "who": "Safran is the potential acquirer, and Theon International is the target company currently being evaluated for purchase.",
+        "context": "Theon International operates as a manufacturer of advanced imaging technologies, while Safran is a major player in the global aerospace sector.",
+        "why": "The article does not specify the strategic rationale behind the potential acquisition.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "17",
-          "what": "number of key air traffic control centers affected by system instabili"
+          "figure": "$4 billion",
+          "what": "valuation of Theon International"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "date": "2026-12-03",
+      "author": "Terran Orbital",
+      "summary": "Terran Orbital has expanded its global ground network by installing new S-band and X-band antennas at a facility in Italy. This upgrade aims to increase data throughput and mission flexibility for the company's satellite operations.",
+      "also": [],
+      "brief": {
+        "what": "Terran Orbital, through its subsidiary Tyvak International, has deployed new S-band and X-band antenna capabilities at MapSat’s headquarters in Benevento, Italy. This infrastructure expansion enhances the Terran Orbital Ground Network by improving data rates and operational resilience for various satellite missions.",
+        "who": "Terran Orbital is the primary satellite manufacturer and service provider, while its subsidiary Tyvak International and partner MapSat collaborated on the technical integration and site hosting.",
+        "context": "Terran Orbital provides end-to-end mission services, including satellite design, manufacturing, and on-orbit operations. The company is currently a Lockheed Martin company and focuses on small satellites for commercial, civil, and government sectors.",
+        "why": "The expansion was driven by a need to scale capacity and strengthen global ground infrastructure. CEO Peter Krauss stated that the collaboration allows the company to maintain performance standards while supporting a broader range of missions.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-02",
+      "author": "Kimberley Kao",
+      "summary": "Air India is launching a new share issuance to raise capital as it seeks to stabilize its financial position. The move involves significant investment from Singapore Airlines and Tata.",
+      "also": [],
+      "brief": {
+        "what": "Air India is issuing new shares to raise up to 300 billion rupees, supported by a combined investment of over $3 billion from Singapore Airlines and Tata.",
+        "who": "Air India is the issuing entity, while Singapore Airlines and Tata are the primary investors providing the capital.",
+        "context": "The airline has been described as struggling, necessitating this major infusion of capital to support its operations and financial recovery.",
+        "why": "The investment is intended to address the airline's financial challenges and support its ongoing business operations.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "300 billion rupees",
+          "what": "capital to be raised through new shares"
         },
         {
-          "figure": "22",
-          "what": "total number of regional air traffic control centers in the network"
+          "figure": "Over $3 billion",
+          "what": "total investment from Singapore Airlines and Tata"
         }
-      ],
-      "earlier": [
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Why Are Australian House Prices Falling? What’s Behind the Property Downturn",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/why-are-australian-house-prices-falling-what-s-behind-the-property-downturn",
+      "date": "2026-12-03",
+      "author": "Haidi Lun and James Mayger",
+      "summary": "Australian house prices have experienced a significant long-term surge, rising by approximately 70% over the last seven years. This growth has positioned the nation as one of the most expensive housing markets globally.",
+      "also": [],
+      "brief": {
+        "what": "Australia's property market has seen a substantial appreciation, with national house prices climbing by roughly 70% over the past seven years. This trend follows three decades of consistent growth despite occasional market fluctuations.",
+        "who": "The Australian property market is the primary subject of this analysis.",
+        "context": "For thirty years, the Australian housing sector has maintained a trajectory of growth, establishing itself as one of the most expensive markets among developed nations.",
+        "why": "The article attributes the current state of the market to a long-term, seemingly unstoppable run of price increases that has persisted despite periodic downturns.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
         {
-          "title": "The Mounting Toll of the Nationwide Ground Stop: 20,000 Flights and Counting",
-          "url": "https://www.wsj.com/business/airlines/faa-groundstop-cost-7a7e22c3?mod=pls_whats_news_us_business_f",
-          "source": "Wall Street Journal",
-          "date": "2026-11-17"
+          "figure": "70%",
+          "what": "national house price increase over seven years"
         }
       ]
     },
     {
       "topic": "business",
-      "importance": 2,
+      "importance": 1,
+      "title": "Vietnam races to secure US trade deal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "Vietnam is working to secure a trade deal with the United States as it faces new tariff threats. The country remains a critical manufacturing hub for companies shifting production away from China.",
+      "also": [],
+      "brief": {
+        "what": "Vietnam is actively pursuing a trade agreement with the United States to mitigate the impact of emerging tariff threats.",
+        "who": "Vietnam is the primary actor, serving as a strategic production hub for global manufacturers.",
+        "context": "The nation has become a key destination for companies seeking to relocate their supply chains and manufacturing operations away from China.",
+        "why": "The push for a deal is driven by the need to protect Vietnam's status as a vital production hub against the backdrop of new tariff risks.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Hong Kong Asset Manager Sees Shift in Japan Investment",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "CSOP Asset Management CEO Chen Ding identifies a shift in Japan's investment status from a tactical play to a constructive market opportunity. This change is driven by ongoing corporate governance reforms and the strategic positioning of Japanese firms within the AI sector.",
+      "also": [],
+      "brief": {
+        "what": "Chen Ding, CEO of CSOP Asset Management, stated that Japan has transitioned from a tactical investment to a constructive market opportunity. This shift is attributed to corporate governance reforms and the integration of Japanese companies into AI-related trades.",
+        "who": "Chen Ding, the CEO of CSOP Asset Management, is the primary source providing this market outlook.",
+        "context": "The comments were made during the Bloomberg Invest Tokyo 2026 summit, highlighting the evolving perception of the Japanese market among international asset managers.",
+        "why": "According to Chen Ding, the shift is occurring because of corporate governance reforms and the role Japanese companies are playing in AI-related trades.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+      "date": "2026-12-03",
+      "author": "Nguyen Dieu Tu Uyen",
+      "summary": "Vietnam's exports experienced their largest growth in twenty years as the nation works to secure a trade agreement with the United States. Meanwhile, domestic inflation rates have decelerated more significantly than analysts anticipated.",
+      "also": [],
+      "brief": {
+        "what": "Vietnam recorded its largest export jump in two decades, accompanied by a surge in imports. Simultaneously, the country's inflation rate slowed more than expected.",
+        "who": "The Vietnamese government is the primary actor, currently navigating trade negotiations with the United States.",
+        "context": "The nation's economy remains heavily reliant on international trade, making the outcome of current US trade talks critical to avoiding the imposition of higher tariffs.",
+        "why": "The surge in trade activity reflects the economy's reliance on exports, while the government is actively seeking a deal with the US to mitigate potential tariff risks.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Gold Holds Advance as AI-Wary Traders Look to Payrolls Data",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+      "date": "2026-12-03",
+      "author": "Yihui Xie",
+      "summary": "Gold prices maintained recent gains as investors shifted focus toward long-term assets following a stall in artificial intelligence stock momentum. Market participants are now awaiting upcoming US employment data to gauge future monetary policy adjustments.",
+      "also": [],
+      "brief": {
+        "what": "Gold prices held steady as traders pivoted away from AI-related equities toward long-term assets. The market is currently awaiting US jobs data, which is expected to influence the trajectory of monetary policy.",
+        "who": "Traders and investors in the financial markets.",
+        "context": "The movement in gold prices follows a period where AI stocks experienced a rebound that has since stalled, prompting a reassessment of asset allocations.",
+        "why": "According to the report, the shift is driven by a stall in AI stock performance and the anticipation of US jobs data that will shape monetary policy.",
+        "next": "The market will monitor upcoming US jobs data to determine the next steps for monetary policy."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
       "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "author": "Ana Swanson, Paul Abowd, Shawn Paik, Jon Hazell, Pierre Kattar and Thomas Vollkommer",
-      "summary": "The New York Times investigates how Nvidia's advanced artificial intelligence chips are reaching China despite export restrictions and executive claims regarding the difficulty of smuggling such large hardware.",
+      "summary": "The New York Times investigates how Nvidia's advanced artificial intelligence chips are reaching China despite export restrictions and executive claims regarding their size.",
       "also": [],
-      "kind": "analysis",
       "brief": {
-        "what": "The report examines the methods by which Nvidia's A.I. systems are being smuggled into China, challenging previous assertions by leadership that the hardware was too large to be effectively trafficked.",
-        "who": "Nvidia CEO Jensen Huang, who previously claimed the chips were too big to smuggle, and New York Times trade reporter Ana Swanson.",
-        "context": "The United States has implemented strict export controls on high-end A.I. chips to prevent China from advancing its technological and military capabilities using American hardware.",
-        "why": "The investigation seeks to reconcile the reality of illicit chip distribution with the public statements made by Nvidia's leadership regarding the logistical constraints of smuggling their systems.",
+        "what": "The report examines the methods by which Nvidia's A.I. systems are being smuggled into China. This investigation challenges previous assertions by Nvidia CEO Jensen Huang that the hardware was too large and complex to be effectively smuggled.",
+        "who": "Jensen Huang, the chief executive of Nvidia, and Ana Swanson, a trade and international economics reporter for The New York Times.",
+        "context": "The United States government has implemented strict export controls on high-end A.I. chips to prevent China from accessing advanced technology that could bolster its military and technological capabilities.",
+        "why": "The investigation seeks to clarify how these restricted systems bypass international trade barriers, contrasting the reality of illicit supply chains with the executive's public stance on the physical limitations of smuggling such hardware.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Basalt Space: Why we’re here.",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/basalt-space-why-were-here/",
+      "date": "2026-12-02",
+      "author": "Basalt Space",
+      "summary": "Basalt Space is launching a Constellations as a Service (CaaS) model to provide autonomous satellite fleets at a lower cost than legacy providers. The company aims to reach a production capacity of 100 satellites per year by 2028.",
+      "also": [],
+      "kind": "opinion",
+      "brief": {
+        "what": "Basalt Space is introducing a Constellations as a Service (CaaS) model, offering dedicated, autonomous satellite constellations starting at $21,670 per month. The company plans to scale production to 100 satellites annually by 2028 to support over $85 million in planned customer projects.",
+        "who": "Basalt Space is the primary actor, led by a team with military and intelligence experience, targeting commercial and defense customers.",
+        "context": "The company is positioning itself against legacy imagery providers, which it claims are hindered by high costs, inconsistent data, and government-imposed blackouts. Basalt aims to replicate the cost-reduction strategies used by SpaceX by prioritizing simplicity and mass production over research-grade complexity.",
+        "why": "Basalt claims that current commercial space markets are forced to treat space as a 'pricey experiment' due to inefficient workflows and high costs. By providing a dedicated, owned data pipeline, they aim to replace the need for expensive, inconsistent third-party imagery services.",
+        "next": "Basalt will launch its first mission, Lux-1, in late 2027 and participate in the Talisman Sabre military exercise that same year."
+      },
+      "numbers": [
+        {
+          "figure": "$21,670",
+          "what": "monthly payment for one dedicated satellite"
+        },
+        {
+          "figure": "100 satellites",
+          "what": "annual production rate target by 2028"
+        },
+        {
+          "figure": "> $85M",
+          "what": "value of planned customer constellations"
+        },
+        {
+          "figure": "16U",
+          "what": "size classification of the Lantern satellite bus"
+        },
+        {
+          "figure": "$10",
+          "what": "price per square kilometer for imagery"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+      "date": "2026-12-02",
+      "author": "Lydia DePillis and Nick Oxford",
+      "summary": "Conflicting economic pressures are currently reshaping the labor market, potentially benefiting certain workers while simultaneously creating labor shortages in vital industries.",
+      "also": [],
+      "brief": {
+        "what": "The labor market is undergoing a transformation driven by opposing forces that are impacting employment availability and sector-specific staffing levels.",
+        "who": "Workers in various sectors and the broader labor market participants.",
+        "context": "The economy is experiencing a shift where labor shortages are emerging in critical sectors despite broader changes in employment dynamics.",
+        "why": "The article suggests these shifts are occurring because of opposing forces that are simultaneously creating opportunities for some employees and staffing deficits in essential areas.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
-      "importance": 2,
-      "title": "Overnight US Stock Trading Has More Fans in Asia Than Wall Street",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/overnight-us-stock-trading-has-more-fans-in-asia-than-wall-street",
-      "date": "2026-12-01",
-      "author": "Sarah Holder",
-      "summary": "Nasdaq and other US exchanges are launching overnight stock trading this Sunday. The development highlights a growing interest in extended trading hours among Asian market participants compared to Wall Street.",
+      "importance": 1,
+      "title": "US tech stocks fall after Huang’s testimony in Washington",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+      "date": "2026-12-02",
+      "author": null,
+      "summary": "Nvidia shares declined following CEO Jensen Huang's testimony regarding the unauthorized smuggling of company chips into China. The admission has sparked concerns regarding the company's export compliance and market stability.",
       "also": [],
       "brief": {
-        "what": "Nasdaq and various US exchanges are initiating overnight stock trading services starting this Sunday. This expansion aims to facilitate trading activity outside of traditional US market hours.",
-        "who": "Nasdaq and other US exchanges are the primary entities launching the service, while Asian traders are identified as a key demographic showing interest in these extended hours.",
-        "context": "The initiative represents a shift in the accessibility of US equity markets, potentially bridging the gap between different global time zones and trading sessions.",
-        "why": "The article notes that the move is intended to address the needs of Asian traders who have shown more interest in overnight US stock trading than their counterparts on Wall Street.",
+        "what": "Nvidia shares fell after CEO Jensen Huang testified that the company's chips had been smuggled into China. This admission highlights ongoing challenges in enforcing export restrictions on advanced technology.",
+        "who": "Jensen Huang, the CEO of Nvidia, is the primary actor who provided the testimony regarding the illicit movement of company products.",
+        "context": "Nvidia is a major player in the semiconductor industry, which is currently subject to strict US government export controls aimed at limiting China's access to advanced computing hardware.",
+        "why": "The stock price decline followed Huang's admission, which brought attention to the failure of existing measures to prevent the company's chips from reaching restricted markets.",
         "next": "The article doesn't say."
       },
       "earlier": [
         {
-          "title": "Asia’s Stock Rescue Efforts Gather Pace After Wall Street Plunge",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-22/china-lowers-margin-requirement-to-80-to-boost-stock-liquidity",
+          "title": "Tech stocks fall as Anthropic fails to revive AI trade",
+          "url": "https://www.cityam.com/tech-stocks-fall-as-anthropic-fails-to-revive-ai-trade/",
+          "source": "City AM",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "European Tech Stocks Fall As AI Trade Buckles",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-20/the-opening-trade-11-20-2026-video",
           "source": "Bloomberg",
-          "date": "2026-11-22"
+          "date": "2026-11-20"
         }
       ]
     },
     {
-      "topic": "business",
-      "importance": 2,
-      "title": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-01",
-      "author": "Elias Schisgall",
-      "summary": "Johnson & Johnson has lowered its full-year adjusted earnings guidance by 90 cents per share. This adjustment accounts for the company's recent acquisition of Ollin Biosciences.",
-      "also": [],
-      "brief": {
-        "what": "Johnson & Johnson updated its financial outlook, now projecting adjusted earnings between $10.15 and $10.25 per share for the fiscal year. This represents a reduction of 90 cents from previous expectations.",
-        "who": "Johnson & Johnson is the primary actor, having initiated the acquisition of Ollin Biosciences.",
-        "context": "The company is adjusting its financial guidance to incorporate the fiscal impact of its recent purchase of Ollin Biosciences.",
-        "why": "The guidance was lowered specifically to account for the costs and financial implications associated with the Ollin Biosciences acquisition.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$10.15 and $10.25",
-          "what": "expected adjusted earnings per share"
-        },
-        {
-          "figure": "90 cents",
-          "what": "decrease in adjusted earnings per share"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
+      "topic": "science",
       "importance": 1,
-      "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "date": "2026-12-01",
-      "author": "Toby Alder",
-      "summary": "Asian stock markets are expected to rise following a surge in US semiconductor shares driven by artificial intelligence optimism. This shift in investor sentiment has led to a decline in Treasury bond prices.",
+      "title": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03611-0",
+      "date": "2026-12-02",
+      "author": "Valentine Megevand",
+      "summary": "Researchers have identified trace amounts of phosphoesters in samples retrieved from the asteroid Bennu. This discovery provides evidence that essential chemical bonds for life can form through abiotic geochemical processes in space.",
       "also": [],
       "brief": {
-        "what": "Asian stocks are poised to extend their longest winning streak since September, fueled by a rally in US semiconductor companies. Concurrently, Treasury bonds are experiencing a decline as investors pivot toward riskier assets.",
-        "who": "Investors in Asian and US equity markets are the primary actors driving these shifts in asset allocation.",
-        "context": "The movement follows a broader market trend where enthusiasm for artificial intelligence technology has bolstered semiconductor valuations, impacting global investor behavior.",
-        "why": "The rally in US semiconductor shares has improved overall market sentiment, prompting investors to move capital away from the relative safety of bonds.",
+        "what": "A study published in Nature by Hirakawa et al. reports the detection of phosphoesters, which contain carbon–oxygen–phosphorus (C–O–P) bonds, within samples collected from the asteroid Bennu by NASA’s OSIRIS-REx mission.",
+        "who": "The research team led by Hirakawa et al. and the NASA OSIRIS-REx mission team.",
+        "context": "Phosphoesters are organic molecules critical to life on Earth, serving as the foundation for genetic information storage, energy transport, and cell membrane structure.",
+        "why": "The discovery is significant because it provides evidence of a geochemical process capable of forming C–O–P bonds abiotically in celestial bodies, offering insights into the origins of life's chemical building blocks.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
-      "date": "2026-12-01",
-      "author": "Edward Bolingbroke",
-      "summary": "Traders are accumulating significant options positions betting on potential Federal Reserve interest rate cuts by late 2027. This strategy persists despite broader market expectations for near-term rate hikes.",
-      "also": [],
-      "brief": {
-        "what": "Investors are building a large position in the options market that would profit if the Federal Reserve begins cutting interest rates within a year. This activity occurs simultaneously with market expectations for rate increases in the immediate future.",
-        "who": "Traders in the options market are the primary actors driving this speculative activity regarding Federal Reserve policy.",
-        "context": "The Federal Reserve manages monetary policy, and market participants frequently use options to hedge or speculate on future interest rate adjustments.",
-        "why": "The article does not explicitly state why traders are making these bets, only that the position is building despite expectations for near-term rate increases.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
-      "date": "2026-12-01",
-      "author": null,
-      "summary": "Marvell Technology has increased its revenue outlook, contributing to a broader rally in artificial intelligence-related chip stocks.",
-      "also": [],
-      "brief": {
-        "what": "Marvell Technology raised its revenue forecast, helping to sustain a three-day rally for artificial intelligence chip stocks.",
-        "who": "Marvell Technology is the primary company driving the market movement.",
-        "context": "The broader market is currently experiencing a period of increased investor interest in companies associated with artificial intelligence hardware.",
-        "why": "The article attributes the market activity to Marvell's updated financial outlook and the ongoing positive momentum in the AI chip sector.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-      "date": "2026-12-01",
-      "author": "Osom Studio",
-      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on…",
-      "also": []
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-      "date": "2026-12-01",
-      "author": "Proteus Space",
-      "summary": "Lockheed Martin Ventures and In-Q-Tel have invested in Proteus Space to accelerate the company's AI-enabled, rapid custom spacecraft engineering platform. The technology aims to streamline the design and production of mission-specific spacecraft for commercial and defense sectors.",
-      "also": [],
-      "brief": {
-        "what": "Proteus Space secured strategic investments from Lockheed Martin Ventures and In-Q-Tel to scale its AI-enabled engineering platform. The system generates hundreds of spacecraft designs in minutes using 300+ flight-heritage components, achieving preliminary design review status in under 100 days.",
-        "who": "Proteus Space is the recipient of the investment, led by CEO David Kervin. Lockheed Martin Ventures and In-Q-Tel serve as the strategic investors supporting the company's growth.",
-        "context": "The aerospace industry is increasingly moving toward rapid, custom spacecraft engineering to meet the specific requirements of diverse payloads, moving away from traditional standard bus models.",
-        "why": "Lockheed Martin Ventures and IQT invested to support the digital transformation of spacecraft engineering and to leverage Proteus Space's ability to design custom solutions for demanding missions in both commercial and defense environments.",
-        "next": "Proteus Space plans to use the investments to scale its operations and expand its customer base across government and commercial sectors."
-      },
-      "numbers": [
-        {
-          "figure": "300+ flight-heritage com",
-          "what": "number of flight-heritage components used in design"
-        },
-        {
-          "figure": "70 OEM suppliers",
-          "what": "number of original equipment manufacturer suppliers"
-        },
-        {
-          "figure": "100 days",
-          "what": "time to produce preliminary design review deliverables"
-        },
-        {
-          "figure": "10 minutes",
-          "what": "input time required for the engineering platform"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-      "date": "2026-12-01",
-      "author": "Andrew Ross Sorkin and Michael J. de la Merced",
-      "summary": "Warren Buffett, the renowned billionaire investor and leader of Berkshire Hathaway, has passed away at the age of 96. He was widely respected across both Main Street and Wall Street for his investment philosophies.",
-      "also": [],
-      "brief": {
-        "what": "Warren Buffett, the billionaire investor who led Berkshire Hathaway, has died. He was recognized globally for his financial acumen and practical approach to investing.",
-        "who": "Warren Buffett was a prominent billionaire investor and the head of Berkshire Hathaway.",
-        "context": "Buffett was a central figure in the financial world, known for his long-term investment strategies that garnered admiration from both individual investors on Main Street and institutional players on Wall Street.",
-        "why": "The article reports his death but does not provide specific details regarding the cause or circumstances surrounding his passing.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-      "date": "2026-12-01",
+      "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
+      "date": "2026-12-02",
       "author": null,
-      "summary": "BlackRock has upgraded its outlook on US stocks, citing the broader adoption of artificial intelligence as a key driver for renewed appeal. This shift follows a period where the investment group had previously downgraded its view in October.",
+      "summary": "London's FTSE 100 index has outperformed the S&P 500 and Nasdaq 100 over a five-year period. This performance is attributed to the index's high dividend yields and a lower concentration of technology stocks.",
       "also": [],
       "brief": {
-        "what": "BlackRock has shifted to a bullish stance on US equities following a recent sell-off in the technology sector. The firm previously downgraded its outlook in October but now believes the widespread integration of artificial intelligence has improved the market's attractiveness.",
-        "who": "BlackRock, the world's largest investment group, is the primary actor driving this change in market sentiment.",
-        "context": "The firm had adopted a more cautious position on US stocks during the previous autumn, but it has now reversed that stance.",
-        "why": "BlackRock attributes this renewed optimism to the broader adoption of artificial intelligence, which it believes has enhanced the appeal of the US stock market.",
+        "what": "The UK's FTSE 100 index has delivered stronger performance than the S&P 500 and Nasdaq 100 over the past five years. This trend is driven by the index's composition, which features high dividend yields and a lack of exposure to the AI-driven tech stocks that dominate US markets.",
+        "who": "The FTSE 100, S&P 500, and Nasdaq 100 are the primary market indices involved in this performance comparison.",
+        "context": "The FTSE 100 is the benchmark index for the London Stock Exchange, while the S&P 500 and Nasdaq 100 serve as key indicators for the United States equity markets.",
+        "why": "The Financial Times reports that the FTSE 100's outperformance is due to its high dividend yields and a lower weighting in technology companies compared to its American counterparts.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
-      "date": "2026-11-30",
-      "author": "Becky Peterson",
-      "summary": "Potential merger discussions between SpaceX and Tesla face scrutiny due to the significant financial and personal ties between board members and Elon Musk. This proposed deal would represent the largest corporate tie-up in history.",
-      "also": [],
-      "brief": {
-        "what": "A potential merger between SpaceX and Tesla is being complicated by the close financial and personal relationships between board members and Elon Musk. The proposed transaction would be the largest corporate tie-up ever recorded.",
-        "who": "Elon Musk is the central figure, while the boards of SpaceX and Tesla are the primary entities whose independence is being tested.",
-        "context": "Corporate governance standards require boards to act independently, particularly during major mergers and acquisitions, to ensure the interests of all shareholders are protected.",
-        "why": "The article states that the board ties are testing corporate independence, which is a critical factor in evaluating the legitimacy and fairness of such a massive corporate consolidation.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Lawmakers question increase in FAA funding request following ground stop",
-      "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/house/4818907/congress-lawmakers-50-billion-faa-funding-request-air-traffic-control-ground-stop/",
-      "date": "2026-12-01",
-      "author": "Anna Giaritelli",
-      "summary": "Lawmakers are questioning the FAA's fluctuating funding requests for air traffic control modernization following a recent nationwide ground stop.",
-      "also": [],
-      "brief": {
-        "what": "FAA Administrator Bryan Bedford faced congressional scrutiny regarding the Trump administration's request for $50 billion to overhaul air traffic control systems, a figure that increased from an initial $30 billion request just days prior.",
-        "who": "FAA Administrator Bryan Bedford, Transportation Secretary Sean Duffy, and members of the House Transportation and Infrastructure Subcommittee on Aviation.",
-        "context": "The hearing follows a historic ground stop that occurred last month, which has heightened legislative concern regarding the agency's operational stability and financial planning.",
-        "why": "Lawmakers are demanding clarity on the significant discrepancy in the funding requirements presented by the administration to complete the air traffic control project.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$50 billion",
-          "what": "funding requested to finish the project"
-        },
-        {
-          "figure": "$30 billion",
-          "what": "initial funding requested from Congress"
-        }
-      ]
-    },
-    {
-      "topic": "world",
-      "importance": 1,
-      "title": "Democrats do not want any real immigration enforcement, even at airports",
-      "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4819101/democrats-do-not-want-immigration-enforcement-anywhere/",
-      "date": "2026-12-01",
-      "author": "Zachary Faria",
-      "summary": "Representative Pramila Jayapal has publicly called for Immigration and Customs Enforcement to cease operations at airports following the detention of two individuals at Seattle-Tacoma International Airport.",
-      "also": [],
-      "kind": "opinion",
-      "brief": {
-        "what": "Representative Pramila Jayapal (D-WA) stated on X that Immigration and Customs Enforcement (ICE) should not operate within airports after two illegal immigrants were detained at Seattle-Tacoma International Airport. The author argues that this reflects a broader Democratic Party position against immigration enforcement.",
-        "who": "Rep. Pramila Jayapal is a progressive Democrat who opposes the presence of ICE in airports and the deportation of individuals who overstay their visas.",
-        "context": "The incident occurred at Seattle-Tacoma International Airport, a major transit hub where federal agencies perform customs checks and immigration enforcement.",
-        "why": "The author claims that the Democratic Party mainstream position is that immigration enforcement should not exist, citing the detention of two illegal immigrants as the catalyst for Jayapal's statement.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Islander maker Britten-Norman collapses, with 125 jobs lost",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/britten-norman-islander-administration-job-losses",
-      "date": "2026-12-01",
-      "author": "Stephen Pope",
-      "summary": "British aircraft manufacturer Britten-Norman has entered administration, resulting in the loss of 125 jobs. The company failed to secure sufficient orders to maintain its recently revived UK production line.",
-      "also": [],
-      "brief": {
-        "what": "Britten-Norman has entered administration, leading to 125 job losses and the closure of its Southampton office. Administrators from PwC are currently winding down operations while evaluating potential asset sales.",
-        "who": "Britten-Norman is the aircraft manufacturer, while PwC serves as the administrator managing the insolvency process.",
-        "context": "This marks the second insolvency for the business in under three years, following a 2024 rescue led by 4D Capital Partners. The company had recently moved full Islander production back to the Isle of Wight in 2023.",
-        "why": "PwC stated the company could not secure enough new aircraft orders to sustain production. Additionally, directors cited rising energy and labor costs and an inability to raise further investment as primary drivers for the collapse.",
-        "next": "Administrators are assessing whether parts of the business can be sold, leaving the status of remaining aircraft and future factory support for operators uncertain."
-      },
-      "numbers": [
-        {
-          "figure": "125",
-          "what": "jobs lost following the company's collapse"
-        },
-        {
-          "figure": "150",
-          "what": "people employed by the company"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
-      "date": "2026-12-01",
-      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe and Sri Muppidi",
-      "summary": "Investors continue to pour capital into Anthropic despite its CEO's public advocacy for stricter government regulation of the artificial intelligence industry.",
-      "also": [],
-      "brief": {
-        "what": "Anthropic CEO Dario Amodei has publicly requested that the government implement more rigorous guardrails for the artificial intelligence sector. Despite these calls for increased oversight, investors have continued to purchase shares in the company.",
-        "who": "Dario Amodei, the chief executive of Anthropic, and the investors who remain committed to the firm.",
-        "context": "The artificial intelligence industry is currently facing a debate regarding the balance between rapid technological advancement and the implementation of safety regulations.",
-        "why": "The article does not explicitly state why investors are ignoring the CEO's calls for regulation, noting only that they continue to pile into the company's shares.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
+      "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
-      "date": "2026-12-01",
+      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+      "date": "2026-12-02",
       "author": null,
-      "summary": "Aliko Dangote has successfully raised $2 billion through an initial public offering for his refinery project in Nigeria. The offering attracted significant interest from millions of ordinary Nigerian investors following an extensive advertising campaign.",
+      "summary": "Surveillance technology start-up Flock is reducing its workforce by 28% following a difficult year. The layoffs come as US lawmakers move to restrict the use of the company's camera technology.",
       "also": [],
       "brief": {
-        "what": "Aliko Dangote, Africa's richest man, secured $2 billion in funding for his refinery through a bumper initial public offering. The float saw participation from millions of ordinary Nigerians, driven by a widespread advertising blitz.",
-        "who": "Aliko Dangote is the primary actor behind the refinery project and the associated public offering.",
-        "context": "The refinery project is a major industrial development in Nigeria, and the IPO represents a significant effort to raise capital from both institutional and retail investors.",
-        "why": "The capital was raised to support the development of the refinery, with the high level of participation attributed to an intensive advertising campaign targeting the general public.",
+        "what": "Flock is cutting 28% of its staff after experiencing a challenging year. The company's operations have been impacted by legislative efforts in the US to limit the deployment of its camera surveillance systems.",
+        "who": "Flock is the start-up implementing the job cuts, while US lawmakers are the actors pushing for restrictions on the company's technology.",
+        "context": "The company provides camera technology that has recently faced increased scrutiny and regulatory pressure from government officials.",
+        "why": "The company describes the past year as challenging, citing the backlash against its surveillance technology and subsequent legislative steps taken by US lawmakers to limit its use.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "$2 billion",
-          "what": "capital raised for the refinery project"
+          "figure": "28%",
+          "what": "percentage of workforce being cut"
         }
       ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-      "date": "2026-12-01",
-      "author": "Tonya Mosley",
-      "summary": "Treasury Secretary Scott Bessent is leveraging his background as a former hedge fund manager to execute aggressive economic policies, including efforts to dismantle Iran's oil revenue. Despite public skepticism regarding the economy, Bessent maintains that data-driven indicators suggest underlying prosperity.",
-      "also": [],
-      "kind": "analysis",
-      "brief": {
-        "what": "Treasury Secretary Scott Bessent is actively managing U.S. economic policy and international sanctions, specifically targeting Iran's oil exports to force political concessions. He has also diverged from traditional norms by engaging in extensive, independent campaigning for Republican congressional candidates.",
-        "who": "Scott Bessent is the U.S. Treasury Secretary and a former investor for George Soros who has become a prominent figure in the MAGA movement. Jason Zengerle is a New Yorker staff writer who profiled Bessent's economic strategies and political evolution.",
-        "context": "Bessent transitioned from a successful career on Wall Street to a key role in the Trump administration, positioning himself as a champion of 'Main Street' interests. His approach relies on 'revealed preference' data from financial institutions to argue that the economy is stronger than public sentiment suggests.",
-        "why": "Bessent believes that aggressive economic pressure will eventually cause the Iranian economy to collapse, and he views his market-based strategies as a necessary pushback against 'elite consensus.'",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/earnings/okta-lifts-outlook-as-revenue-grows-ai-offerings-ramp-up-36fe0fd8?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-01",
-      "author": "Elias Schisgall",
-      "summary": "Okta has raised its financial outlook following strong performance in its core identity management business. The company is also seeing increased momentum from its expanding artificial intelligence offerings.",
-      "also": [],
-      "brief": {
-        "what": "Okta reported positive financial results and subsequently raised its outlook for the company. This growth is attributed to the successful execution of its core identity management business and the scaling of new AI-driven products.",
-        "who": "Eric Kelleher, the President and Operating Chief of Okta, provided the update on the company's performance.",
-        "context": "Okta operates within the cybersecurity sector, focusing specifically on identity management solutions for enterprise clients.",
-        "why": "According to Eric Kelleher, the improved outlook and results are a direct reflection of strong execution within the company's core business segments.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "environment",
-      "importance": 1,
-      "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-01",
-      "author": "Costas Paris",
-      "summary": "The International Maritime Organization failed to adopt a proposed net-zero emissions framework for the shipping industry. Despite support from approximately 80 countries, the initiative did not secure enough backing to move forward.",
-      "also": [],
-      "brief": {
-        "what": "The International Maritime Organization (IMO) has delayed the implementation of new green shipping regulations. A proposal to establish a net-zero emissions framework failed to pass during a special meeting, despite receiving support from 80 countries.",
-        "who": "The International Maritime Organization, the global body responsible for regulating shipping, and the coalition of 80 countries that advocated for the new environmental framework.",
-        "context": "The maritime industry is under increasing pressure to reduce its carbon footprint, with various nations pushing for stricter international standards to reach net-zero emissions.",
-        "why": "The proposal failed because the support from the 80 participating countries was insufficient to meet the requirements for adopting the new framework at the special meeting.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "80 countries",
-          "what": "nations supporting the net-zero emissions framework"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Youngsters are AI-proofing their future careers",
-      "source": "The Economist",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-      "date": "2026-12-01",
-      "author": null,
-      "summary": "Young professionals are proactively adjusting their educational focus to mitigate the potential impact of artificial intelligence on future career prospects. This shift in learning priorities is occurring even before the technology fully disrupts the broader labor market.",
-      "also": [],
-      "brief": {
-        "what": "Young workers are actively changing their educational paths and skill acquisition strategies in anticipation of future AI-driven disruptions to the labor market.",
-        "who": "Young professionals are the primary actors, adapting their learning behaviors to navigate an evolving technological landscape.",
-        "context": "The integration of artificial intelligence into the workplace is expected to fundamentally alter job requirements and professional roles.",
-        "why": "The shift is occurring as a preemptive measure to ensure career resilience before AI technology fully transforms the jobs market.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "world",
-      "importance": 1,
-      "title": "Rick Scott looking at ways to ‘best serve the country’ as book release raises 2028 speculation",
-      "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/senate/4819449/rick-scott-looking-at-ways-to-best-serve-the-country-as-book-release-raises-2028-speculation/",
-      "date": "2026-12-01",
-      "author": "Ramsey Touchberry",
-      "summary": "Senator Rick Scott is fueling speculation about a potential 2028 presidential run following the announcement of an upcoming book release. The Florida Republican is currently evaluating his future political path while other potential candidates follow similar strategies.",
-      "also": [],
-      "brief": {
-        "what": "Senator Rick Scott is generating political speculation regarding a 2028 presidential bid as he prepares to release a new book. He has publicly stated he is currently looking at ways he can best serve the country.",
-        "who": "Rick Scott, a second-term senator from Florida, former governor, and Navy veteran, is the primary subject of the report.",
-        "context": "The release of memoirs by political figures is a common precursor to campaign announcements, with various potential contenders on both sides of the aisle currently engaging in similar activities.",
-        "why": "Scott is evaluating his future role in government, though he has not explicitly confirmed a presidential campaign.",
-        "next": "The article doesn't say."
-      }
     }
   ]
 }
