@@ -1,137 +1,157 @@
 {
-  "generated": "2026-12-03",
-  "window": "2026-11-26 to 2026-12-03",
+  "generated": "2026-12-04",
+  "window": "2026-11-27 to 2026-12-04",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-03",
-    "label": "Thu 03 Dec · change on the day",
+    "asof": "2026-12-04",
+    "label": "Fri 04 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "7,401.26",
-        "change": "-0.04%"
+        "value": "7,405.98",
+        "change": "+0.06%"
       },
       {
         "name": "Dow",
-        "value": "51,257.32",
-        "change": "+0.63%"
+        "value": "51,156.87",
+        "change": "-0.20%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,689.012",
-        "change": "-0.45%"
+        "value": "24,773.019",
+        "change": "+0.34%"
       },
       {
         "name": "CAC 40",
-        "value": "8,359.09",
+        "value": "8,365.59",
         "change": "UNCH"
       },
       {
         "name": "DAX",
-        "value": "25,801.24",
+        "value": "25,812.68",
         "change": "UNCH"
       },
       {
         "name": "Brent oil",
-        "value": "$95.29",
-        "change": "-0.04%"
+        "value": "$92.08",
+        "change": "-0.93%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "5.084%",
-        "change": "+0.01 pt"
+        "value": "5.056%",
+        "change": "-0.02 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.0815",
-        "change": "-0.203%"
+        "value": "1.0807",
+        "change": "-0.0924%"
       }
     ]
   },
   "week": [
     {
-      "text": "Nvidia faces increased scrutiny and market volatility following CEO Jensen Huang's testimony regarding the smuggling of AI chips into China. This development coincides with broader concerns about the impact of AI on the labor market and corporate stability.",
+      "text": "Nvidia CEO Jensen Huang faced intense Senate scrutiny regarding allegations of chip smuggling to China and his personal conduct, including an affair with a suspected intelligence asset. The company is now expanding its national security and export control compliance programs in response to these investigations.",
       "urls": [
-        "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
-        "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-        "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1"
+        "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe",
+        "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
       ]
     },
     {
-      "text": "The aviation industry is grappling with significant operational and financial challenges, including Ford's massive vehicle recall, Norse Atlantic's bankruptcy, and new FAA safety restrictions on Airbus A220s. Additionally, the Trump administration is pressuring L3Harris over recent nationwide ground stops.",
+      "text": "Global markets and the technology sector are reacting to rising concerns over AI-driven threats to encryption and cybersecurity. These fears have contributed to a two-year low for Bitcoin and a broader market selloff affecting major tech investors.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-        "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
-        "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction",
-        "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f"
+        "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
       ]
     },
     {
-      "text": "Media and technology companies are undergoing significant restructuring, with Business Insider and Flock announcing major layoffs linked to AI disruption and regulatory backlash. Meanwhile, the UK Supreme Court has overturned a major patent ruling against Apple.",
+      "text": "The Canadian government is shifting its policy focus, abandoning 2030 emissions targets in favor of infrastructure-led energy projects while simultaneously addressing AI-enabled cyberattacks on public digital networks.",
       "urls": [
-        "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-        "https://www.cityam.com/supreme-court-scraps-apples-374m-patent-bill-in-optis-battle/"
-      ]
-    },
-    {
-      "text": "Vietnam is actively pursuing a trade agreement with the United States to maintain its position as a key manufacturing hub amid shifting global supply chains. Concurrently, the Canadian government is responding to an AI-enabled cyberattack on its public digital infrastructure.",
-      "urls": [
-        "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-        "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+        "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
         "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
       ]
     },
     {
-      "text": "The investment community is mourning the death of Warren Buffett while observing shifts in global market strategies, including a move toward Japanese equities and a cooling of the AI-driven stock rally. In the political sphere, Israel's government formation remains deadlocked.",
+      "text": "Following the death of Warren Buffett at age 96, Berkshire Hathaway's board is bracing for increased pressure from activist investors. CEO Greg Abel now faces the challenge of managing shareholder expectations in a changing corporate landscape.",
       "urls": [
         "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-        "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
-        "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
-        "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+        "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=pls_whats_news_us_business_f"
+      ]
+    },
+    {
+      "text": "The aviation industry is undergoing significant structural changes, including the rebranding of Air France-KLM to Aravel Group and the bankruptcy filing of Norse Atlantic Airways' Norwegian subsidiary. Additionally, the FAA has restricted Airbus A220 takeoffs in freezing fog due to safety concerns.",
+      "urls": [
+        "https://www.aerotime.aero/articles/air-france-klm-changes-name-to-aravel-group",
+        "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
+        "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction"
       ]
     }
   ],
   "watch": [
     {
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "when": "",
-      "label": "Deadline for Gadi Eisenkot to form an Israeli government",
-      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
-    },
-    {
-      "date": "2026-12-21",
-      "when": "",
-      "label": "Deadline for operators to incorporate Airbus A220 flight manual restrictions",
+      "label": "Deadline for operators to incorporate A220 freezing fog restrictions into flight manuals",
       "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction"
     },
     {
-      "date": "2027-01-01",
-      "when": "January 2027",
-      "label": "Earliest possible resumption of Army helicopter flights in DC",
-      "url": "https://www.washingtonexaminer.com/policy/defense/4805462/pentagon-delay-dc-helicopter-flights-faa/"
+      "date": "2026-12-31",
+      "when": "",
+      "label": "Deadline for tech firms to establish internal AI safety controls and hire auditors",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "2027-03-31",
-      "when": "Q1 2027",
-      "label": "Business Insider to launch new premium subscription tier",
-      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
-    },
-    {
-      "date": "2027-06-30",
-      "when": "First half of 2027",
-      "label": "Supreme Court decision expected on assault-style rifle bans",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2027-12-31",
-      "when": "Late 2027",
-      "label": "Basalt Space to launch Lux-1 mission and participate in Talisman Sabre",
-      "url": "https://spacenews.com/basalt-space-why-were-here/"
+      "date": "2027-04-14",
+      "when": "",
+      "label": "Annual General Meeting for formal approval of Aravel Group name change",
+      "url": "https://www.aerotime.aero/articles/air-france-klm-changes-name-to-aravel-group"
     }
   ],
   "items": [
+    {
+      "topic": "business",
+      "importance": 3,
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from U.S. senators regarding allegations of chip smuggling to China and his personal conduct. The hearing marked his first public appearance following controversies surrounding his professional reinstatement and private life.",
+      "also": [
+        {
+          "source": "The Economist",
+          "author": null,
+          "date": "2026-12-03",
+          "title": "Jensen Huang’s testimony will not get Congress off his back",
+          "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
+          "note": "The Economist frames the story as a persistent political challenge for the CEO, while The New York Times focuses specifically on the emergence of conflicting timelines during the testimony."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Kalley Huang and Ana Swanson",
+          "date": "2026-12-03",
+          "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony"
+        }
+      ],
+      "brief": {
+        "what": "Nvidia CEO Jensen Huang underwent a heated public hearing before a panel of Republican and Democratic senators. Lawmakers interrogated him on multiple fronts, specifically addressing reports of Nvidia chips being smuggled into China and questions regarding his past extramarital affairs and subsequent reinstatement at the company.",
+        "who": "Jensen Huang, the CEO of Nvidia, served as the primary subject of the Senate inquiry.",
+        "context": "The hearing follows public admissions by Huang regarding an affair with an individual suspected of being a Chinese spy, which has drawn significant scrutiny from U.S. legislators.",
+        "why": "Senators conducted the questioning to address national security concerns related to technology exports and to investigate the circumstances surrounding Huang's leadership and personal conduct.",
+        "next": "The article doesn't say."
+      },
+      "earlier": [
+        {
+          "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+          "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-12-03"
+        }
+      ]
+    },
     {
       "topic": "business",
       "importance": 3,
@@ -140,7 +160,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-02",
       "author": null,
-      "summary": "Warren Buffett, the legendary investor and former CEO of Berkshire Hathaway, has died at age 96. He is remembered for his value investing philosophy and his commitment to philanthropy.",
+      "summary": "Warren Buffett, the renowned investor and former CEO of Berkshire Hathaway, has died at age 96. He is remembered for his long-term value investing strategy and his commitment to philanthropy.",
       "also": [
         {
           "source": "The New York Times",
@@ -148,21 +168,29 @@
           "date": "2026-12-02",
           "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
           "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
-          "note": "The New York Times focuses on the specific brands owned by Berkshire Hathaway in one headline and his status as a billionaire investor in another."
+          "note": "The New York Times focuses on his specific corporate holdings and his identity as a billionaire investor."
         },
         {
           "source": "The New York Times",
           "author": "Andrew Ross Sorkin and Michael J. de la Merced",
           "date": "2026-12-02",
           "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+          "note": "The Guardian highlights his dual identity as both a famed investor and a philanthropist."
+        },
+        {
+          "source": "The Guardian",
+          "author": "Joanna Partridge and Dominic Rushe",
+          "date": "2026-12-02",
+          "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
         }
       ],
       "brief": {
-        "what": "Warren Buffett, the renowned investor who transformed Berkshire Hathaway into a trillion-dollar conglomerate, has died at 96. His career was defined by a value investing strategy that focused on long-term fundamentals, and he was widely celebrated for his integrity and commitment to donating 99% of his wealth.",
-        "who": "Warren Buffett was the long-time CEO and chairman of Berkshire Hathaway, a company he built into a massive holding firm. His son, Howard Buffett, currently serves as the chairman of the board.",
-        "context": "Buffett was a global icon in finance, known as the 'Oracle of Omaha' for his investment success and his annual letters to shareholders. He recently stepped down from his leadership roles at Berkshire Hathaway, with Greg Abel succeeding him as CEO.",
-        "why": "Buffett died peacefully, according to a statement from Berkshire Hathaway. Tributes from global leaders and business figures highlighted his influence on modern capitalism and his personal humility.",
+        "what": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a trillion-dollar conglomerate, has passed away at 96. His career was defined by a disciplined 'value investing' approach and a public commitment to donate nearly all of his wealth.",
+        "who": "The main actors include Warren Buffett, his son and current board chairman Howard Buffett, and various global leaders and business figures like Barack Obama, Bill Clinton, and Jamie Dimon who paid tribute to his legacy.",
+        "context": "Buffett led Berkshire Hathaway for decades, building a portfolio that includes major stakes in companies like Apple and Coca-Cola. He recently stepped down as chairman in September, transitioning the CEO role to Greg Abel.",
+        "why": "Buffett died peacefully, according to a company statement. His passing prompted global recognition of his influence on modern business, integrity, and his role as a mentor to generations of investors.",
         "next": "The article doesn't say."
       },
       "numbers": [
@@ -172,11 +200,11 @@
         },
         {
           "figure": "99%",
-          "what": "percentage of his fortune pledged to be given away"
+          "what": "percentage of his fortune promised to charity"
         },
         {
           "figure": "$1.3bn",
-          "what": "amount committed by his son to Ukraine humanitarian relief"
+          "what": "amount committed by his son to Ukraine relief"
         },
         {
           "figure": "$31,500",
@@ -193,207 +221,201 @@
       ]
     },
     {
-      "topic": "business",
+      "topic": "markets",
       "importance": 3,
-      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04",
       "author": null,
-      "summary": "Ford is recalling over 700,000 vehicles in the U.S. due to a defect that may cause carbon monoxide to leak into the cabin. The issue is potentially linked to two deaths and affects specific Ford Escape and Bronco Sport models.",
+      "summary": "Bitcoin prices dropped to a two-year low following warnings from major tech firms regarding the potential for AI-driven threats to current encryption standards.",
       "also": [
         {
           "source": "The New York Times",
-          "author": "Aruni Soni",
-          "date": "2026-12-02",
-          "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
-          "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-          "note": "The New York Times focuses on the safety defect aspect, while the Wall Street Journal highlights the specific link to two fatalities."
+          "author": "David Yaffe-Bellany and Joe Rennison",
+          "date": "2026-12-03",
+          "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+          "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+          "note": "The New York Times emphasizes the threat to the 'foundations of encryption' rather than just the price drop."
         },
         {
-          "source": "Wall Street Journal",
-          "author": "Sean O’Kane",
-          "date": "2026-12-02",
-          "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-          "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "source": "Wall Street Journal",
-          "author": "Sean O’Kane",
-          "date": "2026-12-02",
-          "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-          "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
+          "source": "City AM",
+          "author": "Ali Lyon",
+          "date": "2026-12-03",
+          "title": "Bitcoin tumbles to two-year low after encryption bombshell",
+          "url": "https://www.cityam.com/bitcoin-tumbles-to-two-year-low-after-encryption-bombshell/",
+          "note": "City AM frames the event as an 'encryption bombshell' to highlight the sudden nature of the market reaction."
         }
       ],
       "brief": {
-        "what": "Ford has issued a recall for 704,152 vehicles, specifically 2020-2022 Ford Escape SUVs and 2021-2024 Ford Bronco Sport models, due to a potential carbon monoxide leak. The defect involves a crack in the engine's catalytic converter inlet cone, which can allow exhaust fumes to enter the cabin during extended idling.",
-        "who": "Ford is the manufacturer issuing the recall, while the National Highway Traffic Safety Administration (NHTSA) is the regulatory agency overseeing the safety defect reports.",
-        "context": "The recall follows an investigation triggered by reports of exhaust odors and noise, which was later expanded after Ford's legal team was informed of two deaths involving a 2022 Bronco Sport.",
-        "why": "Ford initiated the recall after identifying a potential defect in the catalytic converter inlet cone that poses a risk of carbon monoxide poisoning, particularly when vehicles are idling for long periods.",
-        "next": "Owners are advised to check their vehicle identification numbers on Ford's website and contact dealers if they notice exhaust odors, noise, or warning lights."
+        "what": "Bitcoin fell by 12% over a 24-hour period, reaching a two-year low of $52,380. This market reaction followed a joint call from major tech companies, including Google, Microsoft, and OpenAI, for organizations to urgently upgrade encryption systems due to emerging AI-related security risks.",
+        "who": "Major tech firms, the Trump administration's AI task force, and the US National Security Agency (NSA) are the primary actors involved in the security warnings and subsequent policy discussions.",
+        "context": "The market volatility stems from concerns that advanced AI models or quantum computing could eventually compromise the complex mathematics securing cryptocurrency wallets and sensitive digital data.",
+        "why": "The sell-off was triggered by fears that AI-assisted technology could be used by hackers to bypass existing security protocols, a concern amplified by an NSA warning regarding undisclosed discoveries by leading AI companies.",
+        "next": "Tech firms have committed to establishing internal safety controls and hiring external auditors to monitor model safety by December 31, 2026."
       },
       "numbers": [
         {
-          "figure": "704,152 vehicles",
-          "what": "total number of vehicles included in the recall"
+          "figure": "12%",
+          "what": "decline in the value of Bitcoin"
         },
         {
-          "figure": "18%",
-          "what": "percentage of recalled vehicles believed to have the defect"
+          "figure": "$52,380",
+          "what": "price of Bitcoin on Binance"
+        },
+        {
+          "figure": "£40,420",
+          "what": "price of Bitcoin in British pounds"
         }
       ]
     },
     {
-      "topic": "world",
-      "importance": 3,
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "topic": "business",
+      "importance": 2,
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-02",
       "author": null,
-      "summary": "The US Supreme Court heard arguments regarding the constitutionality of state-level bans on assault-style rifles. The ruling could determine the future of firearm regulations across the country.",
+      "summary": "Nvidia CEO Jensen Huang testified before Congress regarding allegations that he shared sensitive information with a suspected Chinese intelligence asset. He denied the claims while addressing national security concerns and his recent reinstatement as leader of the company.",
       "also": [
         {
-          "source": "NPR",
-          "author": "Nina Totenberg",
-          "date": "2026-12-02",
-          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-          "note": "NPR frames the story as a test of AR-15-style weapon bans."
+          "source": "Wall Street Journal",
+          "author": "Amrith Ramkumar",
+          "date": "2026-12-04",
+          "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+          "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headlines frame the story as a significant reputational crisis and a critical examination of the CEO's leadership."
         },
         {
-          "source": "Al Jazeera",
-          "author": null,
+          "source": "Wall Street Journal",
+          "author": "The Editorial Board",
           "date": "2026-12-03",
-          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-          "note": "Al Jazeera focuses on the court weighing a challenge to the bans."
+          "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
+          "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=pls_whats_news_us_business_f"
         },
         {
-          "source": "Reason",
-          "author": "Liz Wolfe",
-          "date": "2026-12-02",
-          "title": "Court Weighs Gun Bans",
-          "url": "https://reason.com/2026/12/02/court-weighs-gun-bans/",
-          "note": "Reason frames the story as the court weighing gun bans."
+          "source": "Wall Street Journal",
+          "author": "Anissa Gardizy",
+          "date": "2026-12-03",
+          "title": "The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling",
+          "url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=pls_whats_news_us_business_f"
         }
       ],
       "brief": {
-        "what": "The Supreme Court is reviewing challenges to state and local bans on assault-style rifles, specifically the AR-15. These laws are currently in effect in 11 states and the District of Columbia.",
-        "who": "The case involves pro-gun challengers and government representatives from Connecticut and Cook County, Illinois, with the Trump administration's Solicitor General arguing against the bans.",
-        "context": "The court is navigating the precedent set by the 2008 District of Columbia vs. Heller case, which established that private gun ownership for self-defense is constitutionally protected, while debating whether assault-style rifles fall under 'common use' or 'dangerous and unusual' categories.",
-        "why": "The court is examining whether these specific firearms are protected under the Second Amendment, with justices weighing arguments about their lethality versus their popularity among law-abiding citizens.",
-        "next": "A decision is expected in the first half of next year."
+        "what": "Nvidia CEO Jensen Huang faced 12 hours of congressional questioning regarding potential leaks of sensitive information to a suspected Chinese spy and the diversion of restricted computer chips to China. Following his recent reinstatement, Huang denied providing confidential data to the alleged asset and maintained that Nvidia has complied with all national security and export control laws.",
+        "who": "Jensen Huang, the CEO of Nvidia, is the primary subject of the inquiry, while US lawmakers are investigating potential national security breaches. President Donald Trump, who supported Huang's return to the company, publicly defended his character.",
+        "context": "Huang was recently forced to resign following revelations of extramarital affairs but was reinstated shortly after. The company is currently under scrutiny for its role in global technology security and its adherence to export regulations.",
+        "why": "Lawmakers are investigating what Huang and the Nvidia board knew regarding potential intelligence compromises and chip diversion. Huang stated he was never briefed by the government about the alleged spy and emphasized his commitment to transparency.",
+        "next": "Nvidia is expanding its national security and export control compliance programs, including the appointment of new oversight roles, while the US government continues to monitor tech leaders for potential intelligence compromises."
       },
       "numbers": [
         {
-          "figure": "11 US states",
-          "what": "number of states that have banned AR-15-style rifles"
+          "figure": "12 hours",
+          "what": "duration of questioning by congressional committees"
+        },
+        {
+          "figure": "2.7%",
+          "what": "increase in Nvidia share price following testimony"
+        },
+        {
+          "figure": "33 years",
+          "what": "time since Nvidia was co-founded"
         }
       ]
     },
     {
-      "topic": "aerospace",
+      "topic": "markets",
       "importance": 2,
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump reveals Warsh call, says Fed chairman touted US economy",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4822657/trump-kevin-warsh-call-us-economy-strength/",
+      "date": "2026-12-04",
+      "author": "Sophia Bangura",
+      "summary": "President Donald Trump stated that Federal Reserve Chairman Kevin Warsh contacted him to commend the current strength of the U.S. economy. The remarks focused on positive outlooks for domestic growth, manufacturing, and job projections.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Colby Smith",
+          "date": "2026-12-04",
+          "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+          "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+          "note": "The New York Times headline emphasizes the act of the Fed Chairman calling the President to specifically laud the economy."
+        }
+      ],
+      "brief": {
+        "what": "President Donald Trump reported that Federal Reserve Chairman Kevin Warsh initiated a call to praise the performance of the U.S. economy. According to Trump, Warsh highlighted optimism regarding domestic growth, manufacturing, and job projections during the conversation.",
+        "who": "President Donald Trump and Federal Reserve Chairman Kevin Warsh, whom the President appointed to lead the central bank earlier this year.",
+        "context": "The comments were shared by the President during a signing ceremony for a bipartisan permitting reform bill held at the Department of the Interior.",
+        "why": "The President stated that Warsh reached out to offer these remarks to acknowledge the strength of the national economy.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Air France-KLM changes name to Aravel Group",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/air-france-klm-changes-name-to-aravel-group",
       "date": "2026-12-03",
-      "author": null,
-      "summary": "Orange County officials voted to rename John Wayne Airport back to its original title following controversy over the actor's past racist remarks. The decision faces opposition from federal officials and local representatives who seek to maintain the current branding.",
+      "author": "Miquel Ros",
+      "summary": "Air France-KLM is rebranding as Aravel Group to establish a unified corporate identity and facilitate future airline integrations. The change aims to support the group's growth strategy and synergy goals across its constituent brands.",
       "also": [
         {
           "source": "Simple Flying",
           "author": "Paul Hartley",
-          "date": "2026-12-02",
-          "title": "John Wayne Airport To Be Renamed Over Racial Comments, LA 2028 Olympics Recognition",
-          "url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
-          "note": "Simple Flying frames the story by highlighting the connection to the upcoming LA 2028 Olympics and the broader context of the renaming decision."
+          "date": "2026-12-03",
+          "title": "Air France-KLM Officially Changes Name To Aravel Group After 22 Years",
+          "url": "https://simpleflying.com/air-france-klm-changes-name-aravel-group-22-years/",
+          "note": "Simple Flying highlights the 22-year duration of the previous brand name, emphasizing the historical significance of the transition."
         }
       ],
       "brief": {
-        "what": "The Orange County Board of Supervisors voted 3-2 to rename John Wayne Airport (SNA) back to Orange County Airport. The move follows resurfaced 1971 interview comments by the actor regarding white supremacy and other discriminatory views.",
-        "who": "The Orange County Board of Supervisors, President Donald Trump, and Representative Ken Calvert are the primary actors involved in the dispute over the airport's identity.",
-        "context": "The airport was originally named after John Wayne in 1979 to honor his local roots. The current effort to rebrand is being challenged by Republican officials who view the change as politically motivated cancel culture.",
-        "why": "Board Chairman Doug Chaffee stated the rebrand aims to promote the county by focusing on location rather than a specific individual. Conversely, opponents argue the move is an unnecessary political action.",
-        "next": "The decision requires approval from the Federal Aviation Administration, while Representative Ken Calvert has introduced legislation to mandate the airport retain its current name for federal purposes."
+        "what": "Air France-KLM is rebranding to Aravel Group, a name derived from the 'Art of Travel' and the historic Caravelle aircraft. The group currently manages three airline brands and six air operators, with plans to integrate Scandinavian Airlines, where it holds a 19.9% stake.",
+        "who": "Benjamin Smith, the Group Chief Executive Officer, whose tenure was extended for four years, and the board of directors.",
+        "context": "The group seeks to differentiate its corporate identity from its individual airline brands while preparing for potential majority ownership of SAS pending government approval.",
+        "why": "According to Benjamin Smith, the change reflects a new European era focused on performance and closer synergies among the group's entities to foster a sovereign aviation sector.",
+        "next": "The legal name change requires formal approval at the Annual General Meeting scheduled for April 14, 2027."
       },
       "numbers": [
         {
-          "figure": "3-2",
-          "what": "vote count by Orange County officials"
-        },
-        {
-          "figure": "9ft",
-          "what": "height of the bronze statue"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Pentagon delays DC helicopter flights amid FAA safety standoff",
-      "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/policy/defense/4805462/pentagon-delay-dc-helicopter-flights-faa/",
-      "date": "2026-12-03",
-      "author": "Sophia Bangura",
-      "summary": "The U.S. Army has postponed the resumption of helicopter training flights near Ronald Reagan Washington National Airport until at least 2027. This decision follows significant opposition from federal aviation regulators and lawmakers regarding safety concerns.",
-      "also": [
-        {
-          "source": "AeroTime",
-          "author": "Stephen Pope",
-          "date": "2026-12-02",
-          "title": "US Army delays restart of helicopter training flights near Reagan National",
-          "url": "https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay",
-          "note": "AeroTime frames the story specifically around the impact on Army training schedules rather than the broader political standoff."
-        }
-      ],
-      "brief": {
-        "what": "The U.S. Army has officially delayed the restart of helicopter training flights near Ronald Reagan Washington National Airport, pushing the timeline to at least January 2027. This move follows a period of intense backlash from lawmakers and federal aviation regulators.",
-        "who": "The U.S. Army is the primary actor, while the Federal Aviation Administration and Senate aviation subcommittee chairman Sen. Jerry Moran are the key regulatory and legislative figures involved.",
-        "context": "The Army had initially proposed a December restart for these training operations, but the plan faced scrutiny regarding safety and airspace management near the busy Washington D.C. airport.",
-        "why": "The delay is occurring to allow for additional interagency coordination, with the Army confirming that no flights will proceed without formal approval from the Federal Aviation Administration.",
-        "next": "The Army will continue coordination efforts, with no flight operations expected to resume before January 2027."
-      },
-      "numbers": [
-        {
-          "figure": "January 2027",
-          "what": "earliest potential restart date for flights"
+          "figure": "19.9%",
+          "what": "current ownership stake in Scandinavian Airlines"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 2,
-      "title": "Norse Atlantic’s Norwegian operating subsidiary files for bankruptcy",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
-      "date": "2026-11-27",
-      "author": "Miquel Ros",
-      "summary": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating subsidiary after failing to secure necessary short-term funding. The move follows the termination of lease agreements for the airline's entire fleet of Boeing 787-9 aircraft.",
+      "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "date": "2026-12-03",
+      "author": null,
+      "summary": "Nvidia CEO Jensen Huang has apologized for an affair with an alleged Chinese spy while facing Senate questioning regarding the unauthorized diversion of AI chips to China. Huang acknowledged that smuggling is occurring but denied that Nvidia knowingly facilitated these activities.",
       "also": [
         {
-          "source": "Wall Street Journal",
-          "author": "Dominic Chopping",
-          "date": "2026-12-01",
-          "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
-          "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal headlines emphasize the airline's status as a budget carrier and the timing of its operational halt on Thanksgiving, whereas AeroTime focuses specifically on the legal status of the Norwegian subsidiary."
+          "source": "Fox Business",
+          "author": null,
+          "date": "2026-12-03",
+          "title": "Nvidia CEO faces fresh questions over chip diversion ahead of Senate testimony",
+          "url": "https://www.foxbusiness.com/business-leaders/nvidia-ceo-faces-fresh-questions-over-chip-diversion-ahead-senate-testimony",
+          "note": "Fox Business focuses on the upcoming Senate testimony and the diversion of chips, while the New York Post highlights the involvement of the Department of Justice and the issuance of subpoenas."
         },
         {
-          "source": "Wall Street Journal",
-          "author": "Benjamin Katz",
-          "date": "2026-11-26",
-          "title": "The Five-Year-Old Budget Airline That Halted Operations on Thanksgiving",
-          "url": "https://www.wsj.com/business/airlines/the-five-year-old-budget-airliner-that-halted-operations-on-thanksgiving-adca4a2f?mod=pls_whats_news_us_business_f"
+          "source": "New York Post",
+          "author": "Thomas Barrabi",
+          "date": "2026-12-03",
+          "title": "DOJ sent Nvidia subpoenas as part of probe into China chip smuggling: reports",
+          "url": "https://nypost.com/2026/12/03/business/doj-sent-nvidia-subpoenas-as-part-of-probe-into-china-chip-smuggling-reports/"
         }
       ],
       "brief": {
-        "what": "Norse Atlantic Airways filed for bankruptcy for its Norwegian subsidiary, Norse Atlantic Airways AS, after being unable to meet short-term financial obligations. This action occurred shortly after the Oslo Stock Exchange notified the company that lessors had terminated lease agreements for its entire fleet of Boeing 787-9 aircraft.",
-        "who": "Norse Atlantic Airways is the parent company, with CEO Eivind Roald leading the efforts to find a solution for the remaining business segments.",
-        "context": "The airline had already grounded its entire fleet and ceased operations earlier in the week prior to the bankruptcy filing at the Agder District Court.",
-        "why": "The bankruptcy was triggered by an inability to secure sufficient funds to cover short-term financial obligations and the loss of the company's entire fleet due to lease terminations.",
-        "next": "The company is currently engaged in ongoing conversations with several parties to find a solution for the remaining parts of the business."
+        "what": "Nvidia CEO Jensen Huang appeared before the Senate to address an affair with an alleged Chinese spy and allegations that the company's AI chips are being smuggled into China. Huang admitted that chip smuggling is taking place but maintained that Nvidia did not knowingly enable these diversions.",
+        "who": "Jensen Huang, the CEO of Nvidia, is the primary actor facing scrutiny from the U.S. Senate.",
+        "context": "The hearing follows reports of Nvidia's advanced AI technology reaching China despite existing export restrictions and regulatory oversight.",
+        "why": "The Senate questioning was prompted by concerns over national security and the potential circumvention of trade controls involving high-end semiconductor technology.",
+        "next": "The article doesn't say."
       }
     },
     {
@@ -404,7 +426,7 @@
       "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction",
       "date": "2026-12-01",
       "author": "Clement Charpentreau",
-      "summary": "The FAA has issued a new airworthiness directive prohibiting Airbus A220 takeoffs in freezing fog conditions with visibility below 150 meters. This measure aims to mitigate potential engine stall risks linked to the aircraft's Pratt & Whitney geared turbofan engines.",
+      "summary": "The FAA has issued a new airworthiness directive prohibiting Airbus A220 takeoffs in freezing fog conditions due to potential engine stall risks. The restriction applies to 228 US-registered aircraft to prevent potential dual engine shutdowns.",
       "also": [
         {
           "source": "Fox Business",
@@ -412,15 +434,15 @@
           "date": "2026-12-02",
           "title": "FAA bars Delta, JetBlue and Breeze Airbus A220 jets from taking off in freezing fog over engine stall risk",
           "url": "https://www.foxbusiness.com/lifestyle/faa-bars-delta-jetblue-breeze-airbus-a220-jets-taking-off-freezing-fog-engine-stall-risk",
-          "note": "Fox Business frames the story by explicitly naming the specific airlines impacted by the new FAA directive."
+          "note": "Fox Business specifically highlights the names of three major US airlines affected by the directive."
         }
       ],
       "brief": {
-        "what": "The FAA is restricting A220-100 and A220-300 takeoffs in freezing fog when visibility is under 150 meters. This directive impacts 228 US-registered aircraft and requires operators to update flight manuals at a cost of $85 per plane.",
-        "who": "The FAA is the primary regulator, while Airbus Canada and Pratt & Whitney provide the aircraft and engine technology involved.",
-        "context": "The directive follows similar restrictions placed on the A320neo family in 2025 due to engine stall risks in icing conditions. Regulators identified design similarities between the A320neo's PW1100G-JM engines and the A220's PW1500G engines.",
-        "why": "The FAA stated the rule is necessary to prevent potential loss of thrust or dual engine shutdown during critical flight phases, citing safety concerns that necessitated rapid implementation without prior public consultation.",
-        "next": "Operators must incorporate the restriction into their flight manuals within seven days of December 14, 2026."
+        "what": "The FAA is mandating that Airbus A220-100 and A220-300 aircraft refrain from taking off in freezing fog when visibility is below 150 meters. This directive, affecting 228 US-registered aircraft, requires operators to update flight manuals at a cost of $85 per plane.",
+        "who": "The FAA is the primary regulator, while Airbus Canada provides the aircraft and Pratt & Whitney supplies the geared turbofan engines.",
+        "context": "This action follows similar restrictions placed on the A320neo family in 2025 after engine stall incidents were reported in icing conditions. Regulators identified design similarities between the A320neo's PW1100G-JM engines and the A220's PW1500G engines.",
+        "why": "The FAA stated the directive is necessary to mitigate the risk of engine stalls during takeoff, which could lead to a loss of thrust or dual engine shutdown during critical flight phases.",
+        "next": "Operators must incorporate the restriction into their airplane flight manuals within seven days of December 14, 2026."
       },
       "numbers": [
         {
@@ -440,151 +462,167 @@
     {
       "topic": "business",
       "importance": 2,
-      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-03",
-      "author": "Amrith Ramkumar",
-      "summary": "Nvidia CEO Jensen Huang made an unexpected appearance at a company conference shortly before a scheduled Senate hearing. Lawmakers have raised concerns regarding potential discrepancies between the CEO's statements and testimony provided by the company's general counsel.",
+      "title": "Norse Atlantic’s Norwegian operating subsidiary files for bankruptcy",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
+      "date": "2026-11-27",
+      "author": "Miquel Ros",
+      "summary": "Norse Atlantic Airways has filed for bankruptcy for its Norwegian operating subsidiary after failing to secure necessary short-term funding. The move follows the termination of lease agreements for the airline's entire fleet of Boeing 787-9 aircraft.",
       "also": [
         {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-02",
-          "title": "Jensen Huang makes surprise appearance at Nvidia developer conference: 'Great to be back'",
-          "url": "https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back",
-          "note": "Fox Business frames the story by highlighting the CEO's positive sentiment about returning to the conference."
-        }
-      ],
-      "brief": {
-        "what": "Nvidia CEO Jensen Huang appeared at a developer conference one day before a Senate hearing, while the company's general counsel briefed House members on the same matter.",
-        "who": "Jensen Huang is the CEO of Nvidia, and the company's general counsel is the legal representative who briefed House members.",
-        "context": "The appearance occurred amid heightened scrutiny from lawmakers regarding the company's internal accounts of events.",
-        "why": "A lawmaker stated that the general counsel's account of events differed from Huang's, which led to questions regarding the CEO's honesty.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-03",
-      "author": "Andrew Tangel",
-      "summary": "The Trump administration is increasing pressure on L3Harris following a nationwide ground stop caused by contractor and configuration errors. The FAA faces challenges in replacing the company due to its critical role in operating the aging air-traffic network.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Karoun Demirjian and Qasim Nauman",
+          "source": "Wall Street Journal",
+          "author": "Dominic Chopping",
           "date": "2026-12-01",
-          "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
-          "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
-          "note": "The New York Times focuses on the specific technical causes of the failure, whereas the Wall Street Journal emphasizes the political pressure being applied to the contractor."
+          "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+          "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headline implies the entire airline has filed for bankruptcy, whereas the AeroTime report specifies it is only the Norwegian operating subsidiary."
         }
       ],
       "brief": {
-        "what": "The Trump administration is intensifying scrutiny of L3Harris after the contractor was linked to a nationwide ground stop. The FAA chief identified contractor and configuration errors as the primary causes of the system failure.",
-        "who": "L3Harris, the contractor responsible for the air-traffic network, and the FAA, the regulatory body overseeing the system.",
-        "context": "L3Harris has been paid billions of dollars to manage the nation's aging air-traffic infrastructure, creating a situation where the FAA currently lacks viable alternatives for system operations.",
-        "why": "The administration is turning up the heat because the contractor's errors led to a significant disruption of the national airspace, highlighting vulnerabilities in the current infrastructure management.",
-        "next": "The article doesn't say."
+        "what": "Norse Atlantic Airways’ operating subsidiary, Norse Atlantic Airways AS, filed for bankruptcy at the Agder District Court after being unable to meet short-term financial obligations. This action occurred shortly after the Oslo Stock Exchange notified the carrier that lessors had terminated lease agreements for its entire fleet of Boeing 787-9 aircraft.",
+        "who": "Norse Atlantic Airways AS is the bankrupt subsidiary, while its parent company and UK subsidiary remain unaffected. CEO Eivind Roald is leading efforts to find solutions for the remaining business operations.",
+        "context": "The airline had already grounded its entire fleet and ceased flight operations earlier in the week prior to the formal bankruptcy filing.",
+        "why": "The bankruptcy filing was necessitated by the company's inability to secure sufficient funds to cover its short-term financial obligations, compounded by the loss of its entire aircraft fleet due to lease terminations.",
+        "next": "CEO Eivind Roald stated that the company is continuing conversations with several parties to find a solution for the remaining parts of the business."
       }
     },
     {
-      "topic": "world",
+      "topic": "business",
       "importance": 2,
-      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
-      "date": "2026-12-03",
-      "author": null,
-      "summary": "Former Israeli Prime Minister Naftali Bennett has blocked the formation of a government backed by Arab-led parties, complicating Gadi Eisenkot's efforts to replace Benjamin Netanyahu. This decision forces Eisenkot to seek alternative coalition partners before his Sunday deadline.",
+      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+      "date": "2026-12-04",
+      "author": "The New York Times",
+      "summary": "Nvidia CEO Jensen Huang faced intense scrutiny during a three-hour Senate hearing where lawmakers questioned his company's credibility. The session was marked by aggressive questioning from members of the Senate.",
       "also": [
         {
-          "source": "The New York Times",
-          "author": "David M. Halbfinger",
-          "date": "2026-12-02",
-          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-          "note": "The New York Times headline focuses on the potential for a new government, whereas Al Jazeera emphasizes the specific political obstacle created by Bennett."
+          "source": "Wall Street Journal",
+          "author": "Amrith Ramkumar",
+          "date": "2026-12-03",
+          "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+          "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal focuses on the timing of Huang's public appearances rather than the content of the Senate confrontation."
         }
       ],
       "brief": {
-        "what": "Naftali Bennett announced he will not support a government reliant on the Arab-led Joint List, removing a potential path for Gadi Eisenkot to secure a majority. Eisenkot currently holds 48 of the 120 parliamentary seats, leaving him short of the 61-seat threshold required to form a stable government.",
-        "who": "Naftali Bennett is the leader of the Beyachad party, Gadi Eisenkot is the politician tasked with forming a new government, and Benjamin Netanyahu is the incumbent prime minister.",
-        "context": "President Isaac Herzog has set a deadline of Sunday for Eisenkot to form a government. Eisenkot's bloc faces significant hurdles in negotiating with parties like the ultra-Orthodox United Torah Judaism, which demands conscription exemptions that Bennett opposes.",
-        "why": "Bennett stated that a government relying on the Joint List cannot effectively decide the country's future, claiming its members identify with Israel's enemies. Joint List leader Yousef Jabareen countered that Bennett's remarks are a racist smokescreen intended to keep Netanyahu in power.",
-        "next": "Eisenkot must secure alternative coalition deals with parties like United Torah Judaism or Ra'am to meet his Sunday deadline."
+        "what": "Nvidia CEO Jensen Huang underwent three hours of fierce questioning during a Senate hearing. During the session, a senator explicitly challenged the executive's credibility.",
+        "who": "Jensen Huang, the chief executive of Nvidia, and members of the U.S. Senate.",
+        "context": "The hearing involved high-level scrutiny of Nvidia's leadership and business practices by government officials.",
+        "why": "The questioning was described as fierce, with one senator stating that the CEO lacked credibility, though the article does not provide specific underlying reasons for the confrontation.",
+        "next": "The article doesn't say."
       },
-      "numbers": [
+      "earlier": [
         {
-          "figure": "7",
-          "what": "lawmakers commanded by Naftali Bennett"
+          "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+          "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-12-03"
         },
         {
-          "figure": "48",
-          "what": "seats held by Eisenkot and his partners"
+          "title": "‘A changed man.’ How will Jensen Huang lead Nvidia now?",
+          "url": "https://www.ft.com/content/2a98efa0-2c2d-47e3-99a9-e00fbe699c34?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "date": "2026-11-27"
         },
         {
-          "figure": "120",
-          "what": "total seats in the Israeli parliament"
-        },
-        {
-          "figure": "61",
-          "what": "seats required for a parliamentary majority"
-        },
-        {
-          "figure": "11",
-          "what": "seats held by the Joint List"
+          "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
+          "url": "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-11-25"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 2,
-      "title": "Unpacking Warren Buffett’s remarkable record",
-      "source": "The Economist",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-      "date": "2026-12-02",
-      "author": null,
-      "summary": "Warren Buffett established a remarkable investment record by consistently identifying undervalued assets that the broader market eventually recognized. His strategy centered on deep value analysis and long-term holding.",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "date": "2026-12-04",
+      "author": "Associated Press",
+      "summary": "Prime Minister Mark Carney has abandoned Canada's 2030 emissions targets, pivoting toward an infrastructure-led strategy that prioritizes energy investment over previous regulatory frameworks. The House of Commons has simultaneously passed legislation to fast-track major energy projects, including pipelines.",
       "also": [
         {
-          "source": "National Review",
-          "author": "Philip Klein",
-          "date": "2026-12-02",
-          "title": "Warren Buffett, R.I.P.",
-          "url": "https://www.nationalreview.com/article/warren-buffett-r-i-p",
-          "note": "National Review frames the story as an obituary, whereas The Economist focuses on the analytical breakdown of his investment record."
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-12-04",
+          "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+          "note": "Al Jazeera frames the story by highlighting the controversy surrounding the bill and its passage through the House of Commons."
         }
       ],
-      "kind": "analysis",
       "brief": {
-        "what": "Warren Buffett built a legacy defined by his ability to identify intrinsic value in companies, a skill that consistently aligned with eventual market consensus.",
-        "who": "Warren Buffett, the legendary investor known for his disciplined approach to capital allocation.",
-        "context": "The article reflects on the investment philosophy of Buffett, who became synonymous with value investing and long-term wealth creation.",
-        "why": "Buffett succeeded because he possessed a unique capacity to understand what to value, often positioning himself ahead of broader market trends.",
-        "next": "The article doesn't say."
+        "what": "Prime Minister Mark Carney announced that Canada will miss its 2030 emissions reduction target, shifting focus from regulations to infrastructure investment. The House of Commons passed the Building Canada Strong Act with a 169-153 vote, which aims to fast-track energy projects like pipelines to establish Canada as an energy superpower.",
+        "who": "Prime Minister Mark Carney, the Assembly of First Nations, and Greenpeace Canada.",
+        "context": "The previous climate plan, established under Justin Trudeau in 2015, aimed for a 40-45% reduction in emissions. Carney, formerly a climate envoy and Bank of England governor, has recently rolled back several of those policies, including household carbon taxes, citing global instability and economic shocks.",
+        "why": "Carney stated that the certainties of 2015 are gone and that the country cannot afford to raise costs for families or ban technologies like gas-powered cars during global instability. He argues that Canada must act as a trusted global supplier of oil and gas while simultaneously investing in clean power and carbon capture.",
+        "next": "The Building Canada Strong Act now moves to the Senate for consideration."
       },
-      "earlier": [
+      "numbers": [
         {
-          "title": "Warren Buffett",
-          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2026-12-01"
+          "figure": "25%",
+          "what": "projected reduction in emissions from 2005 levels by 2030"
+        },
+        {
+          "figure": "40-45%",
+          "what": "previous government target for emissions reduction by 2030"
+        },
+        {
+          "figure": "169-153",
+          "what": "vote count for the Building Canada Strong Act in the House of Commons"
+        },
+        {
+          "figure": "40%",
+          "what": "target share of electricity in total energy use by 2050"
         }
       ]
     },
     {
-      "topic": "environment",
+      "topic": "business",
       "importance": 2,
+      "title": "The Gas Station Trap Near the Airport Is Drawing Crackdowns",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/energy-oil/the-gas-station-trap-near-the-airport-is-drawing-crackdowns-b5b084b7?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-04",
+      "author": "Christopher Otts",
+      "summary": "Michigan's attorney general is taking action against a BP gas station located near airport rental-car facilities due to its excessively high fuel prices. The move follows growing public frustration over the station's pricing practices.",
+      "also": [],
+      "brief": {
+        "what": "The Michigan attorney general has initiated a crackdown on a BP gas station situated near airport rental-car counters. The station is under scrutiny for charging significantly inflated prices for fuel.",
+        "who": "The Michigan attorney general is the primary actor leading the enforcement action against the BP gas station operator.",
+        "context": "Gas stations located in close proximity to major transportation hubs, such as airports, often face scrutiny when their pricing significantly exceeds regional averages, leading to consumer complaints.",
+        "why": "The intervention was prompted by rising public anger regarding the station's pricing strategy, which the state is now targeting as part of its regulatory oversight.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-03",
+      "author": "Sune Engel Rasmussen",
+      "summary": "A new German rocket factory highlights Europe's efforts to increase production capacity while acknowledging its significant lag behind the United States and China in the space sector.",
+      "also": [],
+      "brief": {
+        "what": "A new rocket manufacturing facility has opened in Germany, marking a strategic move to bolster Europe's domestic space launch capabilities.",
+        "who": "The European aerospace sector is the primary actor, attempting to compete with established space powers.",
+        "context": "Europe currently trails the United States and China in the global space race, necessitating increased production infrastructure to remain relevant.",
+        "why": "The factory opening reflects Europe's ambition to close the competitive gap and enhance its independent access to space.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "environment",
+      "importance": 1,
       "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
       "source": "Carbon Brief",
       "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
       "date": "2026-11-30",
       "author": "Carbon Brief Staff",
-      "summary": "Spain's incoming right-wing coalition government, led by the People's Party and Vox, is expected to slow or reverse climate policies established by the outgoing administration. The new leadership prioritizes industrial competitiveness and energy system stability over current decarbonization targets.",
+      "summary": "Spain's incoming right-wing coalition government, led by the People's Party and Vox, is expected to slow or reverse climate policies established by the outgoing administration. The new leadership prioritizes industrial competitiveness and energy system stability over existing decarbonization targets.",
       "also": [
         {
           "source": "The New York Times",
@@ -592,15 +630,15 @@
           "date": "2026-12-02",
           "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
           "url": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html",
-          "note": "The New York Times frames the transition as an 'uncertain moment' for the country's clean energy sector."
+          "note": "The New York Times frames the shift as an 'uncertain moment' for the clean energy sector, focusing on the potential disruption to the existing investment boom."
         }
       ],
       "kind": "analysis",
       "brief": {
-        "what": "Spain's centre-left government is being replaced by a right-wing coalition between the People's Party (PP) and the far-right Vox party. The new government plans to review climate policies, potentially reversing bans on combustion engines and reconsidering the phase-out of nuclear power to prioritize industrial competitiveness.",
+        "what": "Spain is transitioning from a centre-left government to a right-wing coalition between the People's Party (PP) and the Vox party. The new government intends to review climate policies, potentially reversing bans on combustion engines and CO2 taxes to protect national industry and economic growth.",
         "who": "Prime Minister Pedro Sánchez (outgoing), the People's Party (PP), and the Vox party.",
-        "context": "Over the last eight years, the Sánchez administration significantly expanded renewable energy, reduced carbon emissions by 21%, and established a 2050 carbon neutrality goal. The country currently benefits from some of Europe's lowest wholesale power prices due to high solar and wind penetration.",
-        "why": "The PP and Vox argue that current climate policies threaten Spanish businesses, industry, and employment. They intend to remove what they describe as 'impossible deadlines' and 'unnecessary obligations' to ensure energy policy is compatible with economic growth.",
+        "context": "Over the last eight years, the Sánchez government significantly expanded renewable energy, reduced carbon emissions by 21%, and established a 2050 carbon neutrality goal. The country currently benefits from some of the lowest wholesale electricity prices in Europe due to high solar and wind penetration.",
+        "why": "The PP and Vox argue that current climate policies threaten Spanish businesses, industry, and employment. They intend to prioritize economic competitiveness and grid stability, with Vox explicitly opposing European Green Deal mandates.",
         "next": "The new coalition will likely review the pace of the low-carbon transition and may dismantle existing climate-change agencies or funding for low-emission zones."
       },
       "numbers": [
@@ -610,113 +648,271 @@
         },
         {
           "figure": "75%",
-          "what": "share of electricity supply from low-carbon sources in 2025"
+          "what": "share of Spain's electricity supply from low-carbon sources in 2025"
         },
         {
           "figure": "€42/MWh",
           "what": "average wholesale power price in Spain in March 2026"
         },
         {
-          "figure": "€9 billion",
+          "figure": "€9bn",
           "what": "funding announced for a social climate plan in May"
         },
         {
           "figure": "0.4%",
-          "what": "share of coal in the electricity mix in 2025"
+          "what": "share of coal in Spain's electricity mix in 2025"
         }
       ]
     },
     {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-03",
+      "author": "Dominic Chopping",
+      "summary": "French aerospace firm Safran has agreed to acquire a majority stake in night-vision technology manufacturer Theon for $4 billion. The deal involves a cash purchase of a 70.1% stake from the company's founder.",
+      "also": [],
+      "brief": {
+        "what": "Safran has entered into a definitive agreement to acquire a 70.1% stake in Theon, a manufacturer of night-vision goggles, for a total valuation of $4 billion. The transaction will be settled in cash at a price of $50.95 per share.",
+        "who": "Safran is the French aerospace company acting as the buyer, while Christian Hadjiminas, the founder and CEO of Theon, is the seller of the majority stake.",
+        "context": "Theon specializes in the production of night-vision equipment, a sector that aligns with Safran's existing aerospace and defense portfolio.",
+        "why": "The acquisition is intended to expand Safran's capabilities in the defense and night-vision technology market through the purchase of Hadjiminas's holding companies.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$4 billion",
+          "what": "total value of the acquisition deal"
+        },
+        {
+          "figure": "70.1%",
+          "what": "stake in Theon being purchased by Safran"
+        },
+        {
+          "figure": "$50.95",
+          "what": "cash price paid per share"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
+          "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "Indian markets have shown resilience following a surprise interest rate increase by the Reserve Bank of India. The central bank is implementing the hike to address persistently high inflation levels.",
+      "also": [],
+      "brief": {
+        "what": "Indian markets maintained resilience after the Reserve Bank of India (RBI) executed a jumbo rate hike. This move is part of the central bank's effort to catch up with persistently high inflation.",
+        "who": "The Reserve Bank of India (RBI) is the primary actor, acting as the nation's central bank to manage monetary policy.",
+        "context": "The Indian economy is currently navigating a period of high inflation, prompting the central bank to adjust interest rates to stabilize the financial environment.",
+        "why": "The RBI implemented the rate hike to catch up with persistently high inflation, according to the report.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
       "topic": "business",
       "importance": 1,
-      "title": "Supreme Court scraps Apple’s £374m patent bill in Optis battle",
-      "source": "City AM",
-      "url": "https://www.cityam.com/supreme-court-scraps-apples-374m-patent-bill-in-optis-battle/",
-      "date": "2026-12-02",
-      "author": "Rosie Harris-Davison",
-      "summary": "The UK Supreme Court has overturned a $502 million patent infringement ruling against Apple, citing flaws in the valuation process. The case has been returned to the High Court to determine a new, fair licensing rate.",
-      "also": [
+      "title": "Plastic producer accused of ‘price-gouging’ in the UK ahead of expected tariffs",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b7a911f8-2fef-4fe6-883e-355768ea2d94?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "Alpek Polyester UK has reportedly increased its prices for the upcoming year by 50 percent. This move occurs as the UK government evaluates potential new import tariffs.",
+      "also": [],
+      "brief": {
+        "what": "Alpek Polyester UK has allegedly raised its prices by 50 percent for the coming year. This pricing adjustment coincides with ongoing government deliberations regarding the implementation of new import levies.",
+        "who": "Alpek Polyester UK is the primary entity involved in the pricing action, while UK ministers are the parties currently reviewing the proposed import tariffs.",
+        "context": "The UK government is currently studying a proposal for import levies, which has created a backdrop of uncertainty for domestic producers and their pricing strategies.",
+        "why": "The article does not explicitly state the reason for the price increase, noting only that the action was taken ahead of expected tariffs.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
         {
+          "figure": "50 per cent",
+          "what": "price increase for next year"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+      "date": "2026-12-04",
+      "author": "Bloomberg News",
+      "summary": "Copper and aluminum prices declined as broader market weakness interrupted a positive start to December. Analysts warn that persistent uncertainties could suppress price growth through 2027.",
+      "also": [],
+      "brief": {
+        "what": "Copper and aluminum prices fell, ending a strong beginning to December as wider market conditions softened. Analysts suggest that significant uncertainties may continue to constrain price performance until 2027.",
+        "who": "Market analysts are the primary observers monitoring the price trends of industrial metals.",
+        "context": "The metals market had experienced a strong start to the month before the recent downturn aligned with a broader selloff in financial markets.",
+        "why": "The decline is attributed to a wider market selloff and analyst warnings regarding ongoing uncertainties that could limit price gains for several years.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "2027",
+          "what": "year through which price uncertainties may persist"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk",
+      "date": "2026-12-04",
+      "author": "Bloomberg News",
+      "summary": "The People's Bank of China is increasing liquidity support to lower borrowing costs and address economic headwinds.",
+      "also": [],
+      "brief": {
+        "what": "The People's Bank of China (PBOC) is expanding liquidity support as the year concludes to stimulate growth and mitigate financial risks.",
+        "who": "The People's Bank of China, the nation's central bank, is the primary actor managing monetary policy.",
+        "context": "The move comes amid a backdrop of slowing economic growth, rising credit risks, and a decline in stock market performance.",
+        "why": "The PBOC aims to keep borrowing costs low to counteract current economic pressures and stabilize the financial environment.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Gulf States Press Ahead With Megaprojects",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "Gulf nations are continuing significant infrastructure and aviation investments to bolster economic growth and secure trade routes amidst regional instability.",
+      "also": [],
+      "brief": {
+        "what": "Gulf countries are maintaining high levels of capital expenditure on large-scale infrastructure projects, including new airports and theme parks, despite persistent regional tensions.",
+        "who": "Gulf nations are the primary actors, driving these investments to sustain their domestic economies.",
+        "context": "The region is currently facing conflict that has disrupted traditional trade routes and created economic uncertainty.",
+        "why": "These investments are intended to support economic growth, protect employment, and establish alternative trade routes to mitigate the impact of regional disruptions.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Tata Steel forced to redraw acquisition of APL Apollo",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "Tata Steel has been compelled to revise its acquisition strategy regarding APL Apollo. The development follows broader shifts in corporate governance and professional services integration.",
+      "also": [],
+      "brief": {
+        "what": "Tata Steel is forced to redraw its acquisition plans for APL Apollo. The company must now adjust its strategic approach to the deal.",
+        "who": "Tata Steel is the primary actor involved in the acquisition process.",
+        "context": "The situation occurs alongside reports that the UK is looking to Indian accountants to bolster professional services.",
+        "why": "The article does not explicitly state the specific reasons for the forced redrawing of the acquisition.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "date": "2026-12-03",
+      "author": "AdaCore",
+      "summary": "Cimarron has integrated AdaCore’s SPARK Pro software into its AURORA middleware to enhance the reliability of control-critical space applications. The implementation allows for formal verification of key logic, such as fault-response and execution arbitration.",
+      "also": [],
+      "brief": {
+        "what": "Cimarron adopted SPARK Pro, a formally verifiable subset of the Ada language, to develop the control-critical core of its AURORA middleware framework for space systems. This integration enables the company to use formal proof to validate critical functions like actuation limiting and redundancy management.",
+        "who": "Cimarron, an aerospace technology firm, and AdaCore, the provider of the SPARK Pro software development tool.",
+        "context": "AURORA is a reusable middleware framework designed for space-system applications, supporting deployments ranging from single-string to redundant multi-string configurations. It utilizes a deterministic, frame-based execution model to ensure that autonomous or AI-driven actions pass through verified limiting and agreement logic before reaching actuators.",
+        "why": "Cimarron selected SPARK Pro to provide the strongest assurance for the most sensitive parts of its AURORA architecture, specifically where the system handles execution arbitration and fault-response decisions. According to AdaCore, this implementation demonstrates how teams can integrate formal methods into existing CI/CD pipelines without disrupting project delivery.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "The threats to space and the space industry in 2027",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+      "date": "2026-12-03",
+      "author": "SpaceNews Editor",
+      "summary": "SpaceNews executives discuss the future of the space industry and lessons learned from the past year. The report also highlights Xiphos Systems' role in providing embedded computing solutions for aerospace applications.",
+      "also": [],
+      "brief": {
+        "what": "SpaceNews featured discussions with the CEOs of True Anomaly and Katalyst Space regarding industry expectations for 2027. Additionally, the report profiled Xiphos Systems, a company that has delivered over 1,000 processor cards for various aerospace missions since its founding in 1996.",
+        "who": "Jeff Foust of SpaceNews, True Anomaly CEO Even Rogers, Katalyst Space CEO Ghonhee Lee, and Xiphos Systems.",
+        "context": "The discussion took place at the annual SpaceNews Icon awards, while Xiphos Systems provides commercial off-the-shelf processing platforms for satellites, launch vehicles, and lunar missions.",
+        "why": "The executives gathered to share their outlook on the industry's future and reflect on lessons from the previous year.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "1,000 processor cards",
+          "what": "total number of processor cards delivered by Xiphos Systems"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "Asian markets experienced a decline as investors reacted to growing concerns surrounding artificial intelligence. SoftBank, a notable investor in OpenAI, saw its shares drop significantly during the session.",
+      "also": [],
+      "brief": {
+        "what": "Asian markets retreated following a wave of investor anxiety regarding the artificial intelligence sector. This downturn is expected to influence the opening of Wall Street trading.",
+        "who": "SoftBank, a major investor in OpenAI, is identified as one of the primary companies affected by the market decline.",
+        "context": "The broader market sentiment is currently being shaped by shifting investor confidence in AI-related stocks and technology investments.",
+        "why": "The article attributes the market reversal to new fears surrounding artificial intelligence, which have spooked investors.",
+        "next": "Wall Street is set to open lower as a result of these market conditions."
+      },
+      "earlier": [
+        {
+          "title": "Wall Street set to open higher after Nvidia results reassure investors",
+          "url": "https://www.ft.com/content/f085b811-fc20-425f-88d8-9f98e178636a?syn-25a6b1a6=1",
           "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-02",
-          "title": "UK Supreme Court overturns Apple’s $500mn patent bill",
-          "url": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
-          "note": "The Financial Times headline focuses on the dollar amount, framing the story specifically around the scale of the financial reversal."
-        }
-      ],
-      "brief": {
-        "what": "The UK Supreme Court invalidated a Court of Appeal ruling that ordered Apple to pay $502 million (£374 million) to Optis Cellular Technology for cellular patent licenses. The court determined the previous valuation was flawed and ordered the High Court to conduct a limited review to establish a new rate.",
-        "who": "Apple, the tech giant defending against patent claims, and Optis Cellular Technology, the Texas-based patent holder that initiated the lawsuit.",
-        "context": "The dispute involves the interpretation of FRAND terms, which govern how patent holders license technology essential for mobile connectivity, such as 4G, to manufacturers.",
-        "why": "Lord Leggatt stated the appeals judge had set up the valuation task to fail. Apple argued the previous demand was unreasonable, while Optis claimed Apple engaged in hold-out practices that negatively influenced license rates.",
-        "next": "The case will return to the High Court for a limited review hearing to establish a new FRAND rate for the patent portfolio."
-      },
-      "numbers": [
-        {
-          "figure": "$502m",
-          "what": "the patent license bill overturned by the court"
-        },
-        {
-          "figure": "£374m",
-          "what": "the sterling equivalent of the overturned patent bill"
-        },
-        {
-          "figure": "$56.43m",
-          "what": "the original patent bill amount before the appeal"
-        },
-        {
-          "figure": "£42m",
-          "what": "the sterling equivalent of the original patent bill"
+          "date": "2026-11-18"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "date": "2026-12-02",
-      "author": "Maya Yang",
-      "summary": "Business Insider is laying off approximately 25% of its workforce as the publisher contends with declining website traffic and the rise of artificial intelligence. The company plans to pivot toward a franchise-based model focused on specialized coverage areas.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Emily Lang",
-          "date": "2026-12-02",
-          "title": "Business Insider axes 25% of its staff — third round of cuts this year",
-          "url": "https://nypost.com/2026/12/02/business/business-insider-axes-25-of-its-staff-third-round-of-cuts-this-year/",
-          "note": "The New York Post headline emphasizes the specific percentage of staff cut and highlights that this is the third round of layoffs this year."
-        }
-      ],
+      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "author": null,
+      "summary": "TeraWulf is launching a $5 billion bond offering to finance the construction of a new data center facility in Kentucky. The company, which partners with AI firm Anthropic, is pursuing this capital raise following its initial public offering.",
+      "also": [],
       "brief": {
-        "what": "Business Insider announced a 25% reduction in its workforce, marking its third round of layoffs this year. The publisher intends to restructure into a franchise model centered on specialized topics like venture capital and legal AI.",
-        "who": "CEO Christian Baesler is leading the restructuring, while the publisher is owned by the German media group Axel Springer.",
-        "context": "The media industry is facing significant disruption from AI and shifting traffic patterns, leading to repeated rounds of job cuts at Business Insider over the past two years.",
-        "why": "CEO Christian Baesler stated the cuts are necessary due to decreased site traffic and the rise of AI, noting the company must become smaller and reorganize to remain viable.",
-        "next": "The company plans to launch a new premium subscription tier in Q1 and introduce a model by 2027 that allows franchise anchors to share in the value their work generates."
+        "what": "TeraWulf has announced a bond offering aiming to raise $5 billion to fund the development of a data center in Kentucky. This marks the company's first major financial move following its initial public offering.",
+        "who": "TeraWulf, a data center operator and partner to the AI company Anthropic.",
+        "context": "TeraWulf provides infrastructure support for high-performance computing and artificial intelligence applications, with Anthropic serving as a key partner in their operational ecosystem.",
+        "why": "The capital is being raised specifically to cover the costs associated with building the new Kentucky facility.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "25%",
-          "what": "percentage of the workforce being cut"
-        },
-        {
-          "figure": "21%",
-          "what": "workforce reduction in 2025"
-        },
-        {
-          "figure": "8%",
-          "what": "workforce reduction in 2024"
-        },
-        {
-          "figure": "5%",
-          "what": "percentage of global newsroom staff laid off in May"
-        },
-        {
-          "figure": "20",
-          "what": "product and technology roles cut in September"
+          "figure": "$5bn",
+          "what": "capital sought in bond offering"
         }
       ]
     },
@@ -736,15 +932,15 @@
           "date": "2026-12-01",
           "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
           "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-          "note": "The New York Times headline focuses specifically on the potential suspension of online services rather than the broader detection of the intrusion."
+          "note": "The New York Times headline focuses on the potential suspension of services, whereas The Guardian emphasizes the detection of the AI-enabled attack itself."
         }
       ],
       "brief": {
-        "what": "Canada has identified AI-enabled intrusions into its digital networks, leading to potential precautionary shutdowns of public services to facilitate security patching. Foreign affairs minister Anita Anand confirmed that an online system used for export permits was breached and temporarily taken offline.",
-        "who": "The Office of the Chief Information Officer and Foreign affairs minister Anita Anand are managing the response, while the Canadian Centre for Cyber Security is monitoring the threat landscape.",
-        "context": "The incident occurs amid a global surge in AI-driven hacking, where automated tools are being used to identify software vulnerabilities and execute cyberattacks more rapidly. This follows similar disruptions reported in the UK and other international government sectors.",
-        "why": "The government stated the activity appears to be the result of malicious cyber threats using AI-enabled tools. The Canadian Centre for Cyber Security noted that AI allows threat actors to find and exploit known vulnerabilities more quickly, reducing response times for organizations.",
-        "next": "The government will notify individuals or organizations if their information has been affected and will continue to perform security patching as necessary."
+        "what": "Canada has identified AI-enabled intrusions into its digital networks, leading to potential precautionary shutdowns of public services to install security patches. Foreign affairs minister Anita Anand reported that a specific breach occurred in an online system used for issuing export permits, which was temporarily taken offline.",
+        "who": "The Office of the Chief Information Officer and Foreign affairs minister Anita Anand are leading the response for the Canadian government.",
+        "context": "This incident occurs during a global surge in AI-driven hacking, where automated tools are being used to identify software vulnerabilities and execute cyber intrusions more rapidly than traditional methods.",
+        "why": "The government stated the activity appears to be the result of malicious cyber threats using AI-enabled tools. The Canadian Centre for Cyber Security noted that AI allows threat actors to accelerate the exploitation of known vulnerabilities, leaving organizations with less time to respond.",
+        "next": "The government will notify individuals or organizations if their information is determined to be affected, while investigations into the breaches continue."
       },
       "numbers": [
         {
@@ -754,279 +950,22 @@
       ]
     },
     {
-      "topic": "aerospace",
+      "topic": "business",
       "importance": 1,
-      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
       "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-02",
-      "author": "Dominic Chopping",
-      "summary": "French aerospace firm Safran is currently in negotiations to acquire the night-vision and thermal-imaging manufacturer Theon International. The potential deal values the Amsterdam-listed company at approximately $4 billion.",
+      "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-04",
+      "author": "Gregory Zuckerman",
+      "summary": "Berkshire Hathaway's board is preparing for increased pressure from activist investors as the company faces a shift in shareholder tolerance. CEO Greg Abel must now navigate a landscape where investors are more vocal about underperformance.",
       "also": [],
       "brief": {
-        "what": "Safran, a French aerospace company, has entered into discussions to purchase Theon International, a manufacturer specializing in night-vision and thermal-imaging systems. The proposed acquisition values the Amsterdam-listed firm at $4 billion.",
-        "who": "Safran is the potential acquirer, and Theon International is the target company currently being evaluated for purchase.",
-        "context": "Theon International operates as a manufacturer of advanced imaging technologies, while Safran is a major player in the global aerospace sector.",
-        "why": "The article does not specify the strategic rationale behind the potential acquisition.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$4 billion",
-          "what": "valuation of Theon International"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-      "date": "2026-12-03",
-      "author": "Terran Orbital",
-      "summary": "Terran Orbital has expanded its global ground network by installing new S-band and X-band antennas at a facility in Italy. This upgrade aims to increase data throughput and mission flexibility for the company's satellite operations.",
-      "also": [],
-      "brief": {
-        "what": "Terran Orbital, through its subsidiary Tyvak International, has deployed new S-band and X-band antenna capabilities at MapSat’s headquarters in Benevento, Italy. This infrastructure expansion enhances the Terran Orbital Ground Network by improving data rates and operational resilience for various satellite missions.",
-        "who": "Terran Orbital is the primary satellite manufacturer and service provider, while its subsidiary Tyvak International and partner MapSat collaborated on the technical integration and site hosting.",
-        "context": "Terran Orbital provides end-to-end mission services, including satellite design, manufacturing, and on-orbit operations. The company is currently a Lockheed Martin company and focuses on small satellites for commercial, civil, and government sectors.",
-        "why": "The expansion was driven by a need to scale capacity and strengthen global ground infrastructure. CEO Peter Krauss stated that the collaboration allows the company to maintain performance standards while supporting a broader range of missions.",
+        "what": "Berkshire Hathaway's board is bracing for new threats from activist investors who are less tolerant of the company's unique structure. CEO Greg Abel is facing a changing investor base that is increasingly willing to voice concerns when the stock underperforms.",
+        "who": "Greg Abel, the CEO of Berkshire Hathaway, is the primary figure tasked with managing these evolving investor expectations.",
+        "context": "Berkshire Hathaway has historically maintained a structure that kept activist investors at bay, but the current environment suggests a shift in shareholder sentiment.",
+        "why": "The article states that investors are becoming less tolerant of what makes Berkshire different and are more willing to share their views when the stock underperforms.",
         "next": "The article doesn't say."
       }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-02",
-      "author": "Kimberley Kao",
-      "summary": "Air India is launching a new share issuance to raise capital as it seeks to stabilize its financial position. The move involves significant investment from Singapore Airlines and Tata.",
-      "also": [],
-      "brief": {
-        "what": "Air India is issuing new shares to raise up to 300 billion rupees, supported by a combined investment of over $3 billion from Singapore Airlines and Tata.",
-        "who": "Air India is the issuing entity, while Singapore Airlines and Tata are the primary investors providing the capital.",
-        "context": "The airline has been described as struggling, necessitating this major infusion of capital to support its operations and financial recovery.",
-        "why": "The investment is intended to address the airline's financial challenges and support its ongoing business operations.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "300 billion rupees",
-          "what": "capital to be raised through new shares"
-        },
-        {
-          "figure": "Over $3 billion",
-          "what": "total investment from Singapore Airlines and Tata"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Why Are Australian House Prices Falling? What’s Behind the Property Downturn",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/why-are-australian-house-prices-falling-what-s-behind-the-property-downturn",
-      "date": "2026-12-03",
-      "author": "Haidi Lun and James Mayger",
-      "summary": "Australian house prices have experienced a significant long-term surge, rising by approximately 70% over the last seven years. This growth has positioned the nation as one of the most expensive housing markets globally.",
-      "also": [],
-      "brief": {
-        "what": "Australia's property market has seen a substantial appreciation, with national house prices climbing by roughly 70% over the past seven years. This trend follows three decades of consistent growth despite occasional market fluctuations.",
-        "who": "The Australian property market is the primary subject of this analysis.",
-        "context": "For thirty years, the Australian housing sector has maintained a trajectory of growth, establishing itself as one of the most expensive markets among developed nations.",
-        "why": "The article attributes the current state of the market to a long-term, seemingly unstoppable run of price increases that has persisted despite periodic downturns.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "70%",
-          "what": "national house price increase over seven years"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Vietnam races to secure US trade deal",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-      "date": "2026-12-03",
-      "author": null,
-      "summary": "Vietnam is working to secure a trade deal with the United States as it faces new tariff threats. The country remains a critical manufacturing hub for companies shifting production away from China.",
-      "also": [],
-      "brief": {
-        "what": "Vietnam is actively pursuing a trade agreement with the United States to mitigate the impact of emerging tariff threats.",
-        "who": "Vietnam is the primary actor, serving as a strategic production hub for global manufacturers.",
-        "context": "The nation has become a key destination for companies seeking to relocate their supply chains and manufacturing operations away from China.",
-        "why": "The push for a deal is driven by the need to protect Vietnam's status as a vital production hub against the backdrop of new tariff risks.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Hong Kong Asset Manager Sees Shift in Japan Investment",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
-      "date": "2026-12-03",
-      "author": null,
-      "summary": "CSOP Asset Management CEO Chen Ding identifies a shift in Japan's investment status from a tactical play to a constructive market opportunity. This change is driven by ongoing corporate governance reforms and the strategic positioning of Japanese firms within the AI sector.",
-      "also": [],
-      "brief": {
-        "what": "Chen Ding, CEO of CSOP Asset Management, stated that Japan has transitioned from a tactical investment to a constructive market opportunity. This shift is attributed to corporate governance reforms and the integration of Japanese companies into AI-related trades.",
-        "who": "Chen Ding, the CEO of CSOP Asset Management, is the primary source providing this market outlook.",
-        "context": "The comments were made during the Bloomberg Invest Tokyo 2026 summit, highlighting the evolving perception of the Japanese market among international asset managers.",
-        "why": "According to Chen Ding, the shift is occurring because of corporate governance reforms and the role Japanese companies are playing in AI-related trades.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
-      "date": "2026-12-03",
-      "author": "Nguyen Dieu Tu Uyen",
-      "summary": "Vietnam's exports experienced their largest growth in twenty years as the nation works to secure a trade agreement with the United States. Meanwhile, domestic inflation rates have decelerated more significantly than analysts anticipated.",
-      "also": [],
-      "brief": {
-        "what": "Vietnam recorded its largest export jump in two decades, accompanied by a surge in imports. Simultaneously, the country's inflation rate slowed more than expected.",
-        "who": "The Vietnamese government is the primary actor, currently navigating trade negotiations with the United States.",
-        "context": "The nation's economy remains heavily reliant on international trade, making the outcome of current US trade talks critical to avoiding the imposition of higher tariffs.",
-        "why": "The surge in trade activity reflects the economy's reliance on exports, while the government is actively seeking a deal with the US to mitigate potential tariff risks.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Gold Holds Advance as AI-Wary Traders Look to Payrolls Data",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
-      "date": "2026-12-03",
-      "author": "Yihui Xie",
-      "summary": "Gold prices maintained recent gains as investors shifted focus toward long-term assets following a stall in artificial intelligence stock momentum. Market participants are now awaiting upcoming US employment data to gauge future monetary policy adjustments.",
-      "also": [],
-      "brief": {
-        "what": "Gold prices held steady as traders pivoted away from AI-related equities toward long-term assets. The market is currently awaiting US jobs data, which is expected to influence the trajectory of monetary policy.",
-        "who": "Traders and investors in the financial markets.",
-        "context": "The movement in gold prices follows a period where AI stocks experienced a rebound that has since stalled, prompting a reassessment of asset allocations.",
-        "why": "According to the report, the shift is driven by a stall in AI stock performance and the anticipation of US jobs data that will shape monetary policy.",
-        "next": "The market will monitor upcoming US jobs data to determine the next steps for monetary policy."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-      "date": "2026-12-02",
-      "author": "Ana Swanson, Paul Abowd, Shawn Paik, Jon Hazell, Pierre Kattar and Thomas Vollkommer",
-      "summary": "The New York Times investigates how Nvidia's advanced artificial intelligence chips are reaching China despite export restrictions and executive claims regarding their size.",
-      "also": [],
-      "brief": {
-        "what": "The report examines the methods by which Nvidia's A.I. systems are being smuggled into China. This investigation challenges previous assertions by Nvidia CEO Jensen Huang that the hardware was too large and complex to be effectively smuggled.",
-        "who": "Jensen Huang, the chief executive of Nvidia, and Ana Swanson, a trade and international economics reporter for The New York Times.",
-        "context": "The United States government has implemented strict export controls on high-end A.I. chips to prevent China from accessing advanced technology that could bolster its military and technological capabilities.",
-        "why": "The investigation seeks to clarify how these restricted systems bypass international trade barriers, contrasting the reality of illicit supply chains with the executive's public stance on the physical limitations of smuggling such hardware.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Basalt Space: Why we’re here.",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/basalt-space-why-were-here/",
-      "date": "2026-12-02",
-      "author": "Basalt Space",
-      "summary": "Basalt Space is launching a Constellations as a Service (CaaS) model to provide autonomous satellite fleets at a lower cost than legacy providers. The company aims to reach a production capacity of 100 satellites per year by 2028.",
-      "also": [],
-      "kind": "opinion",
-      "brief": {
-        "what": "Basalt Space is introducing a Constellations as a Service (CaaS) model, offering dedicated, autonomous satellite constellations starting at $21,670 per month. The company plans to scale production to 100 satellites annually by 2028 to support over $85 million in planned customer projects.",
-        "who": "Basalt Space is the primary actor, led by a team with military and intelligence experience, targeting commercial and defense customers.",
-        "context": "The company is positioning itself against legacy imagery providers, which it claims are hindered by high costs, inconsistent data, and government-imposed blackouts. Basalt aims to replicate the cost-reduction strategies used by SpaceX by prioritizing simplicity and mass production over research-grade complexity.",
-        "why": "Basalt claims that current commercial space markets are forced to treat space as a 'pricey experiment' due to inefficient workflows and high costs. By providing a dedicated, owned data pipeline, they aim to replace the need for expensive, inconsistent third-party imagery services.",
-        "next": "Basalt will launch its first mission, Lux-1, in late 2027 and participate in the Talisman Sabre military exercise that same year."
-      },
-      "numbers": [
-        {
-          "figure": "$21,670",
-          "what": "monthly payment for one dedicated satellite"
-        },
-        {
-          "figure": "100 satellites",
-          "what": "annual production rate target by 2028"
-        },
-        {
-          "figure": "> $85M",
-          "what": "value of planned customer constellations"
-        },
-        {
-          "figure": "16U",
-          "what": "size classification of the Lantern satellite bus"
-        },
-        {
-          "figure": "$10",
-          "what": "price per square kilometer for imagery"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-      "date": "2026-12-02",
-      "author": "Lydia DePillis and Nick Oxford",
-      "summary": "Conflicting economic pressures are currently reshaping the labor market, potentially benefiting certain workers while simultaneously creating labor shortages in vital industries.",
-      "also": [],
-      "brief": {
-        "what": "The labor market is undergoing a transformation driven by opposing forces that are impacting employment availability and sector-specific staffing levels.",
-        "who": "Workers in various sectors and the broader labor market participants.",
-        "context": "The economy is experiencing a shift where labor shortages are emerging in critical sectors despite broader changes in employment dynamics.",
-        "why": "The article suggests these shifts are occurring because of opposing forces that are simultaneously creating opportunities for some employees and staffing deficits in essential areas.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "US tech stocks fall after Huang’s testimony in Washington",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-      "date": "2026-12-02",
-      "author": null,
-      "summary": "Nvidia shares declined following CEO Jensen Huang's testimony regarding the unauthorized smuggling of company chips into China. The admission has sparked concerns regarding the company's export compliance and market stability.",
-      "also": [],
-      "brief": {
-        "what": "Nvidia shares fell after CEO Jensen Huang testified that the company's chips had been smuggled into China. This admission highlights ongoing challenges in enforcing export restrictions on advanced technology.",
-        "who": "Jensen Huang, the CEO of Nvidia, is the primary actor who provided the testimony regarding the illicit movement of company products.",
-        "context": "Nvidia is a major player in the semiconductor industry, which is currently subject to strict US government export controls aimed at limiting China's access to advanced computing hardware.",
-        "why": "The stock price decline followed Huang's admission, which brought attention to the failure of existing measures to prevent the company's chips from reaching restricted markets.",
-        "next": "The article doesn't say."
-      },
-      "earlier": [
-        {
-          "title": "Tech stocks fall as Anthropic fails to revive AI trade",
-          "url": "https://www.cityam.com/tech-stocks-fall-as-anthropic-fails-to-revive-ai-trade/",
-          "source": "City AM",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "European Tech Stocks Fall As AI Trade Buckles",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-20/the-opening-trade-11-20-2026-video",
-          "source": "Bloomberg",
-          "date": "2026-11-20"
-        }
-      ]
     },
     {
       "topic": "science",
@@ -1039,54 +978,54 @@
       "summary": "Researchers have identified trace amounts of phosphoesters in samples retrieved from the asteroid Bennu. This discovery provides evidence that essential chemical bonds for life can form through abiotic geochemical processes in space.",
       "also": [],
       "brief": {
-        "what": "A study published in Nature by Hirakawa et al. reports the detection of phosphoesters, which contain carbon–oxygen–phosphorus (C–O–P) bonds, within samples collected from the asteroid Bennu by NASA’s OSIRIS-REx mission.",
-        "who": "The research team led by Hirakawa et al. and the NASA OSIRIS-REx mission team.",
-        "context": "Phosphoesters are organic molecules critical to life on Earth, serving as the foundation for genetic information storage, energy transport, and cell membrane structure.",
-        "why": "The discovery is significant because it provides evidence of a geochemical process capable of forming C–O–P bonds abiotically in celestial bodies, offering insights into the origins of life's chemical building blocks.",
+        "what": "A study published in Nature reports the detection of phosphoesters, which are organic molecules containing carbon-oxygen-phosphorus bonds, within samples collected from the asteroid Bennu by NASA’s OSIRIS-REx mission.",
+        "who": "The research was conducted by Hirakawa et al., utilizing material returned by the NASA OSIRIS-REx mission.",
+        "context": "Phosphoesters are critical components for all living cells on Earth, serving as the foundation for genetic information storage, energy transport, and cell membrane structure.",
+        "why": "The discovery is significant because it provides evidence of a geochemical process capable of forming these essential C-O-P bonds abiotically, suggesting that the building blocks of life may originate in celestial bodies.",
         "next": "The article doesn't say."
       }
     },
     {
-      "topic": "markets",
+      "topic": "science",
       "importance": 1,
-      "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
-      "date": "2026-12-02",
-      "author": null,
-      "summary": "London's FTSE 100 index has outperformed the S&P 500 and Nasdaq 100 over a five-year period. This performance is attributed to the index's high dividend yields and a lower concentration of technology stocks.",
+      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "date": "2026-12-03",
+      "author": "Kaia Glickman",
+      "summary": "The Lean proof assistant is gaining prominence as a critical tool for verifying complex mathematical proofs generated by artificial intelligence. By formalizing logic, the software allows mathematicians to confirm the validity of massive proofs in hours rather than years.",
       "also": [],
       "brief": {
-        "what": "The UK's FTSE 100 index has delivered stronger performance than the S&P 500 and Nasdaq 100 over the past five years. This trend is driven by the index's composition, which features high dividend yields and a lack of exposure to the AI-driven tech stocks that dominate US markets.",
-        "who": "The FTSE 100, S&P 500, and Nasdaq 100 are the primary market indices involved in this performance comparison.",
-        "context": "The FTSE 100 is the benchmark index for the London Stock Exchange, while the S&P 500 and Nasdaq 100 serve as key indicators for the United States equity markets.",
-        "why": "The Financial Times reports that the FTSE 100's outperformance is due to its high dividend yields and a lower weighting in technology companies compared to its American counterparts.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-      "date": "2026-12-02",
-      "author": null,
-      "summary": "Surveillance technology start-up Flock is reducing its workforce by 28% following a difficult year. The layoffs come as US lawmakers move to restrict the use of the company's camera technology.",
-      "also": [],
-      "brief": {
-        "what": "Flock is cutting 28% of its staff after experiencing a challenging year. The company's operations have been impacted by legislative efforts in the US to limit the deployment of its camera surveillance systems.",
-        "who": "Flock is the start-up implementing the job cuts, while US lawmakers are the actors pushing for restrictions on the company's technology.",
-        "context": "The company provides camera technology that has recently faced increased scrutiny and regulatory pressure from government officials.",
-        "why": "The company describes the past year as challenging, citing the backlash against its surveillance technology and subsequent legislative steps taken by US lawmakers to limit its use.",
+        "what": "Lean, a programming language and proof assistant, has become the industry standard for verifying AI-generated mathematical proofs, including the recent proof of the Riemann hypothesis involving 17 million lines of code. The system ensures logical soundness by checking each step of a proof against established mathematical rules.",
+        "who": "Leonardo de Moura, an Amazon Web Services computer scientist and creator of Lean, and the Mathlib Initiative, a volunteer-led group that maintains a digital library of formalized mathematical statements.",
+        "context": "Traditionally, mathematicians manually verified proofs by reading papers, a process that could take years for complex problems. The rise of AI-generated proofs has created a need for automated verification to handle the massive scale and complexity of modern mathematical breakthroughs.",
+        "why": "Lean was adopted because AI models are solving problems at a rate that exceeds human verification capacity, making traditional peer review impractical for such massive datasets.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "28%",
-          "what": "percentage of workforce being cut"
+          "figure": "17 million lines",
+          "what": "lines of Lean code used to prove the Riemann hypothesis"
         }
       ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "date": "2026-12-03",
+      "author": "Ali Watkins",
+      "summary": "Used booksellers are experiencing a surge in unusual orders, sparking concerns that their inventory is being harvested to train artificial intelligence models.",
+      "also": [],
+      "brief": {
+        "what": "Used booksellers are reporting a windfall of unusual orders, leading some to suspect that their physical books are being acquired to train artificial intelligence systems.",
+        "who": "Used booksellers are the primary actors, expressing concern that the technology poses a threat to their livelihoods.",
+        "context": "The rise of generative artificial intelligence has created a high demand for large datasets, including digitized books, to improve model performance.",
+        "why": "Sellers suspect these orders are driven by entities seeking to use their books for training artificial intelligence models, which they view as a competitive threat.",
+        "next": "The article doesn't say."
+      }
     }
   ]
 }
