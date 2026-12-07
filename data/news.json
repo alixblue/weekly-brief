@@ -1,545 +1,207 @@
 {
-  "generated": "2026-12-06",
-  "window": "2026-11-29 to 2026-12-06",
+  "generated": "2026-12-07",
+  "window": "2026-11-30 to 2026-12-07",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-05",
-    "label": "Sat 05 Dec · change on the day",
+    "asof": "2026-12-07",
+    "label": "Mon 07 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "7,297.07",
-        "change": "-1.47%"
+        "value": "7,218.27",
+        "change": "-1.08%"
       },
       {
         "name": "Dow",
-        "value": "50,760.79",
-        "change": "-0.77%"
+        "value": "50,471.32",
+        "change": "-0.57%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,186.779",
-        "change": "-2.37%"
+        "value": "23,803.637",
+        "change": "-1.58%"
       },
       {
         "name": "CAC 40",
-        "value": "8,347.40",
-        "change": "-0.22%"
+        "value": "8,345.37",
+        "change": "-0.02%"
       },
       {
         "name": "DAX",
-        "value": "25,917.05",
-        "change": "+0.40%"
+        "value": "25,792.04",
+        "change": "-0.48%"
       },
       {
         "name": "Brent oil",
-        "value": "$91.63",
-        "change": "UNCH"
+        "value": "$90.96",
+        "change": "-0.73%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "5.016%",
-        "change": "-0.06 pt"
+        "value": "5.004%",
+        "change": "-0.02 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.0826",
-        "change": "UNCH"
+        "value": "1.0866",
+        "change": "+0.3695%"
       }
     ]
   },
   "week": [
     {
-      "text": "Major US stock exchanges are transitioning to a 23/5 trading schedule to better serve international investors, with the new hours set to begin this Sunday.",
+      "text": "Tesla and SpaceX have ended talks to combine the two companies after failing to agree on terms and valuation, sending Tesla's share price down by 11.8%.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-        "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+        "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "text": "Nvidia CEO Jensen Huang faces intense congressional scrutiny regarding chip smuggling and national security, leading the company to delay its quarterly financial filing amid an internal board investigation.",
+      "text": "Nvidia delayed filing its quarterly report due to an ongoing board investigation into CEO Jensen Huang and export-control compliance issues.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
         "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
       ]
     },
     {
-      "text": "OpenAI and Anthropic are accelerating encryption upgrades to address new cryptographic vulnerabilities, while Bitcoin prices have fallen amid investor fears that AI could compromise blockchain security.",
+      "text": "Nvidia CEO Jensen Huang repeated 'I do not recall' and 'I do not know' over 250 times during a closed-door congressional testimony regarding national security and chip exports.",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
-        "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+        "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "text": "The U.S. labor market unexpectedly lost 6,000 jobs in November, and the Federal Reserve is expected to raise interest rates this week to combat ongoing inflation.",
+      "text": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
       "urls": [
-        "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
-        "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/"
+        "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "text": "Aviation industry challenges continue as the FAA mandates throttle replacements for Airbus A220s, while KLM cancels nearly 100 holiday flights due to aircraft shortages and Eliance faces bankruptcy.",
+      "text": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "urls": [
-        "https://www.aerotime.aero/articles/faa-airbus-a220-throttle-replacements",
-        "https://www.aerotime.aero/articles/klm-cancels-nearly-100-flights-during-christmas-period-due-to-lack-of-aircraft",
-        "https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain"
+        "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
       ]
     }
   ],
-  "watch": [
-    {
-      "date": "2026-12-06",
-      "when": "",
-      "label": "New 23/5 trading hours begin on US stock exchanges",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2026-12-07",
-      "when": "",
-      "label": "DS Smith relists on the London Stock Exchange",
-      "url": "https://www.cityam.com/ds-smith-return-hands-london-stock-exchange-a-rare-boost/"
-    },
-    {
-      "date": "2027-01-01",
-      "when": "January 2027",
-      "label": "Catalan police helicopter service transitions to operator SAF",
-      "url": "https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain"
-    },
-    {
-      "date": "2027-03-31",
-      "when": "First quarter 2027",
-      "label": "Archer Aviation expects to complete staff layoffs",
-      "url": "https://www.aerotime.aero/articles/archer-lays-off-20-of-its-staff-as-it-integrates-recent-acquisitions"
-    },
-    {
-      "date": "2027-06-30",
-      "when": "First half 2027",
-      "label": "OpenAI and Anthropic target completion of encryption upgrades",
-      "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-    }
-  ],
+  "watch": [],
   "items": [
     {
-      "topic": "markets",
+      "topic": "aerospace",
       "importance": 3,
-      "title": "Wall Street to launch all-night share trading",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07",
       "author": null,
-      "summary": "Five major US stock exchanges are launching a 23/5 trading schedule to accommodate international investors. The move aims to increase liquidity and align market access with global time zones.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Aruni Soni and Joe Rennison",
-          "date": "2026-12-06",
-          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-          "note": "The New York Times emphasizes the scale of the exchanges involved, while the Financial Times uses a metaphorical 'pull an all-nighter' framing."
-        },
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-06",
-          "title": "Wall Street prepares to pull an all-nighter on stock trading",
-          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-          "note": "City AM focuses on the preparation and readiness of the exchanges for the transition."
-        },
-        {
-          "source": "City AM",
-          "author": "Maisie Grice",
-          "date": "2026-12-06",
-          "title": "Wall Street gears up for round-the-clock trading",
-          "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/"
-        }
-      ],
-      "brief": {
-        "what": "Five US stock exchanges, including Nasdaq and NYSE Arca, are shifting to a 23-hour trading day, five days a week. While this extended schedule aims to facilitate global participation, core trading sessions will remain unchanged.",
-        "who": "The Nasdaq and other exchanges like NYSE Arca, Cboe EDGX, MEMX, and 24X are the primary actors, with executives from Nasdaq and NYSE justifying the shift to meet international demand.",
-        "context": "Current US market hours typically run from 09:30 ET to 16:00 ET. Some investment platforms already offer 24/5 trading, but this move formalizes extended access across major exchanges.",
-        "why": "Exchanges state the move meets international demand, increases liquidity, and aligns with global information cycles. Critics, however, warn of potential risks including thinner liquidity and the encouragement of impulsive, snap investment decisions.",
-        "next": "The new trading hours are scheduled to begin this Sunday."
-      },
-      "numbers": [
-        {
-          "figure": "23 hours",
-          "what": "duration of daily trading window"
-        },
-        {
-          "figure": "5 days",
-          "what": "number of trading days per week"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Overnight US Stock Trading Has More Fans in Asia Than Wall Street",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/overnight-us-stock-trading-has-more-fans-in-asia-than-wall-street",
-          "source": "Bloomberg",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 3,
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04",
-      "author": null,
-      "summary": "Nvidia CEO Jensen Huang testified before the Senate regarding the smuggling of company chips into China and his past relationship with a woman suspected of having ties to Chinese intelligence. Lawmakers from both parties expressed significant concern over potential national security risks posed by the company's supply chain and leadership.",
-      "also": [
-        {
-          "source": "Bloomberg",
-          "author": null,
-          "date": "2026-12-06",
-          "title": "CIA Says It Flagged Nvidia Security Concerns",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-          "note": "Bloomberg focuses on the CIA's role in flagging security concerns regarding Nvidia."
-        },
-        {
-          "source": "The New York Times",
-          "author": "Kalley Huang",
-          "date": "2026-12-03",
-          "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
-          "note": "The New York Times highlights the personal nature of the questioning regarding the CEO's affair."
-        },
-        {
-          "source": "The Economist",
-          "author": null,
-          "date": "2026-12-03",
-          "title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
-          "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-          "note": "The Economist frames the testimony as a source of new, complex challenges for the company."
-        }
-      ],
-      "brief": {
-        "what": "Nvidia CEO Jensen Huang faced a three-hour Senate hearing where he admitted that company chips are likely being smuggled into China, though he denied direct company involvement. The hearing also scrutinized his past extramarital affair with Alice Huang, who is linked to Megaspeed, a firm under investigation for shipping advanced chips to China.",
-        "who": "Jensen Huang is the CEO of Nvidia; Senator Catherine Cortez Masto and Senator John Kennedy led the questioning, while President Donald Trump and Vice-President JD Vance were noted for their involvement in Huang's reinstatement.",
-        "context": "Nvidia is a major supplier of AI chips, and its products are subject to strict export controls due to national security concerns. The company recently reinstated Huang as CEO following a brief departure related to the disclosure of his relationship with Alice Huang.",
-        "why": "Lawmakers held the hearing to investigate potential national security risks, specifically whether Nvidia's technology was diverted to China and if the CEO's personal associations compromised US interests.",
-        "next": "The Senate committee plans to subpoena Nvidia's board of directors and potentially Commerce Secretary Howard Lutnick if he fails to appear for scheduled testimony."
-      },
-      "numbers": [
-        {
-          "figure": "11 days",
-          "what": "time between Huang stepping down and being reinstated as CEO"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-          "source": "The New York Times",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "What we learned from Jensen Huang's tense Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
-          "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-          "source": "The New York Times",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "topic": "world",
-      "importance": 3,
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06",
-      "author": null,
-      "summary": "A militant attack on the Reko Diq copper and gold mining project in Pakistan has resulted in the deaths of eight people, including three foreign nationals. The Balochistan Liberation Front claimed responsibility for the assault, which led to the evacuation of over 1,000 employees.",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-06",
-          "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
-          "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-          "note": "Financial Times highlights the hostage aspect in its headline, focusing on the victims as hostages."
-        },
-        {
-          "source": "The New York Times",
-          "author": "Zia ur-Rehman",
-          "date": "2026-12-05",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "note": "The New York Times headline emphasizes the status of the victims as hostages and labels the perpetrators as insurgents."
-        }
-      ],
-      "brief": {
-        "what": "Militants from the Balochistan Liberation Front attacked the Reko Diq mining project, killing eight individuals, including three foreigners, and wounding 14 others. Following the assault, over 1,000 employees were evacuated, and all operations at the site have been suspended.",
-        "who": "The Balochistan Liberation Front claimed responsibility for the attack, while the Barrick Mining Corporation, which co-owns the site with the Pakistani government, confirmed the loss of four employees and four contractors.",
-        "context": "Balochistan is a region in western Pakistan prone to separatist violence, where militant groups frequently target infrastructure and government interests due to grievances over resource exploitation and regional neglect.",
-        "why": "The Balochistan Liberation Front claims to seek independence for the region, while the Pakistani government attributes the violence to groups opposing the development and investment aspirations of the local population.",
-        "next": "The Barrick Mining Corporation is working with the Pakistani government to secure remaining personnel, and all operations at the Reko Diq site remain suspended."
-      },
-      "numbers": [
-        {
-          "figure": "8",
-          "what": "total people killed in the attack"
-        },
-        {
-          "figure": "14",
-          "what": "number of people wounded in the attack"
-        },
-        {
-          "figure": "7",
-          "what": "number of attackers killed during rescue"
-        },
-        {
-          "figure": "1,000",
-          "what": "employees evacuated from the mining site"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05",
-      "author": null,
-      "summary": "Nvidia CEO Jensen Huang faced intense congressional scrutiny regarding national security and potential chip smuggling, repeatedly stating he could not recall key details during a 12-hour hearing.",
+      "summary": "Tesla and SpaceX have ended talks to combine the two companies after failing to agree on terms and valuation, sending Tesla's share price down by 11.8%.",
       "also": [
         {
           "source": "Wall Street Journal",
-          "author": "Amrith Ramkumar",
-          "date": "2026-12-06",
-          "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
-          "url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal frames the story as a list of new revelations from the transcript."
+          "author": "Becky Peterson",
+          "date": "2026-12-07",
+          "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+          "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+          "note": "Wall Street Journal: \"SpaceX, Tesla Call Off Talks to Execute Largest Merger in History\""
         },
-        {
-          "source": "The New York Times",
-          "author": "Francesca Regalado",
-          "date": "2026-12-05",
-          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-          "note": "The New York Times focuses on takeaways from the testimony and characterizes the Senate hearing as contentious."
-        },
-        {
-          "source": "The New York Times",
-          "author": "The New York Times",
-          "date": "2026-12-04",
-          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
-        }
-      ],
-      "brief": {
-        "what": "Nvidia CEO Jensen Huang provided closed-door testimony to congressional committees, where he claimed a lack of knowledge or memory regarding national security issues and his company's operations over 250 times. Following the hearing, Nvidia announced it is delaying its quarterly financial report to the SEC to review its disclosures.",
-        "who": "Jensen Huang, CEO of Nvidia, and chairmen Brian Mast and John Moolenaar, who led the congressional committees investigating the company.",
-        "context": "The US government has restricted the export of advanced computer chips to China since 2022 to prevent the enhancement of Beijing's military capabilities. Huang is under investigation for his personal relationship with a suspected Chinese intelligence asset and allegations that Nvidia chips were smuggled into China.",
-        "why": "Lawmakers are concerned about potential espionage and the unauthorized transfer of sensitive AI technology. Committee chairmen accused Huang of 'wilful blindness' regarding his role in national security, while Huang maintained that Nvidia complies with all export control laws.",
-        "next": "Huang is scheduled to return for a House Intelligence Committee hearing next week."
-      },
-      "numbers": [
-        {
-          "figure": "138 times",
-          "what": "number of times Huang said he did not recall"
-        },
-        {
-          "figure": "122 times",
-          "what": "number of times Huang said he did not know"
-        },
-        {
-          "figure": "253-page",
-          "what": "length of the transcript released by committees"
-        },
-        {
-          "figure": "12 hours",
-          "what": "duration of the congressional hearing"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-      "date": "2026-12-06",
-      "author": null,
-      "summary": "Iran claims to have seized a US-made drone boat that was involved in the rescue of a pilot following an F-16 crash near the Strait of Hormuz. The US military confirmed the pilot is in stable condition after ejecting from the aircraft.",
-      "also": [
         {
           "source": "Financial Times",
           "author": null,
-          "date": "2026-12-05",
-          "title": "US pilot rescued after F-16 fighter jet downed near Iran",
-          "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-          "note": "Financial Times focuses on the pilot's rescue rather than the seizure of the drone."
+          "date": "2026-12-07",
+          "title": "Tesla and SpaceX end talks over blockbuster merger",
+          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+          "note": "Financial Times: \"Tesla and SpaceX end talks over blockbuster merger\""
         },
         {
-          "source": "AeroTime",
-          "author": "Stephen Pope",
-          "date": "2026-12-05",
-          "title": "US F-16 crashes near Iran, drone boat rescues pilot",
-          "url": "https://www.aerotime.aero/articles/us-f16-crash-near-iran-drone-boat-pilot-rescue",
-          "note": "AeroTime frames the event as a crash and subsequent rescue operation."
-        }
-      ],
-      "brief": {
-        "what": "Iran's military released video footage claiming to show the seizure of a US-made Saronic Corsair drone boat. This vessel was reportedly used to rescue a pilot who ejected from a downed F-16 jet over the Strait of Hormuz.",
-        "who": "The Iranian military, which released the video, and the US military, which confirmed the pilot is in stable condition.",
-        "context": "The incident occurred over the Strait of Hormuz, a critical maritime chokepoint for global energy supplies and a frequent site of military tensions.",
-        "why": "The article does not explicitly state why the crash occurred or why the drone was seized, only reporting that Iran claims to have captured the US-made vessel.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "1",
-          "what": "number of F-16 fighter jets downed"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
-      "title": "U.S. unexpectedly loses 6,000 jobs in November, as labor market stalls",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
-      "date": "2026-12-04",
-      "author": "Lauren Kaori Gurley",
-      "summary": "The U.S. labor market experienced an unexpected decline in November, resulting in a loss of 6,000 jobs. This data contradicts recent optimistic assessments regarding the nation's economic strength.",
-      "also": [
-        {
-          "source": "Fox Business",
+          "source": "Bloomberg",
           "author": null,
-          "date": "2026-12-04",
-          "title": "US economy unexpectedly shed 6,000 jobs in November",
-          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
-          "note": "Fox Business focuses on the shedding of jobs, while the New York Post adds the specific unemployment rate of 4% to its headline."
-        },
-        {
-          "source": "New York Post",
-          "author": "Taylor Herzlich",
-          "date": "2026-12-04",
-          "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
-          "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/"
+          "date": "2026-12-07",
+          "title": "SpaceX and Tesla Call Off Talks for Would-Be Blockbuster Merger",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
+          "note": "Bloomberg: \"SpaceX and Tesla Call Off Talks for Would-Be Blockbuster Merger\""
         }
       ],
       "brief": {
-        "what": "The U.S. economy unexpectedly shed 6,000 jobs during the month of November. This contraction in the labor market serves as a notable deviation from previous economic performance expectations.",
-        "who": "President Donald Trump, whose bullish perspective on the country's economic strength is challenged by the new data.",
-        "context": "The labor market is a primary indicator of national economic health, and this report provides a counterpoint to recent positive outlooks on the economy.",
-        "why": "The article notes that the disappointing data defy President Donald Trump’s bullish views on the country’s economic strength.",
-        "next": "The article doesn't say."
+        "what": "Electric carmaker Tesla and aerospace manufacturer SpaceX called off potential merger talks after failing to reach an agreement on valuation and deal terms. The proposed combination would have created one of the largest mergers in history, with each company valued at more than $1 trillion. Following the announcement, Tesla's share price dropped by 11.8%, while SpaceX's share price opened higher before falling back.",
+        "who": "Elon Musk leads both companies as chief executive and is the biggest shareholder in each firm. Special committees at both companies handled the negotiations, with Tesla's committee ultimately rejecting the combination.",
+        "context": "Musk stated in October that special committees were exploring a tie-up, though he recused himself from discussions as a conflicted party. The proposed mega-merger would have combined Tesla's cars, robots, and self-driving technology with SpaceX's rockets, Starlink internet satellites, Starshield government network, and data centres.",
+        "why": "The companies were unable to reach an agreement on terms, including valuation, according to their joint announcement. Neil Wilson of Saxo noted that while a deal made strategic sense on paper, agreeing on a price was challenging given their moonshot valuations. Gil Luria of DA Davidson & Co stated that Tesla's committee was able to reject the combination to focus on its existing business because Musk no longer holds a controlling stake in Tesla.",
+        "next": "Dan Ives of Yorkville Ives & Co stated the question of whether talks return in another form will not go away, as Musk's attention remains split across both companies with governance debates continuing."
       },
       "numbers": [
         {
-          "figure": "6,000 jobs",
-          "what": "total number of jobs lost in November"
+          "figure": "11.8%",
+          "what": "Tesla's share price drop following the announcement"
+        },
+        {
+          "figure": "$1 trillion",
+          "what": "the valuation threshold each company exceeded"
         }
       ],
       "earlier": [
         {
-          "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-          "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+          "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+          "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Elon Musk Faces an A.I. Dilemma at SpaceX",
+          "url": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
           "source": "The New York Times",
-          "date": "2026-12-02"
+          "date": "2026-11-23"
+        },
+        {
+          "title": "What the Blue Wave in Texas Means for Elon Musk’s Tesla and SpaceX",
+          "url": "https://www.wsj.com/tech/what-the-blue-wave-in-texas-means-for-elon-musks-tesla-and-spacex-af0985ae?mod=pls_whats_news_us_business_f",
+          "source": "Wall Street Journal",
+          "date": "2026-11-19"
         }
       ]
     },
     {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "FAA orders Airbus A220 throttle replacements after thrust lever jams in flight",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/faa-airbus-a220-throttle-replacements",
-      "date": "2026-12-03",
-      "author": "Stephen Pope",
-      "summary": "The FAA has issued an airworthiness directive requiring the replacement of specific throttle assemblies on Airbus A220 aircraft following reports of thrust levers jamming in flight. The order affects 226 US-registered aircraft due to a production defect involving a loose thrust reverser lockout cam.",
-      "also": [
-        {
-          "source": "Simple Flying",
-          "author": "Aaron Bailey",
-          "date": "2026-12-06",
-          "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
-          "url": "https://simpleflying.com/mid-flight-throttle-jam-faa-second-airbus-a220-safety-order/",
-          "note": "Simple Flying frames the story by emphasizing the frequency of safety orders, noting this is the second FAA A220 directive in a single week."
-        }
-      ],
-      "brief": {
-        "what": "The FAA mandated the replacement of throttle assemblies on 226 US-registered Airbus A220 aircraft after a flight crew experienced a jammed left thrust lever. The issue stems from a thrust reverser lockout cam that was insufficiently tightened during production, preventing crews from reducing engine power.",
-        "who": "The FAA issued the directive, while Airbus Canada provided the initial service bulletin for the necessary repairs.",
-        "context": "A throttle stuck at high thrust during critical phases of flight, such as landing or rejected takeoffs, poses a significant risk of loss of control. The FAA bypassed public comment to address this safety concern immediately.",
-        "why": "The FAA stated the action is necessary because a loose cam prevents the lever from moving, which could lead to a loss of aircraft control. The agency identified the defect as a failure to properly tighten the joint securing the cam to the lever during manufacturing.",
-        "next": "Operators must replace the identified throttle assemblies within 1,100 flight hours, and the installation of the faulty units is prohibited starting 15 days after the directive's publication."
-      },
-      "numbers": [
-        {
-          "figure": "226",
-          "what": "US-registered A220-100s and A220-300s covered by the directive"
-        },
-        {
-          "figure": "1,100 flight hours",
-          "what": "timeframe allowed for operators to replace affected assemblies"
-        },
-        {
-          "figure": "$255",
-          "what": "estimated labor cost per aircraft for the replacement"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
+      "topic": "business",
+      "importance": 3,
       "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
       "date": "2026-12-04",
       "author": "Reuters",
-      "summary": "Nvidia has delayed its quarterly financial filing with the SEC as its board conducts an internal investigation into CEO Jensen Huang. The company's stock fell 8% during market hours following news of the delay and ongoing scrutiny regarding export-control compliance.",
+      "summary": "Nvidia delayed filing its quarterly report due to an ongoing board investigation into CEO Jensen Huang and export-control compliance issues.",
       "also": [
         {
-          "source": "New York Post",
-          "author": "Reuters",
-          "date": "2026-12-04",
-          "title": "Nvidia shares plunge 8% after warning quarterly filing will be further delayed",
-          "url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
-          "note": "The New York Post headline emphasizes the stock price drop and the warning of further delays, whereas The Guardian focuses on the board investigation as the primary driver."
+          "source": "Financial Times",
+          "author": null,
+          "date": "2026-12-07",
+          "title": "Nvidia shares fall 5% after delay to quarterly report",
+          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+          "note": "Financial Times: \"Nvidia shares fall 5% after delay to quarterly report\""
+        },
+        {
+          "source": "Wall Street Journal",
+          "author": "Anissa Gardizy",
+          "date": "2026-12-05",
+          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=pls_whats_news_us_business_f",
+          "note": "Wall Street Journal: \"Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls\""
         }
       ],
       "brief": {
-        "what": "Nvidia announced it will delay filing its Form 10-Q for the quarter ended October 25, citing an internal board investigation into CEO Jensen Huang and potential export-control violations. Shares dropped 8% during market hours and an additional 2% in extended trading as the company admitted to failing to maintain an effective control environment.",
-        "who": "Nvidia CEO Jensen Huang is the subject of a board investigation, while the company is under scrutiny from US lawmakers and regulators regarding export-control practices and potential chip diversion to China.",
-        "context": "The company is re-evaluating product shipments in Taiwan to ensure compliance with US export regulations. Additionally, S&P Global Ratings has placed Nvidia’s credit rating on watch for a potential downgrade due to concerns over board independence and management oversight.",
-        "why": "The delay is necessary to conduct a risk disclosure review regarding federal investigations and Huang’s personal relationships. Nvidia stated it failed to set an appropriate tone at the senior management level and did not properly report required relationships.",
-        "next": "Nvidia plans to file the report within the five-day extension period granted by the US Securities and Exchange Commission."
+        "what": "Nvidia announced it would delay filing its Form 10-Q quarterly report past the prescribed deadline, leading to share declines of 8% during market hours and an additional 2% in extended trading. The delay follows an ongoing board investigation into CEO Jensen Huang and potential export-control violations, alongside identified weaknesses in internal controls.",
+        "who": "AI chipmaker Nvidia, its CEO Jensen Huang, finance chief Colette Kress, and US regulators are the primary actors involved in the filing delay and subsequent corporate governance scrutiny.",
+        "context": "The company faced mounting scrutiny from US lawmakers over export-control practices, alleged AI chip diversions to China, and relationships tied to Chinese intelligence. Nvidia also operated for 33 years without a dedicated chief compliance officer before creating the role last month.",
+        "why": "Nvidia cited unreasonable effort or expense to complete the filing due to circumstances surrounding the board investigation and export-control compliance. Analyst Gil Luria stated the delay is likely a result of needing to add disclosures following congressional testimony by Mr. Huang.",
+        "next": "Nvidia planned to file the quarterly report within the five-day extension period permitted by the regulator."
       },
       "numbers": [
         {
-          "figure": "8%",
-          "what": "decline in Nvidia shares during market hours"
+          "figure": "2%",
+          "what": "decline in shares in extended trading"
         },
         {
-          "figure": "2%",
-          "what": "decline in Nvidia shares in extended trading"
+          "figure": "8%",
+          "what": "decline in shares during market hours"
         },
         {
           "figure": "33 years",
-          "what": "time Nvidia operated without a chief compliance officer"
+          "what": "operating history without a chief compliance officer"
         }
       ],
       "earlier": [
@@ -552,553 +214,606 @@
       ]
     },
     {
-      "topic": "science",
-      "importance": 2,
-      "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-      "date": "2026-12-06",
+      "topic": "business",
+      "importance": 3,
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05",
       "author": null,
-      "summary": "OpenAI and Anthropic are accelerating the migration of their security systems to the first half of 2027 to address newly discovered vulnerabilities in internet cryptography. The companies are also implementing safeguards to prevent their AI models from being used to exploit these cryptographic weaknesses.",
+      "summary": "Nvidia CEO Jensen Huang repeated 'I do not recall' and 'I do not know' over 250 times during a closed-door congressional testimony regarding national security and chip exports.",
+      "also": [
+        {
+          "source": "Wall Street Journal",
+          "author": "Amrith Ramkumar",
+          "date": "2026-12-06",
+          "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+          "url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=pls_whats_news_us_business_f",
+          "note": "Wall Street Journal: \"Eight New Things We Learned From the Jensen Huang Testimony Transcript\""
+        },
+        {
+          "source": "The New York Times",
+          "author": "Francesca Regalado",
+          "date": "2026-12-05",
+          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+          "note": "The New York Times: \"Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony\""
+        },
+        {
+          "source": "The New York Times",
+          "author": "The New York Times",
+          "date": "2026-12-04",
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "note": "The New York Times: \"Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO\""
+        }
+      ],
+      "brief": {
+        "what": "Nvidia CEO Jensen Huang faced intense questioning during a closed-door congressional hearing lasting nearly 12 hours, where he repeatedly stated 'I do not recall' and 'I do not know' over 250 times combined. The transcript revealed lawmakers questioned him about Chinese espionage concerns, chip smuggling, and his relationship with an alleged intelligence asset.",
+        "who": "Jensen Huang is the CEO of Nvidia, and lawmakers including committee chairmen Brian Mast and John Moolenaar led the congressional inquiry into national security compliance.",
+        "context": "Nvidia manufactures advanced chips used for artificial intelligence, making its technology highly valuable to the US government. Since 2022, the US has banned shipments of the most advanced computer chips to China to prevent aiding Beijing's military and technological capabilities.",
+        "why": "Lawmakers pursued the hearings due to serious concerns over Huang's relationship with a suspected Chinese spy and potential illegal chip smuggling to China, while Nvidia stated it is reviewing its investor disclosures and delaying its quarterly financial report.",
+        "next": "Huang is scheduled to return for a House Intelligence Committee hearing next week."
+      },
+      "numbers": [
+        {
+          "figure": "138 times",
+          "what": "Jensen Huang said 'I do not recall'"
+        },
+        {
+          "figure": "122 times",
+          "what": "Jensen Huang said 'I do not know'"
+        },
+        {
+          "figure": "nearly 12 hours",
+          "what": "duration of Tuesday's hearing"
+        },
+        {
+          "figure": "253-page",
+          "what": "length of the hearing transcript"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "also": [
+        {
+          "source": "AeroTime",
+          "author": "Stephen Pope",
+          "date": "2026-12-04",
+          "title": "India’s SpiceJet to suspend all scheduled flights for six days",
+          "url": "https://www.aerotime.aero/articles/spicejet-suspend-scheduled-flights-december"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05",
+      "author": null,
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Natalie Kitroeff, Tripp Mickle, Carlos Prieto, Anna Foley, Chris Benderev, Eric Krupke, Rob Szypko, Paige Cowett, Dan Powell, Elisheba Ittoop, Chris Wood, Patricia Sulbarán, Pat Gunther and Whitney Shefte",
+          "date": "2026-12-04",
+          "title": "The Public Interrogation of Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        },
+        {
+          "source": "The New York Times",
+          "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe and Sri Muppidi",
+          "date": "2026-12-04",
+          "title": "Congress Isn’t Done With Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html"
+        },
+        {
+          "source": "Wall Street Journal",
+          "author": "The Editorial Board",
+          "date": "2026-12-03",
+          "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
+          "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=pls_whats_news_us_business_f"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Accenture sacks Americas boss over undisclosed staff relationship",
+      "source": "City AM",
+      "url": "https://www.cityam.com/accenture-sacks-americas-boss-over-undisclosed-staff-relationship/",
+      "date": "2026-12-07",
+      "author": "Maria Ward-Brennan",
+      "summary": "Management consultancy giant Accenture has ousted its Americas chief executive John Walsh for cause due to an undisclosed personal relationship, appointing Manish Sharma as his immediate successor.",
       "also": [
         {
           "source": "Financial Times",
           "author": null,
-          "date": "2026-12-05",
-          "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "note": "Financial Times frames the story by emphasizing the collaborative acceleration of plans between the two rival companies."
+          "date": "2026-12-07",
+          "title": "Accenture fires Americas chief over relationship with employee",
+          "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+          "note": "Financial Times: \"Accenture fires Americas chief over relationship with employee\" frames the story with a more direct action verb for the firing."
+        },
+        {
+          "source": "Fox Business",
+          "author": null,
+          "date": "2026-12-07",
+          "title": "Accenture fires top exec over undisclosed relationship with employee",
+          "url": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee",
+          "note": "Fox Business: \"Accenture fires top exec over undisclosed relationship with employee\" describes Walsh more broadly as a top exec rather than specifying his Americas region."
         }
       ],
       "brief": {
-        "what": "AI firms OpenAI and Anthropic are accelerating their security system overhauls, moving migration timelines forward to the first half of 2027. This follows the discovery of weaknesses in current cryptography during AI model testing, which the companies have reported to the US government.",
-        "who": "OpenAI and Anthropic are the primary AI developers involved, while the US National Security Agency (NSA) provides the broader regulatory and security context regarding quantum computing threats.",
-        "context": "The NSA has warned that adversaries are currently harvesting encrypted data to decrypt later using future quantum computing capabilities. Consequently, US and British authorities have established a 2031 target for adopting quantum-resistant encryption standards.",
-        "why": "The companies stated they are acting to protect against new threats to encryption and to prevent their own AI models from being utilized to attack cryptographic infrastructure.",
-        "next": "The companies will implement stricter access controls on cryptographic research and withhold specific details regarding the vulnerabilities they uncovered."
+        "what": "Accenture terminated Americas chief executive John Walsh for cause, effective immediately, following an independent outside-counsel review that discovered an undisclosed personal relationship with an employee in violation of company policy. Manish Sharma was swiftly named as the new chief executive of the Americas to replace Walsh while retaining his current responsibilities.",
+        "who": "John Walsh is the ousted Americas chief executive who was terminated after more than 40 years with the firm, and Manish Sharma is his successor who also serves as chief strategy and reinvention services officer. Julie Sweet is Accenture's chair and chief executive who backed the leadership decisions.",
+        "context": "The New York-listed management consultancy giant took action after an independent review found a policy violation regarding a personal relationship, following a prior high-profile leadership scandal at Nvidia involving Jensen Huang. Meanwhile, the consultancy sector is facing industry shifts as AI drives a move away from billable hours toward outcome-based pay.",
+        "why": "The board of directors unanimously supported management's decision to terminate Walsh for cause because an independent outside-counsel review found he had an undisclosed personal relationship with an employee, which violated company policy.",
+        "next": "Manish Sharma will step in as the CEO of the Americas while executing the firm's growth strategy and continuing his role as chief strategy and reinvention services officer."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "New York Times beats film studios in bid to acquire Letterboxd",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/business/4824671/new-york-times-acquires-letterboxd-film-app/",
+      "date": "2026-12-07",
+      "author": "David Zimmermann",
+      "summary": "The New York Times has acquired the film social network Letterboxd for $330 million in cash following a competitive bidding war. The profitable app has grown to nearly 35 million members since its founding.",
+      "also": [
+        {
+          "source": "Wall Street Journal",
+          "author": "Connor Hart",
+          "date": "2026-12-07",
+          "title": "New York Times Signs $330 Million Deal to Buy Letterboxd",
+          "url": "https://www.wsj.com/business/media/new-york-times-signs-330-million-deal-to-buy-letterboxd-8cf5fce7?mod=pls_whats_news_us_business_f",
+          "note": "Wall Street Journal: \"New York Times Signs $330 Million Deal to Buy Letterboxd\" emphasizes the transaction type and finality of the agreement."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Benjamin Mullin and Lauren Hirsch",
+          "date": "2026-12-07",
+          "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+          "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+          "note": "The New York Times: \"New York Times Co. to Buy Letterboxd for $330 Million\" uses the formal corporate name and highlights the purchase price."
+        },
+        {
+          "source": "The Washington Post",
+          "author": "Scott Nover",
+          "date": "2026-12-07",
+          "title": "New York Times will buy film website Letterboxd for $330 million",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/new-york-times-will-buy-film-website-letterboxd-330-million/",
+          "note": "The Washington Post: \"New York Times will buy film website Letterboxd for $330 million\" identifies the target specifically as a film website alongside the acquisition cost."
+        }
+      ],
+      "brief": {
+        "what": "The New York Times has successfully acquired the movie social network Letterboxd for $330 million in cash.",
+        "who": "The New York Times acted as the buyer, outbidding film studios to acquire Letterboxd.",
+        "context": "Letterboxd is a profitable app founded in 2011 that allows cinephiles to log, rate, and review movies they have watched, growing to nearly 35 million members.",
+        "why": "The acquisition followed a monthslong bidding war that included a couple of film studios as suitors.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$330 million",
+          "what": "acquisition price paid in cash"
+        },
+        {
+          "figure": "2011",
+          "what": "founding year of Letterboxd"
+        },
+        {
+          "figure": "35 million",
+          "what": "number of members"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-07",
+      "author": "Allison Pohle",
+      "summary": "IT consulting firm Accenture terminated Americas CEO John Walsh for cause following an external investigation into an employee relationship.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "James Franey",
+          "date": "2026-12-07",
+          "title": "Accenture fires top executive John Walsh over secret fling with employee",
+          "url": "https://nypost.com/2026/12/07/business/accenture-fires-top-us-executive-over-secret-employee-fling/",
+          "note": "New York Post frames the story more sensationally by using the phrase secret fling."
+        }
+      ],
+      "brief": {
+        "what": "Accenture dismissed its Americas CEO, John Walsh, for cause after an external investigation revealed an employee relationship.",
+        "who": "IT consulting firm Accenture acted as the employer conducting the investigation, and John Walsh served as the longtime senior executive and Americas CEO who was terminated.",
+        "context": "Corporate governance standards increasingly require leadership integrity and transparency regarding workplace relationships, leading to investigations and swift terminations for executives when violations occur.",
+        "why": "The firm stated that the termination occurred for cause based on the findings of an external investigation into the employee relationship.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-03",
+      "author": "Jim Carlton",
+      "summary": "A leasing plan promised to lower costs, but when the company failed, winemakers were hit with millions of dollars in unexpected fees.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Zain Khan",
+          "date": "2026-12-06",
+          "title": "Napa wineries hit with $2M surprise bill after barrel dealer collapse",
+          "url": "https://nypost.com/2026/12/06/business/napa-wineries-face-millions-in-disputed-fees-after-french-barrel-leasing-company-collapses/"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03733-5",
+      "date": "2026-12-07",
+      "author": "Alexandra Witze",
+      "summary": "NASA planetary geologist Kelsey Young helped integrate lunar science into the historic Artemis II mission, managing astronaut observations during their record-breaking flight around the Moon.",
+      "also": [],
+      "brief": {
+        "what": "During the historic Artemis II mission, a four-person crew travelled 406,771 kilometres around the far side of the Moon, marking the first time astronauts called Earth from the Moon in 54 years. NASA planetary geologist Kelsey Young served as the lunar-science lead in mission control, successfully advocating for a science-officer position to maximize lunar observations.",
+        "who": "Kelsey Young acted as the lunar-science lead for NASA's Artemis II mission, and Clive Neal served as her former undergraduate adviser at the University of Notre Dame.",
+        "context": "The Artemis program is NASA's initiative to build a crewed Moon base, following the uncrewed Artemis I mission in 2022. While Artemis II focused primarily on spacecraft testing, Young successfully pushed to integrate scientific observations into the flight operations.",
+        "why": "Young convinced NASA officials to create a science-officer position in mission control because she wanted to prove that lunar scientists and geologists could be useful and add scientific value during flight operations.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "54 years",
+          "what": "time since astronauts last called Earth from the Moon"
+        },
+        {
+          "figure": "406,771 kilometres",
+          "what": "distance traveled from Earth by the crew"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Jeff Bezos's rocket company Blue Origin raised an additional $10bn with backing from Amazon, achieving a $140bn valuation as it pushes to challenge SpaceX.",
+      "also": [],
+      "brief": {
+        "what": "Rocket company Blue Origin has raised an additional $10bn with backing from Amazon, achieving a $140bn valuation in its push to challenge SpaceX.",
+        "who": "Amazon backed founder Jeff Bezos's rocket company, Blue Origin, which is the main actor in this story.",
+        "context": "The company is making a push to challenge SpaceX’s dominance of the launch market.",
+        "why": "The funding and valuation push occurred as part of an effort to challenge SpaceX's dominance of the launch market.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$140bn",
+          "what": "valuation of the rocket company"
+        },
+        {
+          "figure": "$10bn",
+          "what": "additional funds raised by the company"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "Eli Lilly Rises on Drug Trial; Modexus Solutions, Samsung Deal News | Stock Movers",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/eli-lilly-up-on-drug-trial-modexus-solutions-deal-talks-video",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Eli Lilly shares climbed after the pharmaceutical company announced positive results from a Phase 3 head-to-head trial of its experimental obesity treatment, retatrutide.",
+      "also": [],
+      "brief": {
+        "what": "Eli Lilly shares rose following the announcement that its experimental obesity treatment, retatrutide, successfully met primary and all key secondary endpoints in a Phase 3 trial.",
+        "who": "Eli Lilly is the big pharma firm reporting the drug trial results, and Modexus Solutions and Samsung are mentioned in relation to separate deal news.",
+        "context": "The company evaluated retatrutide in a head-to-head trial called TRIUMPH-5 against Zepbound in adults with obesity.",
+        "why": "The stock moved higher after the firm reported that its experimental next-generation obesity shot achieved success across its trial endpoints.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "Phase 3",
+          "what": "clinical trial stage for the drug"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Glencore chief executive Gary Nagle states that the underlying thesis for a mega-merger with Rio Tinto has not changed, despite failing to seal a combination this year.",
+      "also": [],
+      "brief": {
+        "what": "Glencore chief executive Gary Nagle stated that the case for a mega-merger with rival Rio Tinto remains valid, even though he was unable to seal a combination this year.",
+        "who": "Gary Nagle, chief executive of Glencore, serves as the main actor attempting to execute the merger with rival Rio Tinto.",
+        "context": "The two mining giants have previously explored corporate combinations, though negotiations this year did not result in a completed deal.",
+        "why": "According to Gary Nagle, the underlying thesis for the tie-up remains because the fundamental strategic rationale for the merger has not changed.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "date": "2026-12-07",
+      "author": "Damien Cave and Tung Ngo",
+      "summary": "Facing steep United States tariffs, Vietnam has unveiled plans for a $919 million Trump Tower project in Hanoi located on land linked to a Trump golf course developer.",
+      "also": [],
+      "brief": {
+        "what": "Vietnam has unveiled plans for a $919 million Trump Tower project in Hanoi, featuring a development backed with a total cost of $919 million.",
+        "who": "Vietnam is the actor advancing the project, which aims to enrich the Trump family and is situated on land linked to a Trump golf course developer.",
+        "context": "The project is being advanced as Vietnam faces steep United States tariffs once again.",
+        "why": "According to the article, Vietnam is favoring the project because it is seeking a trade deal and the initiative enriches the Trump family.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$919 million",
+          "what": "cost of the Trump Tower project"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "StanChart Sees Highest Stakes for Mozambique in Africa IMF Push",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-sees-highest-stakes-for-mozambique-in-africa-imf-push",
+      "date": "2026-12-07",
+      "author": "Ray Ndlovu",
+      "summary": "Standard Chartered Plc sees the stakes as highest for Mozambique among African economies seeking new IMF programs, as acute dollar shortages and the threat of a “super” El Niño risk deepening its economic crisis.",
+      "also": []
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Treasuries Hold Jobs-Report Gains as Tech Shares Stumble",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
+      "date": "2026-12-07",
+      "author": "Elizabeth Stanton",
+      "summary": "Treasuries held onto most of Friday’s gains as a selloff in technology stocks highlighted risks to the US economy.",
+      "also": []
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Traders Guessing Fed’s Path into 2027 Cast a Wide Net",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/traders-guessing-fed-s-path-into-2027-cast-a-wide-net-video",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Bond investors show their greatest division over US interest rate paths since 2023, reflecting doubts about Federal Reserve policy. Traders debate the future direction of the central bank's benchmark rate.",
+      "also": [],
+      "brief": {
+        "what": "Bond investors are currently experiencing their deepest division regarding the direction of US interest rates heading into a new year since 2023. This split highlights escalating doubts about whether the Federal Reserve can successfully lower inflation without damaging the broader economy.",
+        "who": "Bond investors and traders are the primary actors, divided over anticipating the future decisions of the central bank.",
+        "context": "Market participants are attempting to forecast the Federal Reserve's monetary policy path as it navigates the ongoing challenge of managing inflation while sustaining economic growth.",
+        "why": "The division exists because traders are casting a wide net while guessing the Federal Reserve's path, reflecting deep uncertainty about the central bank's ability to control inflation without derailing economic activity.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
           "figure": "2027",
-          "what": "deadline for migrating systems to new encryption"
+          "what": "the year into which traders guess paths"
         },
         {
-          "figure": "2031",
-          "what": "goal for upgrading to quantum-resistant encryption"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 2,
-      "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
-      "date": "2026-12-06",
-      "author": "Joe Easton and Fabrice Obrist",
-      "summary": "Short sellers gained £192 million from a decline in UK homebuilder stocks last week. The selloff was driven by company warnings and broader concerns regarding the housing market.",
-      "also": [],
-      "brief": {
-        "what": "Short sellers generated £192 million in profits following a sharp decline in the value of UK homebuilding companies over the course of one week.",
-        "who": "Short sellers, who bet against the performance of UK homebuilders.",
-        "context": "The UK housing market is currently facing mounting concerns, which have negatively impacted the valuation of companies operating within the sector.",
-        "why": "The rout was triggered by a series of company warnings and general anxiety surrounding the stability of the housing market.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "£192 million",
-          "what": "profit netted by short sellers"
+          "figure": "2023",
+          "what": "the year of prior division"
         }
       ]
     },
     {
       "topic": "business",
-      "importance": 2,
-      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "importance": 1,
+      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "date": "2026-12-07",
+      "author": "Jesse Drucker",
+      "summary": "Nvidia chief executive Jensen Huang has sheltered tens of billions of dollars worth of shares in financial vehicles designed to avoid estate taxes.",
+      "also": [],
+      "brief": {
+        "what": "Nvidia's chief executive has sheltered tens of billions of dollars worth of company shares using vehicles specifically designed to avoid estate taxes.",
+        "who": "Jensen Huang, Nvidia's chief executive, is the main actor who sheltered the shares.",
+        "context": "Ultra-wealthy executives often utilize specialized financial vehicles and planning structures to manage large holdings of company stock and minimize potential estate tax liabilities upon transfer.",
+        "why": "The article does not state why the action was taken beyond utilizing vehicles designed to avoid estate taxes.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-07",
+      "author": "Connor Hart",
+      "summary": "Cloud-computing company CoreWeave announced it is selling millions of shares and prefunded warrants at $60 apiece to help fund its backlog.",
+      "also": [],
+      "brief": {
+        "what": "Cloud-computing company CoreWeave stated it would sell 7 million shares of its Class A common stock and 43 million prefunded warrants at a price of $60 apiece.",
+        "who": "CoreWeave, the cloud-computing company acting as the main actor in the financial transaction.",
+        "context": "The company is securing financing to fund its backlog through 2027 as part of its ongoing corporate and capital strategy.",
+        "why": "The article does not explicitly state why the decision was made beyond securing financing to fund its backlog.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "7 million",
+          "what": "shares of Class A common stock"
+        },
+        {
+          "figure": "43 million",
+          "what": "prefunded warrants"
+        },
+        {
+          "figure": "$60",
+          "what": "price apiece for stock and warrants"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+      "date": "2026-12-07",
+      "author": "Colby Smith",
+      "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+      "also": []
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Royal Navy to launch Talon jet-powered combat drone from carrier in 2027",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
+      "date": "2026-12-07",
+      "author": "Clement Charpentreau",
+      "summary": "The Royal Navy plans to launch Northrop Grumman’s jet-powered Talon combat drone demonstrator from an unmodified Queen Elizabeth-class… The post Royal Navy to launch Talon jet-powered combat drone from carrier in 2027 appeared first on AeroTime .",
+      "also": []
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+      "date": "2026-12-07",
+      "author": "Ian Molyneaux",
+      "summary": "China Southern Airlines has picked CFM International’s LEAP-1A engine to power 63 new Airbus A320neo family aircraft. On… The post China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft appeared first on AeroTime .",
+      "also": []
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Why was a US government 757 in Moscow for an hour? Nobody is saying",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/why-was-a-us-government-757-in-moscow-for-an-hour-nobody-is-saying",
+      "date": "2026-12-07",
+      "author": "Ian Molyneaux",
+      "summary": "The reason why a US government Boeing 757-200 used by the Department of Justice (DOJ) landed in Russia… The post Why was a US government 757 in Moscow for an hour? Nobody is saying appeared first on AeroTime .",
+      "also": []
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Ukrainian F-16s are shooting down 40% of Russia’s jet-powered Shahed drones",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/ukraine-f16-russia-jet-powered-shahed-drones",
+      "date": "2026-12-07",
+      "author": "Clement Charpentreau",
+      "summary": "Ukrainian F-16 fighter jets are shooting down around 40% of all jet-powered Geran drones Russia launches against Ukraine, Commander-in-Chief… The post Ukrainian F-16s are shooting down 40% of Russia’s jet-powered Shahed drones appeared first on AeroTime .",
+      "also": [],
+      "earlier": [
+        {
+          "title": "Ukrainian Mirage 2000 shoots down jet-powered drone with cannon: video",
+          "url": "https://www.aerotime.aero/articles/ukraine-mirage-2000-cannon-drone-interception-video",
+          "source": "AeroTime",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Cyber attack derails Japan’s biggest IPO this year",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-      "date": "2026-12-06",
+      "url": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1",
+      "date": "2026-12-07",
       "author": null,
-      "summary": "Financial sector professionals are expressing significant frustration regarding the rising costs associated with defending global financial systems against cyber attacks linked to Big Tech.",
-      "also": [],
-      "brief": {
-        "what": "Bankers are voicing concerns over the financial burden of securing global systems against cyber threats, specifically criticizing the role of Big Tech in creating these risks.",
-        "who": "Bankers and financial sector professionals are the primary actors expressing frustration regarding the current cybersecurity landscape.",
-        "context": "The financial industry is increasingly reliant on digital infrastructure, necessitating robust protection against cyber attacks to maintain system integrity.",
-        "why": "The frustration stems from the perceived irony of paying for cybersecurity solutions to mitigate risks that are allegedly exacerbated by the same technology companies providing the infrastructure.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "date": "2026-12-05",
-      "author": "Humza Jilani",
-      "summary": "Saudi Arabia faces economic contraction and uncertainty as regional conflicts disrupt its growth and diversification goals. The kingdom's initial optimism for the year has been challenged by the impact of two wars on its energy and financial sectors.",
-      "also": [],
-      "brief": {
-        "what": "Saudi Arabia is experiencing economic contraction and heightened uncertainty due to the impact of two ongoing wars. These conflicts have directly targeted the kingdom's oil and financial infrastructure, undermining previous expectations for significant economic growth and diversification.",
-        "who": "The Saudi Arabian government is the primary actor, attempting to manage its national economy amidst external threats from the Houthis.",
-        "context": "The kingdom entered the year with a strategic focus on diversifying its economy away from a heavy reliance on energy exports while anticipating strong growth.",
-        "why": "The article states that two wars have derailed the kingdom's economic trajectory, leading to contraction rather than the bumper growth and diversification gains that were initially projected.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Archer lays off 20% of its staff as it integrates recent acquisitions",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/archer-lays-off-20-of-its-staff-as-it-integrates-recent-acquisitions",
-      "date": "2026-12-06",
-      "author": "Miquel Ros",
-      "summary": "Archer Aviation is reducing its workforce by 20% to streamline operations following its acquisition of three Boeing subsidiaries. The company anticipates significant annual savings from this restructuring despite incurring one-time layoff costs.",
-      "also": [],
-      "brief": {
-        "what": "Archer Aviation announced a 20% reduction in its workforce, impacting an estimated 500 to 700 employees. The company expects to incur $20-30 million in layoff costs while achieving $150-190 million in annual savings.",
-        "who": "Archer Aviation is the primary actor, with Boeing serving as a key stakeholder following the acquisition of its subsidiaries Wisk, SkyGrid, and Insitu.",
-        "context": "The layoffs follow Archer's acquisition of three Boeing subsidiaries, a strategic integration process the company refers to as \"The Realignment.\"",
-        "why": "Archer stated the layoffs are necessary to integrate the newly acquired Boeing subsidiaries and improve operational efficiency.",
-        "next": "Archer expects to complete the layoff process during the first quarter of 2027."
-      },
-      "numbers": [
-        {
-          "figure": "20%",
-          "what": "percentage of combined workforce being laid off"
-        },
-        {
-          "figure": "$150-190 million",
-          "what": "expected annual savings in salary and benefits"
-        },
-        {
-          "figure": "$20-30 million",
-          "what": "one-off layoff charges resulting from reorganization"
-        },
-        {
-          "figure": "500-700 people",
-          "what": "estimated number of affected employees"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "KLM cancels nearly 100 flights during Christmas period due to lack of aircraft",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/klm-cancels-nearly-100-flights-during-christmas-period-due-to-lack-of-aircraft",
-      "date": "2026-12-06",
-      "author": "Miquel Ros",
-      "summary": "KLM is cancelling nearly 100 international flights during the busy holiday season due to ongoing aircraft maintenance and supply chain constraints. The airline is rebooking affected passengers on alternative routes to mitigate the impact of these capacity reductions.",
-      "also": [],
-      "brief": {
-        "what": "KLM is cancelling up to 92 international flights in the second half of December 2026. These cuts are primarily driven by a lack of available aircraft caused by global supply chain issues that have delayed maintenance schedules.",
-        "who": "KLM is the primary actor, with the Dutch Human Environment and Transport Inspectorate (ILT) serving as a regulatory body that previously investigated the airline's maintenance division.",
-        "context": "The airline has faced ongoing fleet capacity issues since October 2026, which are expected to impact schedules through March 2027. Additionally, KLM has suspended routes to the Middle East due to regional tensions and discontinued service to Belgrade because of sanctions on the local fuel supplier.",
-        "why": "KLM attributes the cancellations to supply chain problems affecting the sourcing of parts and components, which forces aircraft to remain grounded longer than planned. The airline is focusing cuts on routes with multiple daily frequencies to facilitate passenger rebooking.",
-        "next": "KLM is contacting impacted passengers directly, though a full list of affected flights has not been publicly released."
-      },
-      "numbers": [
-        {
-          "figure": "92",
-          "what": "international flights cancelled by KLM"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Eliance’s bankruptcy grounds emergency services helicopters across Spain",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain",
-      "date": "2026-12-06",
-      "author": "Miquel Ros",
-      "summary": "Spanish helicopter operator Eliance has lost its operating license following insolvency, resulting in the grounding of approximately 30 aircraft used for emergency and government services. The collapse follows significant financial losses and ongoing contractual disputes regarding service reliability.",
-      "also": [],
-      "brief": {
-        "what": "Eliance Helicopter Global Services has ceased operations and lost its license after entering insolvency, grounding roughly 30 helicopters. This disruption impacts air ambulance services across multiple Spanish regions and hinders operations for government agencies, including the Directorate-General for Traffic and the Customs Surveillance Service.",
-        "who": "Eliance Helicopter Global Services is the insolvent operator, while regional governments and national agencies like the DGT are the affected clients.",
-        "context": "The company had been under financial strain for months, having filed for preliminary creditor protection in October 2026 before entering formal insolvency proceedings in November 2026.",
-        "why": "The collapse followed a period of public financial instability and legal disputes with customers over service reliability, which led several regional governments to terminate their contracts.",
-        "next": "The Catalan police helicopter service is scheduled to transition to a new operator, SAF, in January 2027."
-      },
-      "numbers": [
-        {
-          "figure": "30 helicopters",
-          "what": "total aircraft grounded across Spain"
-        },
-        {
-          "figure": "€23.9 million",
-          "what": "financial loss posted by Eliance in 2025"
-        },
-        {
-          "figure": "€54 million",
-          "what": "total revenue generated by Eliance in 2025"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-      "date": "2026-12-06",
-      "author": "Abhishek Vishnoi",
-      "summary": "Major US exchanges are moving to extend trading hours to nearly 24 hours a day, aiming to improve accessibility for international investors. This shift removes the need for Asian investors to rely on proxy bets or alternative venues to trade US stocks.",
-      "also": [],
-      "brief": {
-        "what": "Major US exchanges are expanding their operations to allow trading for nearly 24 hours a day. This development eliminates the traditional constraints that forced Asian investors to work around Wall Street's specific operating schedule.",
-        "who": "Asian investors and major US exchanges.",
-        "context": "Historically, investors outside the United States have faced significant hurdles when attempting to gain exposure to US stocks due to time zone differences and limited market hours.",
-        "why": "The change is occurring to provide better access for global participants who previously had to utilize alternative trading venues or proxy bets through related Asian shares to participate in the US market.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "24 hours",
-          "what": "duration of daily trading on US exchanges"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-      "date": "2026-12-05",
-      "author": null,
-      "summary": "Bank of America executive Seta Kiremidjian highlights the ongoing wealth migration into South Florida as the region establishes itself as a prominent financial hub. This growth is expected to persist, driving demand for new commercial office space in Miami.",
-      "also": [],
-      "brief": {
-        "what": "South Florida is experiencing a significant influx of wealth and business activity, leading to the development of new office towers in Miami. Bank of America executive Seta Kiremidjian notes that this trend is transforming the region into a major financial hub.",
-        "who": "Seta Kiremidjian, the head of global markets for the Southern US at Bank of America, is the primary source discussing these regional economic shifts.",
-        "context": "The region is seeing a sustained migration of capital and financial services firms, which is fueling local commercial real estate development and economic expansion.",
-        "why": "Kiremidjian attributes the growth to a broader wealth migration trend that is positioning South Florida as a central location for global markets.",
-        "next": "The growth is expected to continue in the coming years."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "date": "2026-12-06",
-      "author": "Rafael Nam",
-      "summary": "U.S. stock exchanges are launching a 23/5 trading model, allowing market activity from Sunday evening through Friday evening. The move aims to compete with 24/7 crypto markets and accommodate international investors, though many institutional traders remain skeptical.",
-      "also": [],
-      "brief": {
-        "what": "Stock exchanges are expanding trading hours to a 23/5 schedule, enabling activity nearly around the clock for five days a week. While traditional 9:30 a.m. to 4 p.m. ET hours remain, the new system extends access into overnight periods.",
-        "who": "Major stock exchanges like the Nasdaq and New York Stock Exchange are driving the change, while institutional investors and analysts express significant reservations.",
-        "context": "The shift is a response to the rise of 24/7 crypto and prediction markets, as well as demand from overseas investors in Asia who seek to trade U.S. stocks during their local daytime hours.",
-        "why": "Exchanges view the expansion as an opportunity to increase revenue, though critics warn of potential volatility and risks to individual investors who may lack the sophisticated data and algorithms used by institutional players.",
-        "next": "Regulators and exchanges will monitor the performance of the 23/5 model following its launch on Sunday evening."
-      },
-      "numbers": [
-        {
-          "figure": "23 hours",
-          "what": "duration of daily stock market trading"
-        },
-        {
-          "figure": "5 days",
-          "what": "number of days per week for trading"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-      "date": "2026-12-05",
-      "author": "Tasos Vossos and Davide Barbuscia",
-      "summary": "Major technology companies are signaling a potential reduction in their corporate bond market activity following a period of intense borrowing to fund artificial intelligence initiatives.",
-      "also": [],
-      "brief": {
-        "what": "Big Tech firms appear to be slowing their pace of borrowing in the corporate bond market. This shift follows a period of aggressive capital raising to finance the ongoing artificial intelligence race.",
-        "who": "Big Tech companies are the primary actors, acting as major issuers in the corporate bond market.",
-        "context": "Large technology corporations have recently utilized the bond market to secure significant funding for artificial intelligence development.",
-        "why": "The article suggests this change is occurring as these companies potentially ease off their previous headlong rush to fund AI-related projects.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
-      "date": "2026-12-06",
-      "author": "Steve Thompson",
-      "summary": "The Federal Reserve is anticipated to implement another interest rate hike this week to combat ongoing inflation. This policy shift is expected to increase borrowing costs for millions of Americans and may potentially impact employment levels.",
-      "also": [],
-      "brief": {
-        "what": "The Federal Reserve is moving toward a policy turnaround that involves raising interest rates. This shift is intended to address inflation but will result in higher borrowing costs for millions of Americans and carries the risk of job losses.",
-        "who": "The Federal Reserve is the primary actor driving this monetary policy adjustment.",
-        "context": "The central bank is responding to inflationary pressures within the economy, which necessitates a change in its current interest rate strategy.",
-        "why": "The Federal Reserve is raising rates because inflation has pushed the institution toward a turnaround in its monetary policy.",
-        "next": "The article doesn't say."
-      },
-      "earlier": [
-        {
-          "title": "The Fed is expected to raise interest rates Dec. 9. Here’s what you can do now.",
-          "url": "https://www.washingtonpost.com/business/2026/12/05/fed-is-expected-raise-interest-rates-dec-9-heres-what-you-can-do-now/",
-          "source": "The Washington Post",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Victoria’s Secret Shutting Down Adore Me Business to Focus on Core Brands",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/retail/victorias-secret-to-sunset-adore-me-brand-lifts-outlook-as-loss-narrows-35e0b8da?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-03",
-      "author": "Elias Schisgall",
-      "summary": "Victoria’s Secret has raised its full-year sales guidance following a decision to discontinue its Adore Me business unit. The company now projects annual sales to reach between $7.2 billion and $7.24 billion.",
-      "also": [
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-03",
-          "title": "Victoria's Secret to shut down Adore Me intimates brand after $400M bet, lifts full-year sales outlook",
-          "url": "https://www.foxbusiness.com/retail/victorias-secret-shut-down-adore-me-intimates-brand-400m-bet",
-          "note": "Fox Business highlights the specific $400 million acquisition cost of the brand and explicitly links the shutdown to the improved sales outlook."
-        }
-      ],
-      "brief": {
-        "what": "Victoria’s Secret is closing its Adore Me business to prioritize its core brands, leading the company to increase its full-year sales outlook to a range of $7.2 billion to $7.24 billion. This updated forecast represents an increase from the previous guidance of $7.1 billion to $7.18 billion.",
-        "who": "Victoria’s Secret is the primary company adjusting its operational strategy and financial projections.",
-        "context": "The company is realigning its portfolio by exiting the Adore Me brand to concentrate resources on its primary business lines.",
-        "why": "The company adjusted its sales expectations upward as it shifts its focus toward core brands and away from the Adore Me business.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$7.2 billion to $7.24 bi",
-          "what": "updated full-year sales guidance range"
-        },
-        {
-          "figure": "$7.1 billion to $7.18 bi",
-          "what": "previous full-year sales guidance range"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "The Gas Station Trap Near the Airport Is Drawing Crackdowns",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/energy-oil/the-gas-station-trap-near-the-airport-is-drawing-crackdowns-b5b084b7?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-04",
-      "author": "Christopher Otts",
-      "summary": "Michigan's attorney general is taking action against a BP gas station located near airport rental-car facilities due to its excessively high fuel prices. The move follows growing public frustration over the station's pricing practices.",
-      "also": [],
-      "brief": {
-        "what": "Michigan’s attorney general has initiated a crackdown on a BP gas station situated near airport rental-car counters. The station is being targeted for charging what are described as sky-high prices for fuel.",
-        "who": "The Michigan attorney general is the primary actor leading the enforcement action against the BP station operator.",
-        "context": "The situation involves a specific retail fuel location that serves travelers returning rental vehicles to airport facilities, a common site for premium-priced convenience services.",
-        "why": "The intervention was prompted by significant public anger brewing over the station's pricing strategy, which the attorney general is now actively investigating.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-03",
-      "author": "Sune Engel Rasmussen",
-      "summary": "A new German rocket factory highlights Europe's efforts to increase its launch capabilities while underscoring its significant lag behind the United States and China.",
-      "also": [],
-      "brief": {
-        "what": "A rocket factory has opened in Germany, marking a strategic move to bolster Europe's domestic space launch infrastructure.",
-        "who": "European aerospace entities are the primary actors, seeking to improve their competitive standing in the global space sector.",
-        "context": "Europe currently trails behind the United States and China in the space race, necessitating increased production capacity to remain relevant in the industry.",
-        "why": "The facility was opened to address Europe's ambition to compete more effectively in the space sector and reduce its reliance on external launch capabilities.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "DS Smith return hands London Stock Exchange a rare boost",
-      "source": "City AM",
-      "url": "https://www.cityam.com/ds-smith-return-hands-london-stock-exchange-a-rare-boost/",
-      "date": "2026-12-06",
-      "author": "Maisie Grice",
-      "summary": "Packaging giant DS Smith is returning to the London Stock Exchange following its separation from International Paper. The relisting provides a rare positive development for the exchange amid a broader trend of companies departing the London market.",
-      "also": [],
-      "brief": {
-        "what": "DS Smith is set to relist on the London Stock Exchange following its separation from International Paper, which previously acquired the firm for £7.8bn. The company will maintain a secondary listing in New York while retaining its status as a European packaging leader with £6.7bn in annual revenue.",
-        "who": "DS Smith, led by CEO Tim Nicholls, is the packaging firm returning to the London market, while International Paper is the US-based parent company executing the spin-off.",
-        "context": "The London Stock Exchange has faced significant pressure recently due to a wave of delistings and a lack of new IPOs, with major firms like Compass considering moves to Wall Street.",
-        "why": "International Paper decided to pursue a spin-off of its European arm rather than an outright sale, allowing it to focus on its North American operations while retaining a 19.9 per cent stake in DS Smith.",
-        "next": "DS Smith will relist on the London Stock Exchange on 7 December, while International Paper will delist its own secondary shares from London later this month."
-      },
-      "numbers": [
-        {
-          "figure": "£7.8bn",
-          "what": "value of the acquisition by International Paper"
-        },
-        {
-          "figure": "£6.7bn",
-          "what": "annual revenue generated by DS Smith"
-        },
-        {
-          "figure": "19.9 per cent",
-          "what": "stake International Paper will retain in DS Smith"
-        },
-        {
-          "figure": "29 countries",
-          "what": "geographic reach of DS Smith operations"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "date": "2026-12-04",
-      "author": "Jeff Sommer",
-      "summary": "Investors are shifting focus from high-growth technology stocks like Nvidia toward more stable value-oriented companies. This trend suggests a preference for reliability over the rapid expansion seen in previous market cycles.",
-      "also": [],
-      "kind": "opinion",
-      "brief": {
-        "what": "Market sentiment is moving away from growth-oriented companies such as Nvidia in favor of value stocks like Procter & Gamble.",
-        "who": "Nvidia, a growth-focused company, and Procter & Gamble, characterized as a value stock, are the primary entities mentioned.",
-        "context": "The market is experiencing a rotation where investors are prioritizing stability over the high-growth potential that previously defined the performance of tech-heavy portfolios.",
-        "why": "The columnist suggests that the appeal of growth companies has diminished, leading investors to seek the more consistent returns offered by value stocks.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-03",
-      "author": "Dominic Chopping",
-      "summary": "The French aerospace company said that it will pay $50.95 a share in cash for the 70.1% stake held by Theon Founder and CEO Christian Hadjiminas through holding companies.",
-      "also": [],
-      "earlier": [
-        {
-          "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
-          "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
-          "source": "Wall Street Journal",
-          "date": "2026-12-02"
-        }
-      ]
+      "summary": "Bain-backed WHI Holdings cancels $752mn listing to respond to breach",
+      "also": []
     },
     {
       "topic": "science",
       "importance": 1,
-      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "title": "Nature ’s 10: Ten people who helped to shape science in 2026",
       "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "date": "2026-12-05",
-      "author": "Davide Castelvecchi",
-      "summary": "OpenAI has announced a potential proof that the generalized Poincaré conjecture is false by using AI to construct infinitely many distinct four-dimensional spheres. The findings, which remain to be independently verified, suggest these spaces cannot be mapped onto one another without creating kinks.",
-      "also": [],
-      "brief": {
-        "what": "OpenAI researchers claim to have disproven the generalized Poincaré conjecture, a long-standing problem in topology, by using an AI model to construct an infinite family of 'exotic' 4D spheres. The team utilized a calculation known as Khovanov homology to demonstrate that these spaces are not smoothly equivalent to standard spheres.",
-        "who": "OpenAI is the primary actor, with mathematicians like Paul Wedrich and Ciprian Manolescu providing external perspective. Anthropic researcher Levent Alpöge is also noted for obtaining similar results independently.",
-        "context": "The Poincaré conjecture, originally posed in 1904, concerns whether spaces that resemble spheres are equivalent to them. The 'smooth' version addressed by OpenAI focuses on whether these mappings can occur without creating kinks, a central challenge in the field of differential topology.",
-        "why": "OpenAI claims this proof resolves a problem that has remained unsettled for decades, marking a significant milestone in AI-driven mathematical research. The findings are currently presented as preprints and await formal independent verification.",
-        "next": "The mathematical community is currently reviewing the details of the two proposed proofs to verify their validity."
-      },
-      "numbers": [
-        {
-          "figure": "6 manuscripts",
-          "what": "number of papers posted regarding the findings"
-        }
-      ]
+      "url": "https://www.nature.com/articles/d41586-026-03739-z",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+      "also": []
     },
     {
-      "topic": "business",
+      "topic": "science",
       "importance": 1,
-      "title": "News Corp promotes Keith Poole to publisher, editor-in-chief of New York Post Media Group",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/media/news-corp-promotes-keith-poole-publisher-editor-in-chief-new-york-post-media-group",
-      "date": "2026-12-03",
+      "title": "Cracked — researchers solve the paradox of egg shells",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
+      "date": "2026-12-07",
       "author": null,
-      "summary": "News Corp has promoted Keith Poole to the role of publisher at New York Post Media Group, where he will oversee both editorial and commercial operations. Poole will continue to report to News Corp CEO Robert Thomson as the company seeks to unify its strategic agenda.",
-      "also": [
-        {
-          "source": "New York Post",
-          "author": "Alexandra Steigrad",
-          "date": "2026-12-03",
-          "title": "News Corp promotes Keith Poole to publisher and editor-in-chief of New York Post Media Group",
-          "url": "https://nypost.com/2026/12/03/media/news-corp-promotes-keith-poole-to-publisher-and-editor-in-chief-of-new-york-post-media-group/",
-          "note": "The New York Post headline is identical to the Fox Business headline, reflecting the same corporate messaging."
-        }
-      ],
-      "brief": {
-        "what": "Keith Poole has been appointed publisher of New York Post Media Group, adding commercial and operational oversight to his existing duties as editor-in-chief. Current CEO Sean Giancola will remain with the company until early next year to facilitate a transition, after which the CEO role will report directly to Poole.",
-        "who": "Keith Poole is the newly appointed publisher and editor-in-chief of New York Post Media Group, reporting to News Corp CEO Robert Thomson. Sean Giancola is the outgoing CEO of the New York Post Media Group.",
-        "context": "The New York Post has recently focused on expanding its digital footprint, including the launch of the California Post, and increasing its video and audio operations under Poole's editorial leadership.",
-        "why": "News Corp CEO Robert Thomson stated the promotion aims to unify the Post's editorial vision and strategic agenda, citing Poole's role in the company's profitability and expansion over the past five years.",
-        "next": "A search is currently underway for a successor to the New York Post Media Group CEO role."
-      }
+      "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
+      "also": []
     },
     {
-      "topic": "markets",
+      "topic": "science",
       "importance": 1,
-      "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-      "date": "2026-12-05",
-      "author": null,
-      "summary": "Bitcoin's price dropped below $42,000 amid investor concerns that artificial intelligence advancements could compromise the cryptocurrency's security protocols.",
-      "also": [],
-      "brief": {
-        "what": "Bitcoin, the world's largest cryptocurrency, saw its value fall below $42,000 following market anxieties regarding the potential for artificial intelligence to undermine its security.",
-        "who": "Bitcoin is the primary asset affected by these market movements.",
-        "context": "The cryptocurrency is considered uniquely vulnerable to technological threats because it lacks a centralized authority or group with decision-making power to implement rapid security updates.",
-        "why": "Market participants fear that AI capabilities could eventually crack the security measures protecting the digital token.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$42,000",
-          "what": "price threshold breached by Bitcoin"
-        }
-      ]
+      "title": "Will vibe-coded software help your research?",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "date": "2026-12-07",
+      "author": "Dhruv Shenai",
+      "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "also": []
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+      "date": "2026-12-07",
+      "author": "Zane Irwin",
+      "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
+      "also": []
     },
     {
       "topic": "environment",
       "importance": 1,
-      "title": "Can Logging Save the Sierra Nevada? A New Sawmill Aims to Reduce Wildfires",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/us-news/climate-environment/can-logging-save-the-sierra-nevada-a-new-sawmill-aims-to-reduce-wildfires-4e569c94?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-04",
-      "author": "Ryan Dezember",
-      "summary": "The U.S. Forest Service has committed to a 20-year timber supply agreement to support the operation of a new sawmill in the Sierra Nevada. This initiative aims to utilize logging as a strategy to mitigate wildfire risks in the region.",
-      "also": [],
-      "brief": {
-        "what": "The U.S. Forest Service has entered into a long-term contract to provide logs for a new sawmill, the first of its kind in the Sierra Nevada in decades. This supply agreement spans 20 years and is intended to support forest management efforts.",
-        "who": "The U.S. Forest Service is the primary actor, acting as the supplier for the new sawmill facility.",
-        "context": "The Sierra Nevada region has faced significant wildfire challenges, leading to new approaches in forest management and timber utilization.",
-        "why": "The project is being pursued with the goal of reducing wildfire risks through active logging practices.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "20 years",
-          "what": "duration of the log supply agreement"
-        }
-      ]
+      "title": "EU capitals in ‘messy’ talks to clinch deal on cars and carbon",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
+      "date": "2026-12-07",
+      "author": null,
+      "summary": "Paris, Berlin and Rome trade concessions over combustion engines, biofuels and CO₂ costs in a crunch week for European industrial policy",
+      "also": []
     }
   ]
 }
