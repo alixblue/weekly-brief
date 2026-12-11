@@ -1,243 +1,164 @@
 {
-  "generated": "2026-12-10",
-  "window": "2026-12-03 to 2026-12-10",
+  "generated": "2026-12-11",
+  "window": "2026-12-04 to 2026-12-11",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-10",
-    "label": "Thu 10 Dec · change on the day",
+    "asof": "2026-12-11",
+    "label": "Fri 11 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "7,061.64",
-        "change": "-2.71%"
+        "value": "7,066.17",
+        "change": "+0.28%"
       },
       {
         "name": "Dow",
-        "value": "49,235.21",
-        "change": "-2.96%"
+        "value": "48,993.88",
+        "change": "-0.31%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,394.666",
-        "change": "-2.78%"
+        "value": "23,587.962",
+        "change": "+1.09%"
       },
       {
         "name": "CAC 40",
-        "value": "8,260.81",
-        "change": "-1.37%"
+        "value": "8,230.29",
+        "change": "-0.37%"
       },
       {
         "name": "DAX",
-        "value": "25,605.05",
-        "change": "-1.43%"
+        "value": "25,315.60",
+        "change": "-1.13%"
       },
       {
         "name": "Brent oil",
-        "value": "$89.99",
-        "change": "+0.32%"
+        "value": "$84.58",
+        "change": "-6.21%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "4.933%",
-        "change": "-0.00 pt"
+        "value": "4.895%",
+        "change": "-0.03 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.076",
-        "change": "-1.1756%"
+        "value": "1.0783",
+        "change": "+0.2044%"
       }
     ]
   },
   "week": [
     {
-      "text": "The Federal Reserve raised interest rates to 4%-4.25% to combat persistent 3.7% inflation, defying pressure from President Trump to cut rates. Markets reacted to the news as home sales hit their lowest point since 2010 and major stock indices declined.",
+      "text": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister, leading a minority coalition that faces potential collapse early next year over budget and military draft disputes.",
       "urls": [
-        "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-        "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+        "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "text": "The US Federal Reserve raised interest rates to 4%-4.25% to combat inflation, contributing to a broader stock market decline and increased scrutiny of Fed officials by the Trump administration.",
+      "urls": [
         "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-        "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
-        "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-        "https://www.washingtonexaminer.com/news/white-house/4830276/trump-says-almost-as-though-federal-reserve-wants-to-see-country-do-badly-after-interest-rate-hike/",
-        "https://www.cityam.com/markets-back-hawkish-fed/"
+        "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+        "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/"
       ]
     },
     {
-      "text": "Nvidia CEO Jensen Huang reduced his salary to $1 and appeared before the House Intelligence Committee amid heightened scrutiny regarding technology protection and potential Chinese espionage.",
+      "text": "Major data breaches at Ryanair and Hargreaves Lansdown have exposed the personal information of numerous customers, prompting both firms to initiate security responses.",
       "urls": [
-        "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-        "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
+        "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "https://www.cityam.com/hargreaves-lansdown-warns-former-customers-at-risk-after-hack/"
       ]
     },
     {
-      "text": "President Trump announced an extension of the trade truce with China, with both leaders expected to meet at the upcoming G20 summit.",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
-      ]
-    },
-    {
-      "text": "Aviation safety and industry news includes a design flaw identified in over 13,000 Airbus aircraft fire switches and Gatwick Airport's announcement of a £7bn expansion plan for a second runway.",
+      "text": "Aviation safety concerns have emerged following the identification of a design flaw in Airbus fire switches and a fatal helicopter crash in Somalia, while Boeing continues its workforce reduction plan.",
       "urls": [
         "https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic",
-        "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1"
+        "https://www.aerotime.aero/articles/somalia-bell-412-helicopter-crash-baidoa",
+        "https://www.foxbusiness.com/lifestyle/boeing-lay-off-hundreds-workers"
       ]
     },
     {
-      "text": "Canada is establishing its first dedicated foreign intelligence service to strengthen national sovereignty, with formal legislation expected next year.",
+      "text": "Nvidia CEO Jensen Huang addressed the unauthorized diversion of AI chips to China during a House Intelligence Committee briefing, as Chinese firm Deepseek prepares for a potential $250 billion IPO.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing",
+        "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/"
       ]
     }
   ],
   "watch": [
     {
-      "date": "2026-12-14",
-      "when": "",
-      "label": "President Trump and President Xi Jinping meet at the G20 summit in Miami",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "when": "Next week",
-      "label": "NYC Council final vote on bill impacting Amazon delivery operations",
-      "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f"
+      "label": "Justice Department to present at closed-door hearing regarding Lisa Cook",
+      "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html"
     },
     {
-      "date": "2027-01-01",
-      "when": "New year",
-      "label": "Canadian government to introduce bill establishing foreign intelligence service",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+      "date": "2027-02-12",
+      "when": "",
+      "label": "Boeing employees affected by layoffs stop receiving pay",
+      "url": "https://www.foxbusiness.com/lifestyle/boeing-lay-off-hundreds-workers"
     },
     {
-      "date": "2027-11-01",
-      "when": "November 2027",
-      "label": "Space Force deadline to demonstrate improvements in delivery speed",
-      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
+      "date": "2027-06-01",
+      "when": "Mid-2027",
+      "label": "Potential IPO for Deepseek",
+      "url": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/"
     },
     {
-      "date": "2027-12-01",
-      "when": "Late 2027",
-      "label": "Southwest Airlines to launch first Icon Lounge in Denver",
-      "url": "https://www.foxbusiness.com/lifestyle/southwest-airlines-plans-americas-largest-airport-lounge-denver-carriers-chase-high-spending-flyers"
-    },
-    {
-      "date": "2030-01-01",
-      "when": "2030",
-      "label": "Full implementation of Canada's foreign intelligence service",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+      "date": "2027-12-31",
+      "when": "End of 2027",
+      "label": "Expected opening of In-N-Out Burger locations in New Mexico",
+      "url": "https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues"
     }
   ],
   "items": [
     {
-      "topic": "markets",
+      "topic": "world",
       "importance": 3,
-      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-      "date": "2026-12-10",
-      "author": "Scott Horsley",
-      "summary": "U.S. consumer prices rose 3.7% in November compared to the previous year, as the Federal Reserve raised interest rates to combat persistent inflation. While gasoline prices dropped, the overall cost of living remains elevated.",
-      "also": [
-        {
-          "source": "The Washington Post",
-          "author": "Rachel Lerman",
-          "date": "2026-12-10",
-          "title": "Inflation remains stubbornly high as holiday shopping season hits",
-          "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
-          "note": "The Washington Post emphasizes the impact on the holiday shopping season."
-        },
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-10",
-          "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
-          "note": "Al Jazeera highlights the easing of inflation while maintaining the focus on its stubborn nature."
-        },
-        {
-          "source": "New York Post",
-          "author": "Taylor Herzlich",
-          "date": "2026-12-10",
-          "title": "Inflation cools slightly in November but remains stubbornly high over the year",
-          "url": "https://nypost.com/2026/12/10/business/inflation-cools-slightly-in-november-but-remains-stubbornly-high-over-the-year/",
-          "note": "New York Post frames the cooling of inflation as slight while emphasizing the year-over-year persistence."
-        }
-      ],
-      "brief": {
-        "what": "Consumer prices increased by 3.7% in November over the last 12 months, despite a recent decline in gasoline costs. To address these rising prices, the Federal Reserve implemented a quarter percentage point interest rate hike.",
-        "who": "The Labor Department reported the data, while the Federal Reserve is the central bank responsible for adjusting interest rates to manage inflation.",
-        "context": "Inflationary pressures remain high, with rising costs for groceries, rent, and auto insurance offsetting the relief provided by lower fuel prices. The government was unable to report October inflation data due to a previous government shutdown.",
-        "why": "Prices are climbing faster than the Federal Reserve prefers, prompting the central bank to attempt to slow the economy by raising interest rates. Petroleum analyst Patrick De Haan notes that unseasonably warm weather has helped lower diesel and heating oil demand.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "3.7%",
-          "what": "annual inflation rate in November"
-        },
-        {
-          "figure": "50 cents",
-          "what": "average gasoline price decrease per gallon"
-        },
-        {
-          "figure": "48 cents",
-          "what": "gasoline price increase over prewar levels"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 3,
-      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-      "date": "2026-12-10",
-      "author": "Gaya Gupta",
-      "summary": "US stock indices fell as investors reacted to persistent inflation data and concerns regarding AI-related capital expenditure. The Federal Reserve also signaled further interest rate hikes to combat rising price levels.",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister, leading a diverse minority coalition government. The new administration aims to shift toward diplomacy in regional conflicts while navigating significant internal political divisions.",
       "also": [
         {
           "source": "The New York Times",
-          "author": "Aruni Soni and Joe Rennison",
-          "date": "2026-12-10",
-          "title": "U.S. Stocks Slide on Inflation Fears and A.I. Pullback",
-          "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-          "note": "The New York Times emphasizes inflation and AI pullback, while the New York Post highlights the specific point drop of the Dow and attributes the decline to an inflation report."
+          "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson",
+          "date": "2026-12-11",
+          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+          "note": "The New York Times headline focuses on the transition of power, while the second New York Times headline emphasizes the immediate political pressure facing the new administration."
         },
         {
-          "source": "New York Post",
-          "author": "Taylor Herzlich",
-          "date": "2026-12-10",
-          "title": "Dow plummets 1,400 points after inflation report as interest rate, AI fears mount",
-          "url": "https://nypost.com/2026/12/10/business/dow-plummets-1100-points-after-inflation-report-as-interest-rate-ai-fears-mount/"
+          "source": "The New York Times",
+          "author": "David M. Halbfinger",
+          "date": "2026-12-11",
+          "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
         }
       ],
       "brief": {
-        "what": "US stocks tumbled on Thursday, with the Dow falling 2.23% and the S&P dropping 1.8%, following reports that annual inflation reached 3.7% in November. Market sentiment was further dampened by news that Nscale halted construction on an Anthropic datacenter due to financing difficulties.",
-        "who": "The Federal Reserve, led by chair Kevin Warsh, implemented a quarter-point interest rate hike, while Donald Trump criticized the central bank's decision to tighten policy.",
-        "context": "The economy is grappling with high inflation driven by energy price spikes linked to the war on Iran, despite a 0.1% monthly decrease in consumer prices. Mortgage rates have climbed to 7.21%, contributing to a 16-year low in existing home sales.",
-        "why": "Investors are concerned about AI overspending and the Fed's commitment to prolonged rate hikes, as inflation remains well above the 2% target. Fed officials believe inflation will not reach that target until 2029.",
-        "next": "The Federal Reserve signaled that additional interest rate hikes may occur next year to address persistently elevated inflation."
+        "what": "Gadi Eisenkot has been sworn in as Israel's new prime minister, ending Benjamin Netanyahu's long tenure. The new government is a minority coalition that relies on support from Arab lawmakers and faces pressure to address domestic issues like military draft exemptions and regional security.",
+        "who": "Gadi Eisenkot is the new prime minister and former military chief, while Benjamin Netanyahu is the outgoing leader who remains in opposition.",
+        "context": "The transition follows four years of political turbulence and the recent Gaza war. The new coalition is the most diverse in Israel's history, spanning secular, religious, left-leaning, and right-wing parties.",
+        "why": "Eisenkot's coalition formed primarily out of a shared determination to oust Netanyahu, whom Eisenkot criticized as an 'anti-leader' who exploited state institutions for political ends.",
+        "next": "The government faces potential collapse if it fails to pass the annual budget early next year, with internal divisions over military drafts and regional conflicts threatening its stability."
       },
       "numbers": [
         {
-          "figure": "3.7%",
-          "what": "annual inflation rate in November"
+          "figure": "8 votes",
+          "what": "margin by which Eisenkot removed Netanyahu"
         },
         {
-          "figure": "2.23%",
-          "what": "decline in the Dow Jones index"
+          "figure": "19 years",
+          "what": "combined time Netanyahu served as prime minister"
         },
         {
-          "figure": "1.8%",
-          "what": "decline in the S&P index"
-        },
-        {
-          "figure": "2.9%",
-          "what": "annual core inflation rate"
-        },
-        {
-          "figure": "$95bn",
-          "what": "additional spending on gas since war began"
+          "figure": "8 seats",
+          "what": "number of seats the opposition lacks for a majority"
         }
       ]
     },
@@ -249,7 +170,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09",
       "author": null,
-      "summary": "The US Federal Reserve raised interest rates to a range of 4%-4.25% to combat persistent inflation, defying public and private pressure from President Donald Trump to implement cuts. The central bank signaled further increases may be necessary as economic activity remains resilient.",
+      "summary": "The US Federal Reserve has raised interest rates to a range of 4%-4.25% to combat inflation, despite public and private pressure from President Donald Trump to lower them. The central bank signaled further increases may be necessary to reach its 2% inflation target.",
       "also": [
         {
           "source": "The New York Times",
@@ -257,7 +178,7 @@
           "date": "2026-12-09",
           "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
           "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-          "note": "The New York Times frames the story by focusing on the drivers behind the rate increases."
+          "note": "The New York Times frames the story by focusing on the drivers behind the higher rates rather than just the conflict with the President."
         },
         {
           "source": "The Washington Post",
@@ -265,22 +186,15 @@
           "date": "2026-12-10",
           "title": "Higher interest rates are here to stay, no matter what Trump thinks",
           "url": "https://www.washingtonpost.com/business/2026/12/10/higher-interest-rates-are-here-stay/",
-          "note": "The Washington Post headlines emphasize the permanence of higher rates and the defiance of presidential pressure."
-        },
-        {
-          "source": "The Washington Post",
-          "author": "Steve Thompson",
-          "date": "2026-12-09",
-          "title": "Fed raises rates again, defying Trump’s demand for a cut",
-          "url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/"
+          "note": "The Washington Post frames the story by emphasizing the long-term persistence of higher rates regardless of political pressure."
         }
       ],
       "brief": {
-        "what": "The Federal Reserve increased interest rates to 4%-4.25% in its final meeting of the year, citing inflation levels that remain above its 2% target. Despite President Donald Trump’s repeated demands for rate cuts to lower borrowing costs, the Fed signaled that two to three additional hikes may be required to stabilize the economy.",
-        "who": "The Federal Reserve, led by its Open Market Committee, acts as the primary decision-maker, while President Donald Trump serves as the main political opponent advocating for lower rates.",
-        "context": "The Fed maintains independence from the government to ensure objective monetary policy. Current economic data shows resilient consumer spending and annualised growth of 4.3%, though the housing market has slowed significantly due to rising mortgage costs.",
-        "why": "The Fed raised rates to curb inflation and maintain price stability, arguing that higher borrowing costs will temper spending and investment. President Trump claims higher rates are unfair and hinder government debt repayment.",
-        "next": "The Fed projects rates could reach between 4.5% and 5% next year, depending on future inflation data."
+        "what": "The Federal Reserve increased interest rates to 4%-4.25% to address persistent inflation, which remains above the 2% goal. This decision follows a period of economic expansion, with annualised growth reaching 4.3% in the third quarter.",
+        "who": "The US Federal Reserve, led by its Open Market Committee, and President Donald Trump, who has publicly and privately lobbied for rate cuts.",
+        "context": "The Fed maintains independence from the government to manage price stability and employment. Interest rates influence borrowing costs for consumers and businesses, impacting spending, investment, and hiring decisions across the economy.",
+        "why": "The Fed stated the hike is necessary to support a timely return to its 2% inflation target, noting that economic activity remains strong. President Trump argues that lower rates would assist the government in managing debt and has denied the existence of inflation.",
+        "next": "Most committee members anticipate two to three additional rate hikes, with projections suggesting rates could peak between 4.5% and 5% next year."
       },
       "numbers": [
         {
@@ -288,20 +202,20 @@
           "what": "new target range for federal funds rate"
         },
         {
-          "figure": "3.8%",
-          "what": "personal consumption expenditure price index inflation"
+          "figure": "2%",
+          "what": "Federal Reserve target for annual inflation"
         },
         {
           "figure": "4.3%",
           "what": "annualised US economic growth rate to September"
         },
         {
-          "figure": "7.40%",
-          "what": "30-year mortgage rate reached in October"
+          "figure": "3.8%",
+          "what": "annual inflation rate as of October"
         },
         {
-          "figure": "2%",
-          "what": "Federal Reserve target for annual inflation"
+          "figure": "7.40%",
+          "what": "30-year mortgage rate reached in October"
         }
       ],
       "earlier": [
@@ -314,6 +228,127 @@
       ]
     },
     {
+      "topic": "business",
+      "importance": 3,
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "Ryanair has reported a data breach involving a third-party payment processor that exposed the personal information of approximately 500,000 passengers. The airline confirmed that while booking details were compromised, no payment information was accessed.",
+      "also": [
+        {
+          "source": "Financial Times",
+          "author": null,
+          "date": "2026-12-11",
+          "title": "Ryanair reveals data breach affecting 500,000 customers",
+          "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+          "note": "The Financial Times headline focuses specifically on the number of customers affected rather than the broader context of the breach."
+        }
+      ],
+      "brief": {
+        "what": "Ryanair announced a cyber-security incident originating from its third-party payment service, APEXX, which compromised the names, contact details, and booking references of 500,000 passengers. The airline has suspended payment processing through this provider while implementing security measures to protect affected bookings.",
+        "who": "Ryanair is the primary airline involved, while APEXX serves as the third-party payment platform where the breach occurred.",
+        "context": "This incident is part of a broader wave of global cyber-attacks affecting various sectors, including retail, logistics, and aviation, with experts noting that even non-financial data can be exploited by scammers to create convincing impersonations.",
+        "why": "The airline stated the breach occurred within the third-party platform's systems, and observers suggest that increased reliance on digital infrastructure combined with potential security maintenance failures has created more opportunities for hackers.",
+        "next": "Ryanair is notifying all affected customers and has halted payment processing through APEXX pending a full resolution."
+      },
+      "numbers": [
+        {
+          "figure": "500,000",
+          "what": "passengers affected by the Ryanair data breach"
+        },
+        {
+          "figure": "1.7 million",
+          "what": "passengers affected by the Changi airport hack"
+        }
+      ]
+    },
+    {
+      "topic": "culture",
+      "importance": 2,
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "Punch, a Japanese macaque who gained internet fame for his attachment to a stuffed orangutan toy, has died at the age of one. The monkey had been receiving care at the Ichikawa City Zoo and Botanical Gardens following an intestinal infection.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Javier C. Hernández",
+          "date": "2026-12-11",
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "note": "The New York Times headline explicitly identifies the cause of death as a parasitic infection, whereas the BBC focuses on his viral status."
+        },
+        {
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-12-11",
+          "title": "Punch the monkey dies in Japanese zoo",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+          "note": "Al Jazeera provides a concise, neutral headline that omits the viral context and cause of death."
+        }
+      ],
+      "brief": {
+        "what": "Punch, a viral Japanese macaque, died at the Ichikawa City Zoo and Botanical Gardens due to an intestinal infection known as balantidiasis. The monkey had previously gained international attention after being rejected by his mother and troop, leading zookeepers to provide him with a stuffed orangutan as a surrogate.",
+        "who": "Punch was a Japanese macaque at the Ichikawa City Zoo, where staff members provided him with care and social support after his rejection by other monkeys.",
+        "context": "Japanese macaques are highly hierarchical animals, and Punch faced social exclusion from his troop after his mother abandoned him shortly after his birth. The zoo implemented strict visitor rules, including the installation of intrusion prevention nets, to manage the public interest surrounding the monkey.",
+        "why": "According to the zoo, Punch died from balantidiasis, an infection that causes inflammation of the intestines, which was identified through faecal exams after he exhibited a poor appetite.",
+        "next": "The zoo has opened a flower-offering stand for visitors to pay their respects to the monkey."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+      "date": "2026-12-11",
+      "author": "Mark Sweney",
+      "summary": "Brent crude prices dropped to their lowest level since August amid hopes for de-escalation in the Iran conflict. Meanwhile, global stock markets declined due to concerns over rising US interest rates and AI-related spending.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Vikas Bajaj, Jason Karaian and Joe Rennison",
+          "date": "2026-12-11",
+          "title": "Oil Prices Drop to Lowest Level in Months",
+          "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "note": "The New York Times headline focuses exclusively on the decline in oil prices without mentioning the geopolitical context or the broader stock market sell-off."
+        }
+      ],
+      "brief": {
+        "what": "Brent crude prices fell nearly 5% to $85.62 per barrel as geopolitical tensions eased, while global equity markets, including the FTSE 100 and Nasdaq 100, retreated following US interest rate hikes and AI sector volatility.",
+        "who": "Key actors include Israeli Prime Minister Gadi Eisenkot, US politicians pushing for war powers resolutions, and central banks like the Federal Reserve and Bank of England.",
+        "context": "Oil markets have been volatile due to the Middle East conflict, while broader financial markets are reacting to central bank efforts to curb inflation through interest rate increases.",
+        "why": "Oil prices dropped on hopes of de-escalation following leadership changes in Israel and US legislative efforts to limit hostilities. Stock markets fell due to fears of continued interest rate hikes and concerns regarding AI-related overspending.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "$85.62",
+          "what": "price of a barrel of Brent crude"
+        },
+        {
+          "figure": "almost 5%",
+          "what": "decline in Brent crude price"
+        },
+        {
+          "figure": "1.4%",
+          "what": "decline of the FTSE 100 index"
+        },
+        {
+          "figure": "3.7%",
+          "what": "US inflation rate last month"
+        },
+        {
+          "figure": "2.5m barrels per day",
+          "what": "projected global oil supply surplus in 2027"
+        }
+      ]
+    },
+    {
       "topic": "aerospace",
       "importance": 2,
       "title": "Switch on 13,000+ Airbus jets could cause accidental engine shutdown, says TAIC",
@@ -321,7 +356,7 @@
       "url": "https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic",
       "date": "2026-12-10",
       "author": "Ian Molyneaux",
-      "summary": "New Zealand investigators have identified a design flaw in fire switches across over 13,000 Airbus aircraft that could lead to uncommanded engine shutdowns. The commission is urging regulators and manufacturers to expedite design improvements and component replacements.",
+      "summary": "New Zealand investigators have identified a design flaw in fire switches across over 13,000 Airbus aircraft that could lead to accidental engine shutdowns. Airbus and Safran are currently working on design modifications to strengthen the retaining mechanisms.",
       "also": [
         {
           "source": "The New York Times",
@@ -329,280 +364,178 @@
           "date": "2026-12-10",
           "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
           "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
-          "note": "The New York Times headline focuses on the investigators' role and the potential for multiple shutdowns, whereas AeroTime emphasizes the specific scale of the affected fleet."
+          "note": "The New York Times headline focuses on the potential for multiple shutdowns, whereas AeroTime emphasizes the specific scale of the affected fleet."
         }
       ],
+      "kind": "analysis",
       "brief": {
-        "what": "New Zealand’s Transport Accident Investigation Commission (TAIC) warned that a faulty fire switch design on 13,651 Airbus aircraft could cause engines to shut down without pilot input. The issue stems from weaknesses in the switch's pin and latch mechanism, which can release unexpectedly.",
-        "who": "The TAIC led the investigation, while Airbus and Safran Electronics & Defense are responsible for the design review and planned modifications. The European Union Aviation Safety Agency (EASA) is tasked with overseeing the necessary safety directives.",
-        "context": "The investigation was triggered by a 2024 incident where an Air New Zealand A320neo experienced an engine shutdown at altitude. Subsequent inquiries revealed that even undamaged-looking panels could house faulty switches, rendering some existing inspection protocols insufficient.",
-        "why": "TAIC identified design weaknesses, including a lack of backup retention for the button, which increases the risk of self-activation. The commission states that current mandated inspections may miss damaged components, leaving the risk of uncommanded release unmitigated.",
-        "next": "Airbus and Safran are working on a design modification to strengthen the retaining mechanism and add a guard to the switch, while EASA continues to coordinate on replacement directives."
+        "what": "New Zealand’s Transport Accident Investigation Commission (TAIC) warned that a faulty fire switch design on 13,651 Airbus aircraft can trigger uncommanded engine shutdowns. The issue was highlighted after an Air New Zealand A320neo experienced an engine failure at 36,000 feet due to a switch releasing without crew input.",
+        "who": "The TAIC led the investigation, while Airbus and Safran Electronics & Defense are responsible for the design review and implementing hardware improvements.",
+        "context": "The investigation revealed that existing airworthiness directives and inspections may fail to identify damaged switches, as internal component failures can occur without visible external damage to the switch panel.",
+        "why": "TAIC identified specific weaknesses in the pin and latch arrangement of the switches, noting the absence of a backup retention mechanism. The commission recommended that the European Union Aviation Safety Agency (EASA) mandate replacements to mitigate the risk of self-activation.",
+        "next": "Airbus and Safran are currently developing a design modification to strengthen the retaining mechanism and add a guard to prevent accidental release."
       },
       "numbers": [
         {
           "figure": "13,651 aircraft",
-          "what": "total number of Airbus planes fitted with the switch"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "A cyber-attack on Singapore's Changi Airport has resulted in the theft of personal data belonging to 1.7 million passengers. The breach affected cloud-based support systems, though flight operations remain unaffected.",
-      "also": [
-        {
-          "source": "AeroTime",
-          "author": "Ian Molyneaux",
-          "date": "2026-12-10",
-          "title": "Changi Airport: cyber-attack exposes passport details of 1.7M passengers",
-          "url": "https://www.aerotime.aero/articles/changi-airport-cyber-attack-passport-details-passengers",
-          "note": "AeroTime frames the story by specifically highlighting the exposure of passport details in their headline."
-        }
-      ],
-      "brief": {
-        "what": "Changi Airport officials confirmed that unauthorized access to a cloud-based computing environment led to the theft of personal data for 1.7 million passengers. The compromised information includes flight booking details and passport data, though no banking or credit card information was accessed.",
-        "who": "Changi Airport officials are the primary actors managing the incident, while passengers are the affected parties.",
-        "context": "Changi Airport is a major global travel hub that handles approximately six million passengers monthly. This incident follows a separate, unrelated technical glitch in Japan that disrupted travel software earlier in the week.",
-        "why": "The airport stated the breach occurred in a cloud-based environment hosting support systems. Officials delayed the announcement by four days to conduct an internal assessment and notify relevant authorities.",
-        "next": "Investigations are ongoing, and passengers are advised to remain vigilant against potential identity fraud and phishing attempts."
-      },
-      "numbers": [
-        {
-          "figure": "1.7 million",
-          "what": "passengers whose personal data was stolen"
-        }
-      ]
-    },
-    {
-      "topic": "world",
-      "importance": 2,
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "Prime Minister Mark Carney announced that Canada is establishing its first dedicated foreign intelligence service to reduce reliance on allies and strengthen national sovereignty. The covert unit has already begun operations, with formal legislation expected next year and full implementation targeted for 2030.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Matina Stevis-Gridneff",
-          "date": "2026-12-10",
-          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-          "note": "The New York Times headline focuses on the creation of the agency, while Al Jazeera emphasizes the 'gap' being filled and includes a direct quote from Carney."
+          "what": "number of aircraft fitted with the switch"
         },
         {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-10",
-          "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
-        }
-      ],
-      "brief": {
-        "what": "Canada is developing a foreign human intelligence service to address a long-standing gap in its national security capabilities. While the unit is currently operating under the Canadian Security Intelligence Service (CSIS), the government plans to introduce legislation next year to formalize its powers, with full operational status anticipated by 2030.",
-        "who": "Prime Minister Mark Carney is leading the initiative, which aims to provide Canada with an independent intelligence perspective.",
-        "context": "Canada is the only G7 nation currently lacking a dedicated foreign human intelligence service, historically relying on partners like the US and UK. This move occurs amid a trade war with the US and criticism from the Pentagon regarding Canadian security shortfalls.",
-        "why": "Carney stated the service is a defensive measure to protect Canadians from foreign threats and ensure the country possesses an independent perspective on intelligence, rather than relying solely on the viewpoints of other nations.",
-        "next": "The government will introduce a bill to formally establish the service in the new year."
-      },
-      "numbers": [
-        {
-          "figure": "2030",
-          "what": "year by which the service is expected to be fully set up and running"
-        }
-      ]
-    },
-    {
-      "topic": "world",
-      "importance": 2,
-      "title": "Hundreds of free flights posing as pilot land former flight attendant in prison",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/fake-pilot-dallas-pokornik-free-flights-prison",
-      "date": "2026-12-09",
-      "author": "Stephen Pope",
-      "summary": "A former flight attendant has been sentenced to six months in prison for using a fake pilot badge to secure 245 free flights. The scheme involved impersonating a pilot to travel across multiple international destinations.",
-      "also": [
-        {
-          "source": "The New York Times",
-          "author": "Jennifer Sinco Kelleher",
-          "date": "2026-12-09",
-          "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-          "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-          "note": "The New York Times headline focuses specifically on the number of flights and the exact length of the prison sentence."
-        }
-      ],
-      "brief": {
-        "what": "Dallas Pokornik was sentenced to six months in federal prison after pleading guilty to wire fraud for obtaining 245 free flights. He used a fake employee badge and impersonated a pilot to travel internationally between 2020 and 2024.",
-        "who": "Dallas Pokornik, a former Porter Airlines flight attendant, is the primary actor who orchestrated the scheme.",
-        "context": "The fraud was discovered when an airline employee identified a fake badge, leading to an investigation that spanned multiple carriers and international borders.",
-        "why": "Prosecutors stated Pokornik used the ruse to take vacations to various international locations, including Singapore and Taiwan, while posing as an off-duty pilot.",
-        "next": "Pokornik must pay $1,161 in restitution and serve three years of supervised release following his prison term."
-      },
-      "numbers": [
-        {
-          "figure": "245",
-          "what": "number of free flights obtained"
-        },
-        {
-          "figure": "$1,161",
-          "what": "amount of restitution ordered"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-          "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-          "source": "The New York Times",
-          "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "What Jensen Huang's $1 Nvidia salary actually means",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "Nvidia CEO Jensen Huang has voluntarily reduced his annual base salary to $1. The executive will also forgo all bonuses until 2028.",
-      "also": [
-        {
-          "source": "City AM",
-          "author": "Saskia Koopman",
-          "date": "2026-12-10",
-          "title": "Jensen Huang’s pay slashed to $1 as chip giant faces fresh legal woes",
-          "url": "https://www.cityam.com/jensen-huangs-pay-slashed-to-1-as-chip-giant-faces-fresh-legal-woes/",
-          "note": "City AM frames the move as a response to legal challenges, whereas the BBC focuses on the salary change itself."
-        },
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-10",
-          "title": "Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement",
-          "url": "https://www.foxbusiness.com/business-leaders/nvidia-slashes-embattled-ceo-jensen-huangs-salary-1-following-reinstatement",
-          "note": "Fox Business characterizes the CEO as 'embattled' and links the pay cut to his reinstatement."
-        }
-      ],
-      "brief": {
-        "what": "Nvidia CEO Jensen Huang has agreed to cut his annual base salary to $1, down from his previous pay of $1.5m. Additionally, the executive will not receive any bonuses until 2028.",
-        "who": "Jensen Huang is the co-founder and CEO of Nvidia.",
-        "context": "The company disclosed the compensation change in a formal filing submitted to the US Securities and Exchange Commission.",
-        "why": "The article does not state the specific reason for the salary reduction.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$1",
-          "what": "new annual base salary for CEO Jensen Huang"
-        },
-        {
-          "figure": "$1.5m",
-          "what": "previous annual base salary for Jensen Huang"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-          "source": "The New York Times",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "‘A changed man.’ How will Jensen Huang lead Nvidia now?",
-          "url": "https://www.ft.com/content/2a98efa0-2c2d-47e3-99a9-e00fbe699c34?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
-          "url": "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=pls_whats_news_us_business_f",
-          "source": "Wall Street Journal",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "President Trump announced an extension of the US-China trade truce, maintaining current tariff levels and agreements regarding critical minerals and AI chips. The decision precedes a scheduled meeting with President Xi Jinping at the upcoming G20 summit.",
-      "also": [
-        {
-          "source": "Bloomberg",
-          "author": "Erin Ailworth and Michael Hirtzer",
-          "date": "2026-12-10",
-          "title": "Soybeans Briefly Rise as Trump Says China Will ‘Buy a Lot More’",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
-          "note": "Bloomberg frames the story by focusing on the specific market reaction regarding soybean prices."
-        }
-      ],
-      "brief": {
-        "what": "President Trump confirmed the extension of a trade truce with China that covers tariffs, critical minerals, and AI chips. This agreement, originally established in Busan, prevents the expiration of existing trade terms.",
-        "who": "US President Donald Trump and Chinese President Xi Jinping are the primary actors, with Nvidia CEO Jensen Huang also mentioned in the context of broader US-China tensions.",
-        "context": "The US and China have engaged in a long-standing trade dispute involving tariffs, industrial overproduction, and competition over AI technology. The administration has previously implemented tariffs on various trade partners, with China facing the highest rates.",
-        "why": "Trump stated the extension is intended to improve trade relations, specifically noting that China will increase purchases of soybeans and other goods. The administration justifies its broader trade and AI policies as necessary to maintain a competitive advantage over China.",
-        "next": "The two leaders are scheduled to meet at the Group of 20 summit in Miami, Florida, on Monday."
-      },
-      "numbers": [
-        {
-          "figure": "150 percent",
-          "what": "threatened tariff rate on Chinese imports"
-        },
-        {
-          "figure": "20 percent",
-          "what": "new tariff rate against Chinese imports"
-        },
-        {
-          "figure": "25 percent",
-          "what": "existing tariff rate from first term"
+          "figure": "36,000 feet",
+          "what": "altitude where the engine shutdown occurred"
         }
       ]
     },
     {
       "topic": "markets",
       "importance": 2,
-      "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+      "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
-      "date": "2026-12-10",
-      "author": "Colby Smith",
-      "summary": "The Federal Reserve has signaled that further interest rate increases are necessary to combat persistent inflation. This decision comes despite public pressure from President Trump to implement rate cuts.",
+      "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+      "date": "2026-12-11",
+      "author": "Tony Romm and Colby Smith",
+      "summary": "Lawyers for Federal Reserve Governor Lisa Cook have expressed concerns regarding a potential ambush during an upcoming closed-door hearing. The investigation follows attempts by the president to remove her from her position.",
       "also": [
         {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-09",
-          "title": "Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
-          "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
-          "note": "Fox Business frames the story by specifically quantifying the expected number of future hikes and highlighting the inflation concerns driving the policy."
-        },
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-09",
-          "title": "Federal Reserve raises key interest rate amid inflation concerns",
-          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+          "source": "The Washington Post",
+          "author": "Steve Thompson",
+          "date": "2026-12-11",
+          "title": "Fed governor’s lawyer warns Trump hearing could be an ambush",
+          "url": "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/",
+          "note": "The Washington Post headline emphasizes the lawyer's specific warning regarding the nature of the hearing."
         }
       ],
       "brief": {
-        "what": "The Federal Reserve announced a decision to raise interest rates, indicating that additional hikes are required to address elevated inflation levels. This policy move persists despite explicit calls from President Trump for the central bank to pursue rate cuts instead.",
-        "who": "The Federal Reserve, which manages monetary policy, and President Trump, who has publicly advocated for lower interest rates.",
-        "context": "The central bank is currently navigating a period of elevated inflation, attempting to balance economic stability with its mandate to maintain price levels.",
-        "why": "The Federal Reserve stated that it has more work to do to tame elevated inflation, justifying the need for continued rate increases.",
-        "next": "The Federal Reserve signaled that more rate increases are ahead."
+        "what": "Legal representatives for Federal Reserve Governor Lisa Cook are preparing for a closed-door hearing scheduled for next week. The proceedings are intended to investigate Cook, whom the president has sought to terminate from her role.",
+        "who": "Lisa D. Cook is a Federal Reserve Governor currently facing an investigation, while the president is the actor attempting to remove her from office.",
+        "context": "The Federal Reserve operates as the central bank of the United States, and the tenure of its governors is typically protected from direct presidential removal to ensure institutional independence.",
+        "why": "The hearing is being held to investigate Cook following the president's efforts to fire her, leading her legal team to raise concerns about the fairness of the process.",
+        "next": "The department is scheduled to present at the closed-door hearing next week."
       }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "Netflix has secured the US broadcasting rights for the 2030 and 2034 men’s FIFA World Cup tournaments in a deal valued at up to $4 billion. The move marks a significant shift as the streaming giant expands its live sports portfolio, displacing long-time broadcaster Fox Sports.",
+      "also": [
+        {
+          "source": "Bloomberg",
+          "author": null,
+          "date": "2026-12-11",
+          "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
+          "note": "Bloomberg focuses on the stock market impact of the deal, while the New York Times emphasizes the specific valuation of the rights."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Tariq Panja",
+          "date": "2026-12-11",
+          "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+          "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+          "note": "The New York Post frames the deal through the lens of a rival broadcaster's concern regarding the potential negative impact on US soccer momentum."
+        },
+        {
+          "source": "New York Post",
+          "author": "Taylor Herzlich, Charles Gasparino",
+          "date": "2026-12-11",
+          "title": "Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’",
+          "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/"
+        }
+      ],
+      "brief": {
+        "what": "Netflix acquired the US broadcasting rights for the 2030 and 2034 men’s FIFA World Cup tournaments for an estimated $3.5 billion to $4 billion. Matches will be available across all Netflix subscription tiers, with additional free viewing options planned for public spaces.",
+        "who": "Netflix is the primary acquirer, while Fox Sports, the previous rights holder, lost its deal. Amazon was also reported to have expressed interest in the rights.",
+        "context": "This acquisition follows a broader industry trend where sports viewership is migrating from traditional broadcast and cable television to digital streaming platforms. Netflix has recently increased its investment in live sports, including deals with the NFL and WWE.",
+        "why": "The shift reflects declining television viewership and the growing dominance of streaming platforms, which have surpassed combined broadcast and cable viewership in the US since 2025. Fox Sports and the National Association of Broadcasters criticized the move, arguing that paywalls reduce accessibility for fans.",
+        "next": "Netflix will broadcast the 2030 World Cup, hosted by Morocco, Portugal, and Spain, and the 2034 tournament hosted by Saudi Arabia."
+      },
+      "numbers": [
+        {
+          "figure": "$3.5-$4bn",
+          "what": "estimated value of the broadcast rights deal"
+        },
+        {
+          "figure": "116 percent",
+          "what": "increase in 2026 World Cup viewership compared to 2022"
+        },
+        {
+          "figure": "40 million",
+          "what": "record number of viewers for the 2026 final"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "As it happened: Sell-off batters FTSE 100 as UK economy flatlines",
+      "source": "City AM",
+      "url": "https://www.cityam.com/ftse-100-live-stocks-to-fall-further-uk-economic-growth-tipped-to-slow/",
+      "date": "2026-12-11",
+      "author": "Felix Armstrong",
+      "summary": "The FTSE 100 experienced a significant sell-off as UK economic growth stalled in October. Despite gains in the services sector driven by AI, the index's recent record rally has begun to fade.",
+      "also": [
+        {
+          "source": "The Telegraph",
+          "author": "Chris Price",
+          "date": "2026-12-11",
+          "title": "FTSE slumps as economy flatlines",
+          "url": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/",
+          "note": "The Telegraph frames the story by focusing on the 'slump' of the index, emphasizing the negative market movement more aggressively than the City AM liveblog."
+        }
+      ],
+      "brief": {
+        "what": "UK stocks declined on Friday morning as the FTSE 100 index retreated from its recent record rally. Official data from the ONS indicated that the UK economy experienced zero growth during the month of October.",
+        "who": "The Office for National Statistics (ONS) provided the economic data, while the FTSE 100 serves as the primary market index affected by the sell-off.",
+        "context": "The UK economy has been struggling with stagnation, though the services sector has seen specific growth attributed to the adoption of artificial intelligence technologies.",
+        "why": "The market downturn followed the release of ONS figures showing that economic growth ground to a halt, signaling a cooling period for the UK's financial performance.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "Stock indexes tumble as Trump blames the Fed",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
+      "date": "2026-12-10",
+      "author": "Miriam Waldvogel, Steve Thompson",
+      "summary": "Major U.S. stock indexes experienced a significant decline on Thursday, with each falling by approximately 3 percent.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Taylor Herzlich",
+          "date": "2026-12-10",
+          "title": "Trump blames Fed board for painful stock market losses: ‘INSANE!’",
+          "url": "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/",
+          "note": "The New York Post headline emphasizes Trump's specific emotional reaction by quoting his use of the word 'INSANE'."
+        }
+      ],
+      "brief": {
+        "what": "The Dow Jones Industrial Average, the S&P 500, and the Nasdaq composite index all recorded losses of approximately 3 percent on Thursday.",
+        "who": "Donald Trump, who attributed the market downturn to the Federal Reserve.",
+        "context": "The market drop occurred amid public criticism directed at the central bank's policies.",
+        "why": "According to the article, Donald Trump blamed the Federal Reserve for the stock market losses.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "3 percent",
+          "what": "decline in the Dow Jones Industrial Average"
+        },
+        {
+          "figure": "3 percent",
+          "what": "decline in the S&P 500"
+        },
+        {
+          "figure": "3 percent",
+          "what": "decline in the Nasdaq composite index"
+        }
+      ]
     },
     {
       "topic": "markets",
@@ -620,178 +553,228 @@
           "date": "2026-12-09",
           "title": "Home sales fall to lowest level in 16 years",
           "url": "https://www.washingtonpost.com/business/2026/12/09/home-sales-fall-lowest-level-16-years/",
-          "note": "The Washington Post frames the story by highlighting a 16-year low rather than referencing the 2010 benchmark."
+          "note": "The Washington Post frames the story by highlighting a 16-year timeframe rather than referencing the 2010 low point."
         }
       ],
       "brief": {
-        "what": "Home sales experienced a significant decline, reaching their lowest point since 2010.",
-        "who": "Prospective homebuyers are the primary actors affected by the current economic climate.",
-        "context": "The housing market is currently contending with the dual pressures of elevated inflation and high mortgage rates.",
-        "why": "According to the report, buyers remained on the sidelines because high mortgage rates and inflation eroded their overall purchasing power.",
+        "what": "Home sales experienced a significant decline, reaching their lowest point since 2010. This downturn is attributed to the combined impact of elevated inflation and high mortgage rates.",
+        "who": "Home buyers are the primary actors, having retreated from the market due to diminished financial capacity.",
+        "context": "The housing market is currently facing headwinds from broader economic conditions that have eroded the purchasing power of potential buyers.",
+        "why": "According to the report, buyers remained on the sidelines because persistent inflation and high mortgage rates effectively reduced their ability to afford homes.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
           "figure": "2010",
-          "what": "the year of the previous sales low"
+          "what": "the year of the previous low point"
         }
       ]
     },
     {
-      "topic": "markets",
+      "topic": "world",
       "importance": 2,
-      "title": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike",
+      "title": "Wes Moore declares state of emergency in Maryland over cyberattacks targeting government services",
       "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/white-house/4830276/trump-says-almost-as-though-federal-reserve-wants-to-see-country-do-badly-after-interest-rate-hike/",
-      "date": "2026-12-10",
-      "author": "Naomi Lim",
-      "summary": "President Donald Trump criticized the Federal Reserve's interest rate policy following a significant decline in major U.S. stock market indices. The Dow Jones, S&P 500, and Nasdaq all experienced sharp losses amid broader economic concerns.",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4831710/wes-moore-state-of-emergency-maryland-cyberattack/",
+      "date": "2026-12-11",
+      "author": "Emily Hallas",
+      "summary": "Maryland Governor Wes Moore has declared a state of emergency following cyberattacks that forced the state's unemployment insurance portal offline. The incident mirrors similar security issues currently under investigation in at least 16 other states.",
       "also": [
         {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-09",
-          "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts",
-          "url": "https://www.foxbusiness.com/politics/trump-accuses-fed-trying-kill-economy-after-rate-hike-demands-rate-cuts",
-          "note": "Fox Business frames the story by highlighting Trump's specific demand for rate cuts and his accusation that the Fed is attempting to kill the economy."
+          "source": "The New York Times",
+          "author": "Tony Romm and Rebecca Davis O’Brien",
+          "date": "2026-12-11",
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+          "note": "The New York Times headlines specifically highlight the impact on unemployment systems, whereas the Washington Examiner focuses on the governor's declaration of an emergency."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Tony Romm, Rebecca Davis O’Brien and Dustin Volz",
+          "date": "2026-12-10",
+          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
         }
       ],
       "brief": {
-        "what": "President Donald Trump blamed the Federal Reserve for a market sell-off, claiming its interest rate policy is harming the country. The Dow Jones Industrial Average fell 1,447 points, or 2.9%, while the S&P 500 and Nasdaq Composite declined by 2.7% and 2.8% respectively.",
-        "who": "President Donald Trump, who criticized the Federal Reserve Board's policy decisions.",
-        "context": "The market decline occurred amid investor concerns regarding inflation, interest rates, and the performance of artificial intelligence-related stocks.",
-        "why": "Trump contends that the Federal Reserve's interest rate policy is responsible for the stock market plummet, suggesting the central bank's actions are detrimental to the country.",
+        "what": "Governor Wes Moore declared a state of emergency in Maryland after cyberattacks disabled BEACON, the state's online portal for unemployment insurance claims. The system remains offline as authorities work to address the security incident.",
+        "who": "Governor Wes Moore is the primary actor who issued the executive order, while the Maryland Department of Labor manages the affected portal.",
+        "context": "The cybersecurity incident in Maryland is part of a broader trend, as at least 16 other states are currently under investigation by the Department of Labor for similar issues affecting their unemployment systems.",
+        "why": "Moore stated the executive order is necessary to allow authorities to quickly adapt regulations, mobilize state resources, and activate emergency preparedness plans in response to the attack.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "1,447 points",
-          "what": "decline in the Dow Jones Industrial Average"
-        },
-        {
-          "figure": "2.9%",
-          "what": "percentage drop in the Dow Jones"
-        },
-        {
-          "figure": "2.8%",
-          "what": "percentage drop in the Nasdaq Composite"
-        },
-        {
-          "figure": "2.7%",
-          "what": "percentage drop in the S&P 500"
+          "figure": "16",
+          "what": "other states facing similar cyberattack investigations"
         }
       ]
     },
     {
-      "topic": "markets",
+      "topic": "culture",
       "importance": 1,
-      "title": "US regulator moves to ease Wall Street’s rules for record-keeping",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "The US Securities and Exchange Commission is planning to ease record-keeping regulations regarding the use of messaging apps by financial firms. This move follows a series of significant fines levied against institutions for failing to properly archive employee communications.",
-      "also": [
-        {
-          "source": "Bloomberg",
-          "author": "Lydia Beyoud",
-          "date": "2026-12-10",
-          "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
-          "note": "Bloomberg frames the story by specifically highlighting the potential overhaul of WhatsApp retention rules."
-        }
-      ],
-      "brief": {
-        "what": "The Securities and Exchange Commission (SEC) is initiating a process to unwind existing restrictions on messaging apps and other communication platforms used by Wall Street firms. These rules previously led to substantial regulatory fines for companies that failed to maintain proper records of employee interactions.",
-        "who": "The Securities and Exchange Commission is the primary regulator driving this policy shift.",
-        "context": "Financial institutions have faced intense scrutiny and penalties for their handling of off-channel communications, specifically regarding the use of messaging apps for business purposes.",
-        "why": "The SEC aims to adjust these record-keeping requirements to address the challenges and compliance issues that resulted in previous enforcement actions.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Nvidia's Huang Returns to Capitol Hill for Closed Hearing",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "Nvidia CEO Jensen Huang is returning to Capitol Hill for a closed hearing with the House Intelligence Committee. Lawmakers are intensifying their scrutiny regarding the protection of American technology and potential risks involving Chinese espionage.",
+      "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-11",
+      "author": "Ben Fritz",
+      "summary": "ABC is pursuing a one-year contract renewal for late-night host Jimmy Kimmel while simultaneously aiming to reduce production costs.",
       "also": [
         {
           "source": "New York Post",
-          "author": "Associated Press",
-          "date": "2026-12-10",
-          "title": "Nvidia CEO Jensen Huang will return to Capitol Hill as probes into AI chip sales deepen",
-          "url": "https://nypost.com/2026/12/10/us-news/nvidia-ceo-jensen-huang-will-return-to-capitol-hill-as-probes-into-ai-chip-sales-deepen/",
-          "note": "The New York Post headline explicitly links the hearing to deepening probes into AI chip sales, whereas Bloomberg focuses on the broader context of espionage and technology protection."
+          "author": "Taylor Herzlich",
+          "date": "2026-12-11",
+          "title": "Disney considers slashing Jimmy Kimmel’s budget by 20% as it seeks to cut costs: report",
+          "url": "https://nypost.com/2026/12/11/media/disney-considers-slashing-jimmy-kimmels-budget-by-20-as-it-seeks-to-cut-costs-report/",
+          "note": "The New York Post headline specifically highlights a potential 20% budget cut, whereas the Wall Street Journal focuses on the broader goal of cost reduction."
         }
       ],
       "brief": {
-        "what": "Nvidia CEO Jensen Huang is scheduled to participate in a closed-door hearing with the House Intelligence Committee. The session focuses on the security of cutting-edge American technology and concerns surrounding Chinese espionage.",
-        "who": "Jensen Huang, the CEO of Nvidia, is the primary subject of the inquiry, while the House Intelligence Committee acts as the oversight body.",
-        "context": "This hearing represents a continuation of legislative efforts to monitor the semiconductor industry's role in national security and the global distribution of advanced AI chips.",
-        "why": "Lawmakers are drilling deeper into these topics to address ongoing concerns about the protection of sensitive American technological assets from foreign threats.",
+        "what": "ABC is negotiating a one-year contract extension with late-night host Jimmy Kimmel. The network is seeking this renewal while looking to implement cost-cutting measures across its operations.",
+        "who": "ABC, the network seeking the deal, and Jimmy Kimmel, the late-night host currently experiencing a ratings resurgence.",
+        "context": "Kimmel continues to host his late-night program on ABC, where he frequently critiques President Trump.",
+        "why": "The network is pursuing the renewal as Kimmel maintains a ratings resurgence despite the company's broader push to slash costs.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-10",
-      "author": "Isabella Simonetti",
-      "summary": "New York City officials and council members have reached an agreement on legislation that could significantly impact Amazon's local delivery operations. The bill is scheduled for a final vote next week.",
+      "title": "Hargreaves Lansdown warns former customers at risk after hack",
+      "source": "City AM",
+      "url": "https://www.cityam.com/hargreaves-lansdown-warns-former-customers-at-risk-after-hack/",
+      "date": "2026-12-11",
+      "author": "Samuel Norman",
+      "summary": "Hargreaves Lansdown is notifying former clients of a data breach involving personal information following a major cyberattack. The investment platform is currently working to address the incident and associated service disruptions.",
       "also": [
         {
-          "source": "Fox Business",
+          "source": "Financial Times",
           "author": null,
-          "date": "2026-12-10",
-          "title": "Mamdani, NYC Council strike deal on revised Amazon delivery bill ahead of Dec. 17 vote",
-          "url": "https://www.foxbusiness.com/politics/mamdani-nyc-council-strike-deal-revised-amazon-delivery-bill-dec-17-vote",
-          "note": "Fox Business frames the story by highlighting the specific timeline of the upcoming December 17 vote."
+          "date": "2026-12-11",
+          "title": "‘High-value’ Hargreaves Lansdown customers at risk of scams",
+          "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
+          "note": "The Financial Times headline specifically highlights that 'high-value' customers are at risk, whereas City AM focuses on the broader warning to former customers."
         }
       ],
       "brief": {
-        "what": "New York City officials and the City Council have reached an agreement on a legislative bill that aims to regulate Amazon's delivery business practices. The measure is currently scheduled for a final vote next week.",
-        "who": "The New York City Council, Mamdani, and the mayor are the primary actors involved in negotiating and advancing the legislation.",
-        "context": "The bill is part of a broader regulatory effort in New York City to address the operational impacts of large-scale delivery services within the urban environment.",
-        "why": "The mayor stated that the legislation is intended to send a message to the entire country regarding the regulation of delivery business models.",
-        "next": "The City Council is scheduled to hold a final vote on the bill next week."
+        "what": "Hargreaves Lansdown confirmed that hackers accessed client data, including names and National Insurance numbers, during a cyberattack. The firm is now contacting former customers while managing service outages at its third-party credit monitoring provider, Trueidentity.",
+        "who": "Hargreaves Lansdown is the investment platform affected by the breach, while Transunion provides the credit monitoring service experiencing technical difficulties.",
+        "context": "The incident follows a series of recent cyberattacks targeting major UK organizations, including the Department for Work and Pensions and the Labour Party, alongside previous technical outages at Hargreaves Lansdown earlier this year.",
+        "why": "The firm stated it retains client data to comply with legal and regulatory obligations. It claims the incident has been contained and resolved, though the exact number of affected individuals remains unknown.",
+        "next": "The firm is directing clients to monitor their credit ratings for signs of identity theft."
       },
-      "earlier": [
+      "numbers": [
         {
-          "title": "Amazon Urges NYC Customers to Oppose Mamdani-Backed Delivery Bill",
-          "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54?mod=pls_whats_news_us_business_f",
-          "source": "Wall Street Journal",
-          "date": "2026-11-20"
+          "figure": "£172bn",
+          "what": "assets under administration managed by the group"
+        },
+        {
+          "figure": "2m",
+          "what": "number of customers managed by the group"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Gatwick to build second runway in £7bn expansion drive",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
-      "date": "2026-12-10",
+      "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video",
+      "date": "2026-12-11",
       "author": null,
-      "summary": "Gatwick Airport has announced a £7bn expansion plan to construct a second runway. The project aims to double the airport's total capacity and increase competition with Heathrow for long-haul flight traffic.",
+      "summary": "Jim Chanos stated that the proposed merger between Tesla and SpaceX was illogical. The discussion centered on the failed negotiations between the two companies.",
       "also": [],
       "brief": {
-        "what": "Gatwick Airport is launching a £7bn expansion project that includes the construction of a second runway. This initiative is designed to double the airport's overall capacity.",
-        "who": "Gatwick Airport is the primary actor driving this infrastructure development.",
-        "context": "The airport is seeking to capture a larger share of the aviation market by attracting more long-haul flights that currently operate out of its London rival, Heathrow.",
-        "why": "The expansion is intended to increase the airport's capacity and improve its competitive positioning against Heathrow.",
+        "what": "Jim Chanos, the president and founder of Chanos & Company, characterized the potential merger between Tesla and SpaceX as a deal that made no sense. The discussion highlighted that the merger talks between the two entities ultimately failed.",
+        "who": "Jim Chanos, president and founder of Chanos & Company, provided the assessment of the failed merger talks.",
+        "context": "Tesla and SpaceX are both high-profile companies often associated with Elon Musk, though they operate as distinct corporate entities in the automotive and aerospace sectors respectively.",
+        "why": "Chanos provided his perspective on the failed merger during an appearance on Bloomberg Money, though the article does not elaborate on the specific strategic or financial reasons behind his assessment.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+      "date": "2026-12-11",
+      "author": "Matthew Griffin and Peyton Forte",
+      "summary": "Airline and cruise line stocks rallied on Friday as falling oil prices sparked investor optimism regarding lower fuel costs. Conversely, energy sector stocks experienced a decline.",
+      "also": [],
+      "brief": {
+        "what": "Airline and cruise line operator stocks surged following a decline in oil prices, while energy producers saw their share prices retreat. The market movement reflects investor expectations that lower oil prices will reduce fuel expenses for transportation companies.",
+        "who": "Airline companies and cruise line operators are the primary beneficiaries of the price shift, while energy producers are the entities experiencing a decline.",
+        "context": "Fuel costs represent a significant operational expense for the aviation and cruise industries, making their profitability highly sensitive to fluctuations in global oil prices.",
+        "why": "The market shift occurred because investors anticipate that lower oil prices will lead to reduced fuel bills for transportation operators, thereby improving their financial outlook.",
+        "next": "The article doesn't say."
+      },
+      "earlier": [
+        {
+          "title": "Energy bills to rise by 26% from January after gas prices surge",
+          "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Stockpickers: Chemring, AJ Bell, Topps Tiles",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a8a8cb6e-5acc-4a75-9c4e-86c8579fa113",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "Financial experts evaluate the investment outlook for Chemring, AJ Bell, and Topps Tiles. The discussion focuses on whether to buy, sell, or hold these specific equities.",
+      "also": [],
+      "brief": {
+        "what": "Market experts are providing investment recommendations for three specific companies: Chemring, AJ Bell, and Topps Tiles.",
+        "who": "Financial experts are the primary actors, acting as analysts to guide investors on portfolio adjustments.",
+        "context": "Investors frequently look to expert analysis to determine the strategic positioning of their holdings in various sectors.",
+        "why": "The article states the experts are discussing these companies to help investors decide whether to buy, sell, or hold their positions this week.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Meta’s Top Accountant Sees the CPA Brief Expanding (and More Jobs Coming)",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/cfo-journal/metas-top-accountant-sees-the-cpa-brief-expanding-and-more-jobs-coming-80212bad?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-11",
+      "author": "Walden Siew",
+      "summary": "Meta’s chief accounting officer anticipates an expansion in the scope of the CPA role as the profession evolves. This shift is expected to drive increased demand for accounting talent.",
+      "also": [],
+      "brief": {
+        "what": "Meta's top accountant suggests that the responsibilities of Certified Public Accountants are broadening, which will likely lead to more job opportunities in the field.",
+        "who": "Meta's chief accounting officer is the primary source discussing the future of the accounting profession.",
+        "context": "The accounting industry is currently navigating shifts in professional requirements and regulatory environments.",
+        "why": "The expansion of the CPA brief is attributed to the evolving nature of the profession and its changing requirements.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Somali military helicopter crashes after supply flight, killing all 13 aboard",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/somalia-bell-412-helicopter-crash-baidoa",
+      "date": "2026-12-11",
+      "author": "Stephen Pope",
+      "summary": "A Somali National Army Bell 412 helicopter crashed in southern Somalia, resulting in the deaths of all 13 individuals on board. The incident occurred following a supply mission to Baidoa due to a reported engine malfunction.",
+      "also": [],
+      "brief": {
+        "what": "A Somali National Army Bell 412 helicopter crashed near War Isho, killing all 13 people on board. The aircraft was returning to Mogadishu after completing a military supply delivery to Baidoa.",
+        "who": "The Somali National Army operated the aircraft, while the Ministry of Defence and Somalia’s civil aviation authority provided details on the incident.",
+        "context": "The crash occurred in the Bay region, an area experiencing recent heavy fighting between federal troops and forces loyal to the former leader of Somalia's South West state.",
+        "why": "According to the Ministry of Defence and the state news agency SONNA, the crew experienced an engine malfunction prior to the crash.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "£7bn",
-          "what": "total investment for the expansion drive"
+          "figure": "13",
+          "what": "total number of people killed in crash"
         }
       ]
     },
@@ -803,384 +786,333 @@
       "url": "https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47?mod=pls_whats_news_us_business_f",
       "date": "2026-12-10",
       "author": "Alison Sider",
-      "summary": "JetBlue is facing significant financial pressure due to rising debt and elevated fuel costs. The airline is attempting a turnaround focused on premium amenities and a new hub in Florida.",
+      "summary": "JetBlue is facing significant financial pressure due to rising debt and elevated fuel costs. The airline is attempting a turnaround by focusing on premium amenities and expanding its Florida hub.",
       "also": [],
       "brief": {
-        "what": "JetBlue is struggling with a heavy debt load and the impact of high fuel prices on its operations. To address these financial challenges, the airline is implementing a turnaround strategy that emphasizes the introduction of first-class amenities and the development of a hub in Florida.",
-        "who": "JetBlue is the primary actor, currently navigating a period of financial instability.",
-        "context": "The airline, previously regarded as an industry darling, is now contending with market headwinds that have disrupted its financial performance.",
-        "why": "The company is facing turbulence because it is burdened by debt and high fuel prices, necessitating a shift in its strategic approach.",
+        "what": "JetBlue is navigating a period of financial instability characterized by a heavy debt load and the impact of high fuel prices. To address these challenges, the carrier is implementing a strategic shift that emphasizes the introduction of first-class amenities and the development of a hub in Florida.",
+        "who": "JetBlue is the primary actor, currently working to stabilize its financial position through a new turnaround strategy.",
+        "context": "The airline, previously regarded as an industry darling, is now contending with market headwinds that have disrupted its operational and financial performance.",
+        "why": "The company is struggling due to the burden of its existing debt and the increased costs associated with fuel, necessitating a pivot in its business model.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "aerospace",
       "importance": 1,
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-      "date": "2026-12-10",
-      "author": "Sandra Erwin",
-      "summary": "The U.S. Space Force is seeking to use its new acquisition structure as a pilot for Pentagon budget reform to gain greater flexibility in moving funds and adjusting technical requirements. The service aims to streamline procurement by delegating decision-making authority to portfolio acquisition executives.",
+      "title": "United Airlines CCO talks about premiumization, AI agent block, A321XLR",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/united-airlines-cco-talks-about-premiumization-ai-agent-block-a321xlr",
+      "date": "2026-12-11",
+      "author": "Miquel Ros",
+      "summary": "United Airlines is focusing on cabin premiumization and fleet flexibility to capture mid-market demand. The carrier is leveraging the new Airbus A321XLR to expand into secondary international markets while maintaining a cautious approach toward third-party AI booking agents.",
       "also": [],
       "brief": {
-        "what": "The Space Force is pushing for budget reforms that would allow officials to move money between programs more easily and grant portfolio acquisition executives (PAEs) greater authority to revise technical requirements. This initiative follows the reorganization of its procurement operations into nine mission areas, which has now reached initial operating capability.",
-        "who": "Chief of Space Operations Gen. Douglas Schiess, Air Force Secretary Troy Meink, and Assistant Secretary Erich Hernandez-Baquero are leading the effort, while the Government Accountability Office provides oversight on budget flexibility.",
-        "context": "The military currently faces a rigid budget structure that allocates funding to individual programs, often limiting the ability to adapt to technological changes. Congressional appropriators have historically resisted requests for expanded authority to redirect funds due to oversight concerns.",
-        "why": "Leadership argues that the Space Force's relatively small size makes it an ideal test case for reforms intended to accelerate the delivery of military capabilities. They aim to reduce organizational barriers and ensure companies have a viable business case for production investments.",
-        "next": "The service plans to align support organizations and demonstrate measurable improvements in delivery speed through November 2027."
+        "what": "United Airlines CCO Andrew Nocella outlined a strategy centered on cabin segmentation, with up to seven product types, and the strategic deployment of the Airbus A321XLR to reach secondary international cities. Additionally, the airline has implemented a temporary block on third-party AI booking agents to evaluate integration risks.",
+        "who": "Andrew Nocella, Chief Commercial Officer of United Airlines, who discussed the company's strategic direction at the CAPA Airline Leader Summit.",
+        "context": "United is navigating a shift toward 'premiumization' to satisfy mid-market demand while balancing its domestic-heavy revenue base with new international route capabilities provided by the A321XLR.",
+        "why": "Nocella stated that cabin segmentation addresses the need for comfort without full business-class costs, while the A321XLR allows for efficient capacity adjustment in seasonal markets. The AI agent block was described as a necessary pause to assess how third-party tools interact with the airline's inventory.",
+        "next": "United plans to release new products and services annually over the next decade and may revise its stance on AI agent access in the future."
       }
     },
     {
       "topic": "aerospace",
       "importance": 1,
-      "title": "A new test for Space Force acquisition",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-      "date": "2026-12-10",
-      "author": "SpaceNews Editor",
-      "summary": "Space Force acquisition chief Erich Hernandez-Baquero discusses strategies to overcome procurement bottlenecks and outlines future timelines for cislunar operations. The conversation highlights the evolving requirements for on-orbit logistics within the military space sector.",
+      "title": "Textron Aviation delivers 500th Cessna Citation Latitude to LUMINAIR",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/textron-aviation-delivers-500th-cessna-citation-latitude-to-luminair",
+      "date": "2026-12-11",
+      "author": "Ian Molyneaux",
+      "summary": "Textron Aviation has delivered its 500th Cessna Citation Latitude business jet to the German operator LUMINAIR. This delivery marks the first time the Latitude model has joined the LUMINAIR fleet.",
       "also": [],
       "brief": {
-        "what": "Space Force acquisition chief Erich Hernandez-Baquero participated in an interview at the Spacepower conference to address current challenges in military space procurement. He specifically identified existing bottlenecks hindering faster acquisition and detailed his vision for future cislunar logistics timelines.",
-        "who": "Erich Hernandez-Baquero, the Space Force acquisition chief, serves as the primary subject, with Mike Gruss of SpaceNews acting as the interviewer.",
-        "context": "The discussion takes place within the broader context of the Space Force's efforts to modernize its acquisition processes and expand its operational reach into cislunar space.",
-        "why": "The interview was conducted to explore the operational and logistical hurdles the Space Force faces when attempting to accelerate the deployment of new space capabilities.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "world",
-      "importance": 1,
-      "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-      "date": "2026-12-10",
-      "author": "Farnaz Fassihi",
-      "summary": "U.S. economic sanctions and a naval blockade have severely disrupted Iran's healthcare system, causing significant shortages and price increases for essential medical supplies.",
-      "also": [],
-      "brief": {
-        "what": "The United States has implemented a campaign of economic pressure against Iran, including a naval blockade and broad sanctions. These measures have resulted in critical shortages and rising costs for vaccines, medicines, and medical treatments.",
-        "who": "The United States is the primary actor driving the economic isolation of Iran, which has directly impacted the Iranian healthcare system.",
-        "context": "Iran's healthcare system, which was once praised for its capabilities, is now struggling to maintain access to basic medical necessities due to external economic constraints.",
-        "why": "The U.S. push to isolate Iran through economic measures and naval activity is the stated cause of the current medical supply crisis.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
-      "date": "2026-12-10",
-      "author": null,
-      "summary": "Global regulators have finalized the Basel III capital requirements, resulting in a $60 billion capital boost for Wall Street banks. This decision follows extensive lobbying efforts by lenders to secure more favorable capital standards.",
-      "also": [],
-      "brief": {
-        "what": "Wall Street banks received a $60 billion capital boost following the finalization of Basel rules. This regulatory shift represents a significant victory for lenders who actively lobbied for less stringent capital requirements.",
-        "who": "Wall Street banks are the primary beneficiaries, while global regulators are the entities responsible for finalizing the Basel standards.",
-        "context": "The Basel rules are international regulatory standards designed to ensure banks maintain sufficient capital to withstand financial stress. These requirements have been the subject of intense negotiation between financial institutions and oversight bodies.",
-        "why": "The adjustment occurred because lenders successfully lobbied regulators to loosen the previously proposed requirements, arguing for more flexible capital standards.",
-        "next": "The article doesn't say."
+        "what": "Textron Aviation delivered its 500th Cessna Citation Latitude to LUMINAIR, a German private jet operator. This aircraft is the first of nine ordered by the company earlier this year.",
+        "who": "Textron Aviation, the manufacturer of the Citation series, and LUMINAIR, a private jet operator that is expanding its fleet.",
+        "context": "LUMINAIR, founded two years ago, currently operates a fleet that includes Dassault Falcon and other Citation models. The company is scaling its operations to serve charter customers across Europe.",
+        "why": "Lannie O’Bannion of Textron Aviation stated the delivery reflects customer confidence in the aircraft's performance and efficiency. LUMINAIR CEO Julia Müller noted that the investment is intended to enhance the experience provided to passengers.",
+        "next": "The remaining eight aircraft from the order are expected to be delivered through 2027."
       },
       "numbers": [
         {
-          "figure": "$60bn",
-          "what": "capital boost provided to Wall Street banks"
+          "figure": "500th",
+          "what": "cumulative number of Cessna Citation Latitude jets delivered"
+        },
+        {
+          "figure": "13",
+          "what": "total number of aircraft currently in service at LUMINAIR"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-10",
-      "author": "Adriano Marchese",
-      "summary": "Empire Company has withdrawn its annual profit outlook, citing increased economic uncertainty and rising operational costs. The parent company of Sobeys and Safeway noted that market volatility has made financial forecasting more difficult.",
-      "also": [],
+      "title": "In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "In-N-Out Burger has begun construction on its first two locations in New Mexico as part of a broader geographic expansion strategy. The chain expects these sites to open by the end of 2027.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Christopher Edwards",
+          "date": "2026-12-10",
+          "title": "New frontier for In-N-Out as California chain breaks ground on expansion to new state",
+          "url": "https://nypost.com/2026/12/10/business/in-n-out-expands-to-new-mexico-with-two-albuquerque-sites/",
+          "note": "The New York Post frames the story by highlighting the move as a 'new frontier' for the California-based chain."
+        }
+      ],
       "brief": {
-        "what": "Empire Company, the parent organization of retail chains including Sobeys, Safeway, and FreshCo, has pulled its annual profit guidance. The company cited a combination of softer consumer confidence, energy-market fluctuations, and persistent pressures regarding transportation, supply-chain, and labor costs as the primary drivers for this decision.",
-        "who": "Empire Company, which operates major grocery retail brands in Canada.",
-        "context": "Companies often provide annual profit outlooks to guide investor expectations, but these forecasts are subject to revision when macroeconomic conditions become unpredictable.",
-        "why": "Empire stated that these economic factors have widened the range of potential financial outcomes for the year, making it necessary to withdraw their previous guidance.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Iceland Foods buys private jet – but it won’t reach new Falklands store",
-      "source": "City AM",
-      "url": "https://www.cityam.com/iceland-foods-buys-private-jet-but-it-wont-reach-new-falklands-store/",
-      "date": "2026-12-10",
-      "author": "Felix Armstrong",
-      "summary": "Iceland Foods has purchased a $50 million Bombardier Global 5500 private jet to support its executive travel needs. Despite the aircraft's advanced capabilities, it lacks the range to reach the company's new Falkland Islands store in a single flight.",
-      "also": [],
-      "brief": {
-        "what": "Iceland Foods has acquired a new Bombardier Global 5500 private jet, valued at $50 million, to replace its aging Challenger 605. While the aircraft offers a 5,900 nautical-mile range, it cannot reach the company's recently opened store in the Falkland Islands without refueling.",
-        "who": "Iceland Foods, led by Lord Richard Walker, purchased the aircraft from Canadian manufacturer Bombardier to facilitate executive travel across its 1,000-plus store estate.",
-        "context": "The company maintains a fleet of private aircraft to manage its sprawling operations, which include over 70 international locations. The purchase follows the opening of a new store in Stanley, Falkland Islands, a move Lord Walker linked to geopolitical tensions regarding the territory.",
-        "why": "Iceland Foods states the jet is a necessary business asset for efficient travel between widespread store locations. A spokesperson noted that the company has utilized executive jets for over two decades and continuously reviews travel options for cost-effectiveness as its international business expands.",
-        "next": "The article doesn't say."
+        "what": "In-N-Out Burger has officially broken ground on its first two restaurants in Albuquerque, New Mexico, marking the company's entry into its 11th state. The chain anticipates these locations will be operational by the end of 2027.",
+        "who": "In-N-Out Burger, led by CEO Lynsi Snyder and Director of Real Estate Matt Loevenguth, is the primary actor driving this expansion.",
+        "context": "The company, founded in 1948, has historically maintained a strong presence in California but has recently moved into states like Washington and Tennessee. This expansion follows a three-year planning period for the New Mexico market.",
+        "why": "The expansion is part of the company's ongoing effort to grow its footprint beyond its West Coast roots while maintaining its quality control standards, which include processing fresh beef at facilities in California and Texas.",
+        "next": "The company is currently eyeing a potential third location in Albuquerque, though a site has not yet been finalized."
       },
       "numbers": [
         {
-          "figure": "$50m",
-          "what": "estimated value of the Global 5500 jet"
+          "figure": "2",
+          "what": "number of new restaurant sites"
         },
         {
-          "figure": "5,900 nautical-mile",
-          "what": "maximum flight range of the Global 5500"
+          "figure": "11th",
+          "what": "state in which the chain operates"
         },
         {
-          "figure": "1,000",
-          "what": "number of store sites in the UK"
-        },
-        {
-          "figure": "70",
-          "what": "number of international locations supplied"
-        },
-        {
-          "figure": "50 per cent",
-          "what": "increase in range over the previous jet"
+          "figure": "299",
+          "what": "number of locations in California"
         }
       ]
     },
     {
-      "topic": "aerospace",
+      "topic": "business",
       "importance": 1,
-      "title": "Southwest Airlines plans Americas' largest airport lounge in Denver as carriers chase high-spending flyers",
+      "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
       "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/lifestyle/southwest-airlines-plans-americas-largest-airport-lounge-denver-carriers-chase-high-spending-flyers",
+      "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing",
       "date": "2026-12-10",
       "author": null,
-      "summary": "Southwest Airlines is pivoting toward the premium travel market by announcing plans to build the largest airport lounge in the Americas at Denver International Airport. The move is part of a broader strategy to capture high-spending flyers through a new partnership with JPMorgan Chase.",
-      "also": [],
+      "summary": "Nvidia CEO Jensen Huang acknowledged that company AI chips were diverted to China and announced a shift to a new compliance-focused business model. Huang also apologized for a personal affair and security lapses regarding his devices during a House Intelligence Committee briefing.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Josh Christenson",
+          "date": "2026-12-10",
+          "title": "Jensen Huang admits ‘Nvidia chips have been diverted to China’ before House Intelligence Committee",
+          "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/",
+          "note": "The New York Post headline focuses specifically on the admission of chip diversion to China, omitting the personal apology aspect highlighted by Fox Business."
+        }
+      ],
       "brief": {
-        "what": "Southwest Airlines is launching the 'Southwest Icon Lounge' network, featuring a 70,000-square-foot flagship facility in Denver scheduled for 2029. This initiative accompanies a shift in the airline's business model, which now includes extra-legroom cabins and a new premium credit card developed with JPMorgan Chase.",
-        "who": "Southwest Airlines is the primary actor, with JPMorgan Chase serving as the financial partner for the new lounge network and credit card program.",
-        "context": "Historically known for a no-frills, budget-friendly model, Southwest is responding to a tightening market for low-cost travel by targeting higher-spending corporate and leisure passengers. This strategy mirrors the successful bank-partnership models utilized by competitors like Delta and American Airlines.",
-        "why": "The airline aims to increase profitability by capturing high-yield travelers and leveraging the lucrative financial engine of co-branded credit cards. Executives stated the large lounge footprint is intended to mitigate the overcrowding issues currently affecting rival airport clubs.",
-        "next": "The airline plans to launch its first Icon Lounge in late 2027, with at least 11 locations planned in total."
+        "what": "Nvidia CEO Jensen Huang admitted that company AI chips were diverted to China and apologized for personal security lapses during a closed-door House Intelligence Committee briefing. To prevent future unauthorized transfers, Nvidia is transitioning to an end-to-end compliance model where the company retains ownership of integrated computer systems supplied to regional cloud providers.",
+        "who": "Jensen Huang, the CEO of Nvidia, is the primary actor, alongside the House Intelligence Committee, which conducted the oversight briefing.",
+        "context": "The briefing addressed congressional concerns regarding export controls and national security, specifically the risk that advanced American technology could be accessed by China despite existing restrictions.",
+        "why": "Huang stated that the diversion of chips jeopardizes national security and that his personal lapses in device security did not meet the standards required of a company leader. He noted that while the global supply chain is complex, it does not excuse unauthorized transfers to Beijing.",
+        "next": "Nvidia will implement its new compliance framework, including physical inspections and proprietary software, for all future regional cloud provider access to its newest-generation Vera Rubin AI systems."
       },
       "numbers": [
         {
-          "figure": "70,000-square-foot",
-          "what": "size of the planned Southwest airport lounge"
-        },
-        {
-          "figure": "$8.4 billion",
-          "what": "Southwest's third quarter 2026 operating revenue"
-        },
-        {
-          "figure": "21.2%",
-          "what": "year-over-year jump in operating revenue"
-        },
-        {
-          "figure": "$231.69",
-          "what": "average fare price for Southwest passengers"
-        },
-        {
-          "figure": "27%",
-          "what": "percentage surge in average fares"
+          "figure": "$1",
+          "what": "the reduced salary for Nvidia CEO Jensen Huang"
         }
       ]
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Markets back hawkish Fed",
+      "title": "Deepseek eyes $250bn IPO amid AI price war",
       "source": "City AM",
-      "url": "https://www.cityam.com/markets-back-hawkish-fed/",
-      "date": "2026-12-10",
-      "author": "Michael Hunter",
-      "summary": "The Federal Reserve raised interest rates by a quarter-point to a range of 4 to 4.25 per cent, signaling a hawkish stance despite political pressure from the White House. Markets reacted positively to the decision, which aims to maintain price stability amid easing oil price concerns.",
+      "url": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
+      "date": "2026-12-11",
+      "author": "Saskia Koopman",
+      "summary": "Chinese AI firm Deepseek is reportedly planning a Shanghai IPO that could value the company at $250bn. This move comes as the company seeks to expand its corporate base amid intensifying global competition and rising infrastructure costs.",
       "also": [],
-      "kind": "analysis",
       "brief": {
-        "what": "The Federal Open Market Committee (FOMC) unanimously voted to increase interest rates by a quarter-point, setting the new range at 4 to 4.25 per cent. This decision occurred despite significant political pressure from President Trump, who had publicly urged the committee to avoid a hike.",
-        "who": "The Federal Open Market Committee (FOMC) and its chair, Kevin Warsh, are the primary actors, alongside President Trump, who attempted to influence the monetary policy decision.",
-        "context": "The Fed is tasked with maintaining price stability and has been responding to high inflation, which was previously exacerbated by surging oil prices and conflict in the Middle East affecting the Strait of Hormuz.",
-        "why": "The FOMC raised rates to tackle inflation in accordance with its mandate, viewing the move as necessary despite political opposition. The committee also signaled the potential for two additional rate hikes in the coming year.",
-        "next": "The Fed will monitor economic conditions, specifically the trend of Brent Crude prices, to determine if future rate hikes remain necessary."
+        "what": "Deepseek is preparing for a potential IPO on Shanghai’s Star Market, aiming for a $250bn valuation. This follows a period of rapid growth where the company previously secured a $90bn valuation after raising 100bn yuan in October.",
+        "who": "Deepseek is the primary actor, a Chinese AI developer competing against American firms like OpenAI and Anthropic.",
+        "context": "The company is navigating a competitive landscape marked by US export controls on advanced chips and a global technology sell-off driven by concerns over AI infrastructure spending. Deepseek previously disrupted the market by offering low-cost AI models, though American rivals are now aggressively competing on price.",
+        "why": "The company intends to use the IPO proceeds to fund research, infrastructure, and recruitment as it attempts to bolster revenues and expand its corporate customer base.",
+        "next": "The company is preparing to file paperwork for a Shanghai listing, with a potential IPO targeted for the middle of next year."
       },
       "numbers": [
         {
-          "figure": "4.25 per cent",
-          "what": "upper end of the base borrowing cost"
+          "figure": "$250bn",
+          "what": "potential valuation for the company's IPO"
         },
         {
-          "figure": "4 per cent",
-          "what": "lower end of the base borrowing cost"
+          "figure": "$90bn",
+          "what": "valuation commanded by the company in October"
+        },
+        {
+          "figure": "100bn yuan",
+          "what": "funding raised by the company in October"
+        },
+        {
+          "figure": "$81.3bn",
+          "what": "amount raised by Anthropic in its flotation"
+        },
+        {
+          "figure": "$1.5 trillion",
+          "what": "valuation of Anthropic during its November flotation"
         }
       ]
     },
     {
-      "topic": "science",
+      "topic": "business",
       "importance": 1,
-      "title": "How to spot a sham scientific society — and protect your reputation",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03758-w",
-      "date": "2026-12-10",
-      "author": "Max Kozlov",
-      "summary": "A Nature investigation has uncovered a network of sham scientific societies that exploit the reputations of established researchers to sell memberships and degrees. These organizations use deceptive tactics, including fake credentials and manipulated digital assets, to mislead universities and individual scientists.",
+      "title": "O2 owner eyes $20bn stock market flotation",
+      "source": "City AM",
+      "url": "https://www.cityam.com/o2-owner-eyes-20bn-stock-market-flotation/",
+      "date": "2026-12-11",
+      "author": "Saskia Koopman",
+      "summary": "Anschutz Entertainment Group is exploring an initial public offering that could value the live entertainment company at approximately $20 billion. The potential listing follows a period of strong financial performance for its flagship O2 Arena venue.",
       "also": [],
       "brief": {
-        "what": "Dozens of interconnected sham scientific societies have been identified for misleading researchers and over 30 universities. These groups leverage the names of prominent scientists without consent to sell memberships and virtual academic degrees.",
-        "who": "The investigation involves Nature reporters, integrity sleuths like Guillaume Cabanac and Henry Dyson, and Michael Chu, who serves as secretariat for the European Academy of Engineering (EAE).",
-        "context": "In an era of generative AI, these organizations create sophisticated websites and use manipulated photographs to build a facade of elite standing, often targeting senior researchers with flattery.",
-        "why": "According to Henry Dyson, these groups exploit prestige as a form of capital to bait researchers into purchasing products. Michael Chu disputes these claims, asserting that the groups are not misleading scientists.",
-        "next": "Experts recommend that researchers verify organizational claims through WHOIS domain searches, historical web archives, and by confirming nominations with known peers."
+        "what": "Anschutz Entertainment Group (AEG) has engaged bankers to evaluate a potential stock market flotation. The company, which owns the O2 Arena and Coachella, is considering this move as investor interest in the live entertainment sector remains high.",
+        "who": "AEG, controlled by billionaire Philip Anschutz, is the primary actor, with the Wall Street Journal reporting on the hiring of bankers for the potential IPO.",
+        "context": "AEG operates a diverse portfolio of sports teams, music festivals, and venues. The company recently renewed a naming rights deal with Virgin Media O2 for its London arena and reported significant growth in its latest financial results.",
+        "why": "The exploration of a listing is driven by growing investor appetite for live entertainment, evidenced by the performance of competitor Live Nation, despite that firm facing regulatory scrutiny regarding market monopolization.",
+        "next": "No final decision on the flotation has been made by the company."
       },
       "numbers": [
         {
-          "figure": "23",
-          "what": "national engineering academies in Euro-CASE association"
+          "figure": "$20bn",
+          "what": "potential valuation of the entertainment group"
         },
         {
-          "figure": "30",
-          "what": "universities misled by sham scientific societies"
+          "figure": "18 per cent",
+          "what": "increase in O2 Arena pre-tax profit"
         },
         {
-          "figure": "7",
-          "what": "Nobel laureates falsely claimed as society founders"
+          "figure": "£148.6m",
+          "what": "revenue generated by the O2 Arena"
+        },
+        {
+          "figure": "2m tickets",
+          "what": "volume of tickets sold by the arena"
+        },
+        {
+          "figure": "30 per cent",
+          "what": "share price increase for rival Live Nation"
+        }
+      ]
+    },
+    {
+      "topic": "environment",
+      "importance": 1,
+      "title": "Opinion | California Proves Port Emission Controls Work",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/opinion/california-proves-port-emission-controls-work-a2b56272?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-11",
+      "author": null,
+      "summary": "A company reports success in treating vessel exhaust to reduce emissions in coastal communities. The initiative demonstrates the effectiveness of port-based environmental controls.",
+      "also": [],
+      "kind": "opinion",
+      "brief": {
+        "what": "A company has successfully treated thousands of vessels to mitigate harmful exhaust emissions. This effort aims to protect the air quality of coastal communities near port operations.",
+        "who": "The unnamed company providing vessel exhaust treatment services.",
+        "context": "Port operations are significant sources of maritime emissions that impact the health and environment of surrounding coastal regions.",
+        "why": "The company states that its treatment processes are effective at protecting coastal communities from breathing ships' exhaust.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Briefing Chat: Live from the world’s biggest AI conference",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "date": "2026-12-11",
+      "author": "Benjamin Thompson",
+      "summary": "Nature's briefing highlights the latest developments in artificial intelligence, ranging from research ethics to the integration of humanoid robots in surgical procedures.",
+      "also": [],
+      "brief": {
+        "what": "The Nature briefing covers a broad spectrum of AI-related developments, including the potential for AI to assist in climate emission reductions and the achievement of a surgical first by humanoid robots.",
+        "who": "Nature, an academic journal, acts as the publisher of this briefing, which references various AI researchers and organizations like Anthropic.",
+        "context": "The briefing serves as a digest for science news, focusing on the intersection of AI, robotics, and academic research.",
+        "why": "The content is curated to inform readers about the rapid evolution of AI technology, the ethical concerns of researchers regarding loss of control, and the geopolitical tensions affecting international scientific conferences.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "date": "2026-12-11",
+      "author": "Davide Castelvecchi",
+      "summary": "While artificial intelligence has recently solved several long-standing mathematical problems, researchers are identifying complex challenges that remain beyond its current reach. Mathematicians are exploring whether AI can eventually crack deep-seated puzzles like the inverse Galois problem and the twin primes conjecture.",
+      "also": [],
+      "kind": "analysis",
+      "brief": {
+        "what": "Artificial intelligence is rapidly solving historical mathematical problems, including recent progress on the Riemann hypothesis and prime number gaps. However, significant challenges persist, such as the inverse Galois problem, where progress has stalled for decades despite recent AI-assisted efforts to identify specific Galois groups.",
+        "who": "Key actors include mathematicians like Jean-Pierre Serre, Rachel Pries, and Julia Stadlmann, alongside tech firms Anthropic, OpenAI, and Axiom Math.",
+        "context": "Mathematics is undergoing a shift as AI models demonstrate the ability to tackle problems previously thought to be too difficult for computational approaches, leading to a race between human researchers and automated systems.",
+        "why": "AI is being applied to these problems because of its capacity to process complex calculations and identify patterns, though some mathematicians argue that human intuition and the ability to fall in love with new problems remain essential to the field.",
+        "next": "Mathematicians and AI firms continue to compete and collaborate to reduce prime gaps and seek general proofs for symmetry groups, with experts like Serre expressing optimism that AI could eventually provide the necessary breakthroughs."
+      },
+      "numbers": [
+        {
+          "figure": "10,200,960",
+          "what": "number of symmetries in the M23 group"
+        },
+        {
+          "figure": "70,000,000",
+          "what": "maximum fixed gap between prime number pairs"
+        },
+        {
+          "figure": "240",
+          "what": "reduced gap between prime number pairs"
+        },
+        {
+          "figure": "212",
+          "what": "further reduced gap between prime number pairs"
+        },
+        {
+          "figure": "186",
+          "what": "prime gap proof announced by OpenAI"
         }
       ]
     },
     {
       "topic": "aerospace",
       "importance": 1,
-      "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7",
-      "date": "2026-12-10",
-      "author": "Jia Li",
-      "summary": "A carbon engineer describes how interdisciplinary collaboration with astronauts enabled the deployment of a space-based camera to monitor greenhouse-gas emissions. The project utilizes the Tiangong space station to track industrial pollution with high spatial resolution.",
-      "also": [],
-      "kind": "analysis",
-      "brief": {
-        "what": "Researchers are using the Tianyun camera, also known as the Multi-Spectral Imaging Carbon Observatory (MUSICO), mounted on the Tiangong space station to monitor carbon dioxide, methane, and aerosols. The instrument, which orbits Earth 16 times a day at an altitude of 400 kilometres, provides 100-metre spatial resolution to identify specific industrial emission sources.",
-        "who": "The author, a carbon engineer, collaborated with Hong Kong astronaut Lai Ka-ying and teams at the Hong Kong University of Science and Technology to develop the project, which was funded by the Hong Kong Innovation and Technology Commission.",
-        "context": "Traditional ground-based monitoring of power stations and steelworks is costly and slow. The author argues that systemic changes are needed to better fund and promote interdisciplinary research, which currently often relies on chance encounters between scientists in different fields.",
-        "why": "The author states that this collaboration was necessary to overcome the limitations of investigating greenhouse-gas emissions one site at a time, allowing for more efficient identification of sites suitable for carbon capture technology.",
-        "next": "The author urges governments and funders to promote interdisciplinary collaborations more systematically to replicate the success of this space-research project."
-      },
-      "numbers": [
-        {
-          "figure": "16 times a day",
-          "what": "frequency of the camera orbiting Earth"
-        },
-        {
-          "figure": "100 metres",
-          "what": "spatial resolution of the Tianyun camera"
-        },
-        {
-          "figure": "400 kilometres",
-          "what": "altitude of data collection above Earth"
-        }
-      ]
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "What’s a Nobel prize really worth?",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03850-1",
-      "date": "2026-12-10",
-      "author": "Elliot Yates",
-      "summary": "The monetary value of a Nobel prize is subject to significant fluctuations due to inflation, investment performance, and varying international tax regulations. While the current award is 12 million Swedish kronor, the actual take-home amount for laureates depends on how the prize is divided and their local tax jurisdiction.",
-      "also": [],
-      "kind": "analysis",
-      "brief": {
-        "what": "Nobel laureates in physics, chemistry, and medicine are receiving prizes currently valued at 12 million Swedish kronor (US$1.2 million). The actual financial benefit varies based on how the prize is split among recipients and the tax laws of their home countries.",
-        "who": "The Nobel Foundation manages the prize funds, while laureates like Francis Halzen and Karl Deisseroth are among the recipients affected by these financial variables.",
-        "context": "The Nobel prize fund was established in 1895 with 31 million kronor. Over the decades, the prize's purchasing power has been impacted by world wars, inflation, and global financial crises, leading the foundation to adjust award amounts to protect its capital.",
-        "why": "The foundation adjusts prize amounts based on the performance of its invested funds, which are subject to global economic conditions. Additionally, tax liabilities vary by country, with the United States being noted as a jurisdiction where prize money is often taxed.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "12 million Swedish krono",
-          "what": "current cash value of a Nobel prize"
-        },
-        {
-          "figure": "US$1.2 million",
-          "what": "approximate current value of a Nobel prize"
-        },
-        {
-          "figure": "31 million kronor",
-          "what": "original value of Alfred Nobel's estate"
-        },
-        {
-          "figure": "150,782 kronor",
-          "what": "cash prize value in 1901"
-        },
-        {
-          "figure": "2.2 billion kronor",
-          "what": "inflation-adjusted value of the original estate"
-        }
-      ]
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41586-026-11296-8",
-      "date": "2026-12-09",
-      "author": "Zhoucheng Xu",
-      "summary": "Researchers have developed a stabilized perovskite/silicon tandem solar cell that significantly boosts efficiency and durability for vehicle-integrated photovoltaics. This breakthrough could extend the daily driving range of electric SUVs and heavy-duty vehicles by up to 38.5 kilometers.",
-      "also": [],
-      "brief": {
-        "what": "Scientists demonstrated a positional-selective molecular enrichment strategy using the additive 2-(2,6-dichlorophenylamino)-2-imidazoline to stabilize wide-bandgap perovskite/silicon tandem solar cells. This method achieved 34.63% efficiency in small cells and 28.01% in large-area modules, while maintaining high performance under rigorous mechanical and environmental stress tests.",
-        "who": "Researchers led by the study authors who identified the molecular additive to regulate crystallization and suppress halide segregation.",
-        "context": "Vehicle-integrated photovoltaics (VIPV) are limited by the efficiency ceilings of single-junction silicon and the instability of perovskite materials under automotive conditions. Tandem cells combine materials to exceed these limits but have historically struggled with operational degradation.",
-        "why": "The researchers state that the additive acts as a transient kinetic growth modulator, promoting oriented crystallization and redistributing to interfaces to optimize energy-level alignment and prevent halide-ion migration.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "34.63%",
-          "what": "certified power conversion efficiency of tandem cells"
-        },
-        {
-          "figure": "28.01%",
-          "what": "certified efficiency of a large-area tandem module"
-        },
-        {
-          "figure": "38.5 km d −1",
-          "what": "predicted average range extension for heavy-duty vehicles"
-        },
-        {
-          "figure": "20.2 km d −1",
-          "what": "predicted average range extension for sport utility vehicles"
-        },
-        {
-          "figure": "1.19 kWh m −2 d −1",
-          "what": "energy delivery rate of the on-vehicle module"
-        }
-      ]
-    },
-    {
-      "topic": "culture",
-      "importance": 1,
-      "title": "Promoter plans to rekindle infamous Fyre Festival in Fiji",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/a1b1fce7-8c94-4823-b202-bbb258c27e55?syn-25a6b1a6=1",
+      "title": "Boeing to lay off hundreds of workers",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/lifestyle/boeing-lay-off-hundreds-workers",
       "date": "2026-12-10",
       "author": null,
-      "summary": "The organizer of the 2017 Fyre Festival is planning a revival of the event in Fiji. The original festival gained notoriety for leaving attendees stranded and without adequate food.",
+      "summary": "Boeing has issued layoff notices to nearly 500 employees as part of a broader plan to reduce its commercial airplanes division workforce by 5%. The company maintains that these cuts will not hinder its production targets for the 737 Max.",
       "also": [],
       "brief": {
-        "what": "The promoter behind the 2017 Fyre Festival is attempting to relaunch the event in Fiji. The original festival, which took place in the Bahamas, became infamous for failing to provide promised accommodations and sustenance to attendees.",
-        "who": "The unnamed promoter of the Fyre Festival is the primary actor behind the planned revival.",
-        "context": "The 2017 event was widely publicized and subsequently documented in a Netflix film, which highlighted the logistical failures and the resulting chaos for those who traveled to the Bahamas.",
-        "why": "The article does not explicitly state the motivation behind the decision to rekindle the festival.",
-        "next": "The article doesn't say."
-      }
+        "what": "Boeing has initiated layoffs for nearly 500 engineers, technical workers, and machinists. This action is part of a larger strategy to cut approximately 2,500 jobs, representing 5% of the company's commercial airplanes division.",
+        "who": "Boeing is the primary actor, with affected staff represented by the Society of Professional Engineering Employees in Aerospace and the International Association of Machinists and Aerospace Workers District 751.",
+        "context": "Boeing is currently navigating production bottlenecks and financial recovery efforts that require increased output of its 737 Max jetliners. The company is attempting to balance these production goals with necessary adjustments to its workforce and operational costs.",
+        "why": "Boeing stated the layoffs are necessary to adjust production schedules, lower aircraft output, and strengthen its long-term financial position. The company maintains that it is prioritizing the production and support staff required to meet customer commitments and rate increases.",
+        "next": "Affected employees will continue to be paid through Feb. 12, and Boeing is providing outplacement services and layoff benefits to support the transition."
+      },
+      "numbers": [
+        {
+          "figure": "nearly 500",
+          "what": "number of workers receiving layoff notices"
+        },
+        {
+          "figure": "332",
+          "what": "members of the Society of Professional Engineering Employees in Aerosp"
+        },
+        {
+          "figure": "152",
+          "what": "members of the International Association of Machinists and Aerospace W"
+        },
+        {
+          "figure": "2,500",
+          "what": "total jobs Boeing plans to cut in its commercial airplanes division"
+        },
+        {
+          "figure": "5%",
+          "what": "percentage of the commercial airplanes division workforce being reduce"
+        }
+      ]
     }
   ]
 }
