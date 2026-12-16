@@ -1,15 +1,15 @@
 [
  {
-  "title": "Three people injured after planes clip tails at JFK airport in New York",
-  "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
+  "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
+  "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+  "source": "The Guardian",
   "date": "2026-12-15"
  },
  {
-  "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-  "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
   "source": "BBC News",
-  "date": "2026-12-12"
+  "date": "2026-12-16"
  },
  {
   "title": "General Atomics revives MQ-9 Reaper production after Iran war losses",
@@ -18,10 +18,28 @@
   "date": "2026-12-15"
  },
  {
+  "title": "Is Christmas more expensive this year?",
+  "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "US signs trade deals with Vietnam and India at G20",
+  "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "date": "2026-12-15"
+ },
+ {
   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
   "source": "BBC News",
   "date": "2026-12-15"
+ },
+ {
+  "title": "Austrian Airlines to launch Seoul and Perth, first European nonstop to Australia",
+  "url": "https://www.aerotime.aero/articles/austrian-airlines-to-launch-seoul-and-perth-first-european-nonstop-to-australia",
+  "source": "AeroTime",
+  "date": "2026-12-16"
  },
  {
   "title": "Boeing 777X faces fresh setback after GE9X engine fix fails testing",
@@ -42,34 +60,34 @@
   "date": "2026-12-14"
  },
  {
-  "title": "Trump to Be Deposed in BBC Case in January",
-  "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
+  "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+  "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+  "source": "Al Jazeera",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+  "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
   "source": "The New York Times",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-  "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "date": "2026-12-15"
- },
- {
-  "title": "Davidoff-maker Imperial stubs out initial takeover interest",
-  "url": "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/",
+  "title": "Lisa Nandy waves through BT’s £400m Talktalk rescue",
+  "url": "https://www.cityam.com/government-waves-through-bts-400m-talktalk-rescue/",
   "source": "City AM",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
-  "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+  "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
+  "url": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?mod=pls_whats_news_us_business_f",
+  "source": "Wall Street Journal",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades",
+  "url": "https://www.ft.com/content/bf4fa491-4847-4cec-ae28-11639b5f7e8a?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-12-15"
- },
- {
-  "title": "Astrazeneca picks up rare disease biotech Rhythm for up to $11.2bn",
-  "url": "https://www.cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn/",
-  "source": "City AM",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
   "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
@@ -78,105 +96,87 @@
   "date": "2026-12-16"
  },
  {
-  "title": "Two Passenger Jets Collide on Taxiway at JFK Airport",
-  "url": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=pls_whats_news_us_business_f",
+  "title": "Energy Department backs world’s largest enhanced geothermal project with $4 billion loan",
+  "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4835830/energy-department-largest-geothermal-project-utah/",
+  "source": "Washington Examiner",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Nvidia stock halves from October’s record high",
+  "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
+  "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?mod=pls_whats_news_us_business_f",
   "source": "Wall Street Journal",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
-  "url": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+  "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+  "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
   "source": "The New York Times",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Bank Indonesia Faces Another Tough Rate Call on Weak Rupiah, Poor Sentiment",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/bank-indonesia-faces-another-tough-rate-call-on-weak-rupiah-poor-sentiment",
+  "title": "Alphabet, Meta Drag Communication Services to Worst Year Since 2022",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/alphabet-meta-drag-communication-services-to-worst-year-since-2022",
   "source": "Bloomberg",
   "date": "2026-12-16"
  },
  {
-  "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+  "title": "JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown",
   "source": "Bloomberg",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Disney World and the paradox at the heart of America’s economy",
-  "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
-  "source": "The Economist",
-  "date": "2026-12-15"
- },
- {
-  "title": "Asian Stocks Decline on Fed, AI Trade Concerns: Markets Wrap",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+  "title": "Bloomberg Brief 12/16/2026",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
   "source": "Bloomberg",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "The Big Switcheroo in Markets This Year",
-  "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+  "title": "Egypt’s Next Steps Closely Watched by Investors as IMF Deal Ends",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/egypt-s-next-steps-closely-watched-by-investors-as-imf-deal-ends",
   "source": "Bloomberg",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Europe’s banks measure up to America’s better than you might think",
-  "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-  "source": "The Economist",
-  "date": "2026-12-15"
- },
- {
-  "title": "DoorDash Merger Attracts Scrutiny From Congressional Democrats",
-  "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?mod=pls_whats_news_us_business_f",
+  "title": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
+  "url": "https://www.wsj.com/business/deals/first-majestic-silver-to-acquire-endeavour-silver-in-2-6-billion-stock-deal-eafbad5b?mod=pls_whats_news_us_business_f",
   "source": "Wall Street Journal",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-  "url": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=pls_whats_news_us_business_f",
-  "source": "Wall Street Journal",
-  "date": "2026-12-15"
- },
- {
-  "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
-  "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-15"
- },
- {
-  "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
-  "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=pls_whats_news_us_business_f",
-  "source": "Wall Street Journal",
-  "date": "2026-12-15"
- },
- {
-  "title": "If the AI boom is going to unravel, now would be a good time",
-  "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-15"
- },
- {
-  "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
-  "url": "https://www.nature.com/articles/d41586-026-04088-7",
+  "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+  "url": "https://www.nature.com/articles/d41586-026-04044-5",
   "source": "Nature",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Who gets trusted access to frontier AI during a disease outbreak?",
-  "url": "https://www.nature.com/articles/d41586-026-04086-9",
-  "source": "Nature",
-  "date": "2026-12-15"
- },
- {
-  "title": "UK government scraps low-emissions hydrogen target",
-  "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+  "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
+  "url": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
   "source": "Financial Times",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  {
-  "title": "Books Became His Mentors. As CEO, He Still Turns to One Author.",
-  "url": "https://www.wsj.com/articles/books-became-his-mentors-as-ceo-he-still-turns-to-one-author-852ef7c1?mod=pls_whats_news_us_business_f",
+  "title": "AI and responsibility: who shoulders the burden?",
+  "url": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
+  "source": "Financial Times",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
+  "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?mod=pls_whats_news_us_business_f",
   "source": "Wall Street Journal",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
+ },
+ {
+  "title": "RFK Jr. releases educational book The Magic Tablet",
+  "url": "https://www.washingtonexaminer.com/policy/healthcare/4835835/rfk-jr-educational-book-the-magic-tablet/",
+  "source": "Washington Examiner",
+  "date": "2026-12-16"
  }
 ]
