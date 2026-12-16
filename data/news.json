@@ -1,202 +1,182 @@
 {
-  "generated": "2026-12-14",
-  "window": "2026-12-07 to 2026-12-14",
+  "generated": "2026-12-16",
+  "window": "2026-12-09 to 2026-12-16",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-14",
-    "label": "Mon 14 Dec · change on the day",
+    "asof": "2026-12-16",
+    "label": "Wed 16 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "6,984.58",
-        "change": "-1.15%"
+        "value": "6,893.46",
+        "change": "-1.30%"
       },
       {
         "name": "Dow",
-        "value": "48,499.55",
-        "change": "-1.01%"
+        "value": "47,713.51",
+        "change": "-1.62%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,308.749",
-        "change": "-1.18%"
+        "value": "23,106.427",
+        "change": "-0.87%"
       },
       {
         "name": "CAC 40",
-        "value": "8,216.08",
-        "change": "-0.17%"
+        "value": "8,124.02",
+        "change": "-1.12%"
       },
       {
         "name": "DAX",
-        "value": "25,358.32",
-        "change": "+0.17%"
+        "value": "25,141.77",
+        "change": "-0.85%"
       },
       {
         "name": "Brent oil",
-        "value": "$84.61",
-        "change": "-0.19%"
+        "value": "$83.17",
+        "change": "UNCH"
       },
       {
         "name": "US 10-yr yield",
-        "value": "4.847%",
-        "change": "-0.04 pt"
+        "value": "4.827%",
+        "change": "-0.01 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.0741",
-        "change": "-0.3803%"
+        "value": "1.0759",
+        "change": "-0.0279%"
       }
     ]
   },
   "week": [
     {
-      "text": "A global Microsoft cloud outage disrupted airline operations, causing hundreds of flight cancellations including over 280 for IndiGo, while a separate cyberattack exploited a Microsoft software flaw to target NASA and other US agencies.",
+      "text": "Two commercial aircraft collided on the tarmac at JFK airport, resulting in minor injuries to three people. Meanwhile, labor strikes across France, Belgium, and Spain are expected to cause further disruptions to European airport operations.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-        "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/",
-        "https://www.cityam.com/nasa-latest-victim-of-cyber-spree-as-hackers-exploit-microsoft-flaw/"
+        "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+        "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=pls_whats_news_us_business_f",
+        "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html"
       ]
     },
     {
-      "text": "OpenAI has released unverified preprints claiming to solve major mathematical problems like the Riemann hypothesis, following a broader trend where AI models are increasingly tackling research-level mathematical challenges.",
+      "text": "President Trump is scheduled to provide seven hours of sworn testimony in January regarding a defamation lawsuit filed by the BBC. Additionally, the White House is pursuing the termination of Federal Reserve governor Lisa Cook despite a previous court ruling.",
       "urls": [
-        "https://www.nature.com/articles/d41586-026-04090-z",
-        "https://www.nature.com/articles/d41586-026-04079-8"
+        "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
+        "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
       ]
     },
     {
-      "text": "Meta resolved a widespread technical outage affecting its platforms, while Ryanair and Jet2 confirmed a data breach at their third-party payment processor, Apexx, impacting over 575,000 passengers.",
+      "text": "AstraZeneca has agreed to acquire biotech firm Rhythm Pharmaceuticals for up to $11.2 billion to expand its rare disease portfolio. In other corporate news, Imperial Brands is reviewing a potential takeover bid from Altria and Japan Tobacco.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        "https://www.cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn/",
+        "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/"
       ]
     },
     {
-      "text": "President Trump announced a forthcoming trade deal with India to be signed at the G20 summit, where Canadian and Mexican officials are also meeting to discuss trade as negotiations with the U.S. remain stalled.",
+      "text": "General Atomics is restarting MQ-9 Reaper production to replenish US Air Force fleets, while Boeing's 777X program faces delays following a failed test of the GE9X engine. Separately, Tesla has received regulatory approval to deploy its assisted driving software across the European Union.",
       "urls": [
-        "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/",
-        "https://www.bloomberg.com/news/articles/2026-12-14/canadian-mexican-trade-officials-meet-at-g20-as-us-talks-stall"
+        "https://www.aerotime.aero/articles/general-atomics-mq-9-reaper-production-restart-iran",
+        "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails",
+        "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1"
       ]
     },
     {
-      "text": "BP is exiting the North Sea through a $3.6 billion sale to Serica Energy, while the UK government has adjusted sustainable aviation fuel mandates following industry pressure.",
+      "text": "Ryanair and Jet2 are notifying passengers after a data breach at payment processor Apexx affected over 500,000 individuals. Concurrently, Trump Media shareholders have approved a merger with nuclear fusion developer TAE Technologies.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-        "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1"
+        "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
       ]
     }
   ],
   "watch": [
     {
-      "date": "2027-12-31",
-      "when": "End of next year",
-      "label": "BP expected to complete North Sea asset sale and cease production",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+      "date": "2026-12-24",
+      "when": "",
+      "label": "Deadline for Imperial Brands takeover offers",
+      "url": "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/"
     },
     {
-      "date": "2027-12-14",
-      "when": "Within a year",
-      "label": "Israel's independent state commission to publish interim report on Oct 7 inquiry",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+      "date": "2027-01-05",
+      "when": "",
+      "label": "Deadline to finalize logistics for Trump BBC deposition",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2027-01-01",
+      "when": "January",
+      "label": "Trump deposition in BBC defamation case",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html"
+    },
+    {
+      "date": "2027-05-03",
+      "when": "",
+      "label": "Trial date for BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2027-06-30",
+      "when": "First half of 2027",
+      "label": "Expected close of AstraZeneca-Rhythm acquisition",
+      "url": "https://www.cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn/"
+    },
+    {
+      "date": "2027-12-31",
+      "when": "2027",
+      "label": "Boeing 777X first delivery target",
+      "url": "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails"
     }
   ],
   "items": [
     {
-      "topic": "business",
+      "topic": "aerospace",
       "importance": 3,
-      "title": "Trump to sign trade deal with India following months of tense negotiations",
-      "source": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/",
-      "date": "2026-12-14",
-      "author": "Christian Datoc",
-      "summary": "President Donald Trump announced he will sign a trade agreement with India during the G20 summit in Florida. The deal follows months of negotiations between the two nations.",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "Two commercial aircraft collided on the tarmac at John F. Kennedy International Airport, resulting in minor injuries to three people. Operations at the airport remain unaffected by the incident.",
       "also": [
-        {
-          "source": "Bloomberg",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "US Signs $500 Billion Trade Deal With India at G20",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/us-signs-500-billion-trade-deal-with-india-at-g20-video",
-          "note": "Bloomberg frames the story by highlighting a specific $500 billion valuation for the deal."
-        },
         {
           "source": "The New York Times",
-          "author": "Vjosa Isai",
-          "date": "2026-12-12",
-          "title": "Canada and India Reach Sweeping Trade Deal",
-          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "note": "The New York Times frames the story by reporting on a trade deal involving Canada and India instead of the United States."
+          "author": "Patrick McGeehan and Yan Zhuang",
+          "date": "2026-12-15",
+          "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+          "note": "The New York Times headline emphasizes the collision as the primary event, while The Guardian focuses on the location and the specific nature of the ground-based accident."
+        },
+        {
+          "source": "The Guardian",
+          "author": "Richard Luscombe",
+          "date": "2026-12-15",
+          "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport"
         }
       ],
       "brief": {
-        "what": "President Donald Trump confirmed he will sign a trade deal with India on the sidelines of the G20 summit in Florida. The announcement followed the conclusion of the summit's first plenary session, which experienced a delay of 90 minutes.",
-        "who": "President Donald Trump is the primary actor, confirming the signing of the agreement.",
-        "context": "The agreement comes after months of tense negotiations between the United States and India.",
-        "why": "The article does not explicitly state the underlying reasons for the trade deal, noting only that it follows months of tense negotiations.",
-        "next": "The president will sign the trade deal on the sidelines of the G20 summit."
-      },
-      "numbers": [
-        {
-          "figure": "90 minutes",
-          "what": "time the first plenary session was delayed"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 3,
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "Meta has resolved a widespread technical outage that disrupted Facebook, Instagram, and WhatsApp services globally. The incident impacted business operations and advertising tools, highlighting the risks of reliance on centralized digital infrastructure.",
-      "also": [
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-          "note": "Al Jazeera focuses on the restoration of services."
-        },
-        {
-          "source": "City AM",
-          "author": "Samuel Norman",
-          "date": "2026-12-14",
-          "title": "Meta ‘having trouble’ as thousands report Instagram and Whatsapp outages",
-          "url": "https://www.cityam.com/meta-having-trouble-as-thousands-report-instagram-and-whatsapp-outages/",
-          "note": "City AM highlights the specific trouble reported by thousands of users."
-        },
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "Meta's Instagram, Facebook and WhatsApp hit by global service outage",
-          "url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage",
-          "note": "Fox Business emphasizes the global scale of the service outage."
-        }
-      ],
-      "brief": {
-        "what": "Meta platforms including Facebook, Instagram, and WhatsApp experienced a global outage, with Downdetector recording over 30,000 user reports. The disruption affected consumer access and business-critical tools, such as advertising and marketing platforms, for several hours.",
-        "who": "Meta is the primary actor, with its spokesperson confirming a technical issue within an internal system. Users, particularly in India, and industry analysts like Paolo Pescatore are also involved as observers of the economic impact.",
-        "context": "The outage occurred amid a trend of high-profile service disruptions, such as recent issues with Microsoft services. India serves as Meta's largest market by user base and a key growth engine for its advertising and AI business.",
-        "why": "Meta attributed the disruption to an internal technical issue, though it did not provide specific details. Analysts suggest the event underscores the vulnerability of economic and social activity being concentrated within a small pool of platforms.",
+        "what": "A Delta Connection CRJ-900 and an El Al Boeing 787 collided on the tarmac at JFK airport, causing minor injuries to three individuals. Despite the collision, all 310 passengers safely disembarked and returned to the terminal with no reported flight disruptions.",
+        "who": "The incident involved a Delta Connection CRJ-900 operated by Endeavor Air and a Boeing 787 owned by El Al, with the New York Port Authority managing the response.",
+        "context": "The collision occurred during ground operations as the Delta Connection flight was pushing back from the gate. The cause of the incident remains under investigation.",
+        "why": "The article does not state the cause of the collision, noting only that the incident is currently unclear.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "30,000",
-          "what": "reports of issues received by Downdetector"
+          "figure": "310",
+          "what": "total passengers on both planes"
         },
         {
-          "figure": "54%",
-          "what": "reported decline in daily sales for a user"
+          "figure": "3",
+          "what": "people who received minor injuries"
         },
         {
-          "figure": "500 million",
-          "what": "monthly active Indian users for Meta platforms"
+          "figure": "70-90",
+          "what": "passenger seating capacity of CRJ-900"
+        },
+        {
+          "figure": "200",
+          "what": "minimum passenger capacity of Boeing 787"
         }
       ]
     },
@@ -208,7 +188,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-12",
       "author": null,
-      "summary": "Ryanair and Jet2 have confirmed a data breach at third-party payment processor Apexx, affecting the personal information of over 575,000 passengers. While most compromised data involves contact details and booking references, a small number of customers had their payment information accessed.",
+      "summary": "Ryanair and Jet2 are among several companies impacted by a data breach at third-party payment processor Apexx, affecting over 500,000 passengers. While most compromised data involves contact information, a small number of customers had payment details accessed.",
       "also": [
         {
           "source": "AeroTime",
@@ -216,7 +196,7 @@
           "date": "2026-12-13",
           "title": "Cyberattacks put airline passenger data at risk across Europe",
           "url": "https://www.aerotime.aero/articles/cyberattacks-put-airline-passenger-data-at-risk-across",
-          "note": "AeroTime frames the story as a broader European industry risk, while Fox Business emphasizes the scale of the breach across multiple budget airlines."
+          "note": "AeroTime frames the story as a broader European risk, while Fox Business emphasizes the total volume of affected passengers across the budget airline sector."
         },
         {
           "source": "Fox Business",
@@ -227,80 +207,137 @@
         }
       ],
       "brief": {
-        "what": "A cyber-security incident at payment service provider Apexx resulted in the exposure of personal data for approximately 575,000 passengers across Ryanair, Jet2, and Virgin Atlantic. While the majority of affected individuals had only contact details and booking references compromised, 23 Jet2 customers experienced unauthorized access to their payment information.",
-        "who": "The primary actors include the airlines Ryanair, Jet2, and Virgin Atlantic, alongside their third-party payment processor, Apexx, which identified and contained the security incident.",
-        "context": "This breach occurs amid a global surge in cyber-attacks targeting various sectors, including government bodies, retail, and aviation, with experts noting that even non-financial data can be leveraged by criminals to construct sophisticated impersonation scams.",
-        "why": "Apexx confirmed it identified a security incident affecting its systems, which it subsequently contained. Ryanair stated the breach occurred within the third-party platform and did not impact the airline's internal IT systems.",
-        "next": "Ryanair has halted payment processing through Apexx pending a full resolution, and all affected airlines are notifying customers and implementing protective measures."
+        "what": "A security incident at third-party payment service Apexx resulted in the compromise of personal data for approximately 575,000 passengers across Ryanair and Jet2. While Ryanair reported no payment information was accessed, Jet2 confirmed that 23 of its customers had their payment details exposed.",
+        "who": "Apexx is the payment processor where the breach occurred, while Ryanair, Jet2, and Virgin Atlantic are the affected airlines.",
+        "context": "The aviation industry is facing a wave of cyber-security incidents, including a separate breach at Changi Airport involving 1.7 million records and ongoing threats to various global organizations.",
+        "why": "Apexx identified a security incident affecting its systems and stated it acted immediately to contain the breach. Experts note that even non-financial data can be exploited by scammers to create convincing impersonation attacks.",
+        "next": "Ryanair has halted payment processing through Apexx pending a full resolution, while affected airlines are notifying customers and implementing protective measures."
       },
       "numbers": [
         {
-          "figure": "575,000",
-          "what": "total passengers affected at Ryanair and Jet2"
+          "figure": "500,000 passengers",
+          "what": "Ryanair customers affected by the data breach"
         },
         {
-          "figure": "500,000",
-          "what": "Ryanair passengers with compromised personal information"
+          "figure": "75,000 customers",
+          "what": "Jet2 passengers impacted by the incident"
         },
         {
-          "figure": "75,000",
-          "what": "Jet2 customers with impacted personal data"
+          "figure": "1.7 million passengers",
+          "what": "Data stolen in a separate Changi airport hack"
         },
         {
-          "figure": "23",
-          "what": "Jet2 customers who had payment details accessed"
+          "figure": "23 customers",
+          "what": "Jet2 passengers who had payment details accessed"
         },
         {
-          "figure": "100",
-          "what": "Virgin Atlantic customers affected by the breach"
+          "figure": "100 customers",
+          "what": "Virgin Atlantic passengers affected by the breach"
         }
       ]
     },
     {
-      "topic": "markets",
-      "importance": 2,
-      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "date": "2026-12-14",
-      "author": "Gaya Gupta",
-      "summary": "The White House is conducting a closed-door hearing to pursue the termination of Federal Reserve governor Lisa Cook following a Supreme Court ruling that her initial firing was illegal. Cook’s legal team argues the lack of criminal charges from the Department of Justice demonstrates the administration's case lacks legal standing.",
+      "topic": "aerospace",
+      "importance": 3,
+      "title": "General Atomics revives MQ-9 Reaper production after Iran war losses",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/general-atomics-mq-9-reaper-production-restart-iran",
+      "date": "2026-12-15",
+      "author": "Clement Charpentreau",
+      "summary": "General Atomics is self-funding a $600 million restart of its MQ-9A Reaper production line to replenish US Air Force fleets depleted during combat operations against Iran. The company aims to position the upgraded Block 10 variant as a cost-effective alternative to the military's planned next-generation drone program.",
       "also": [
         {
-          "source": "The New York Times",
-          "author": "Colby Smith",
-          "date": "2026-12-14",
-          "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-          "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-          "note": "The New York Times frames the story by emphasizing the 'fresh scrutiny' and the 'ambush' concerns raised by Cook's lawyers."
-        },
-        {
-          "source": "The New York Times",
-          "author": "Tony Romm and Colby Smith",
-          "date": "2026-12-11",
-          "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
-          "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-          "note": "NPR frames the story by juxtaposing the hearing with the president's attendance at the G20 summit."
-        },
-        {
-          "source": "NPR",
-          "author": "Brittney Melton",
-          "date": "2026-12-14",
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+          "source": "Wall Street Journal",
+          "author": "Marcus Weisgerber",
+          "date": "2026-12-15",
+          "title": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+          "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headline emphasizes the specific connection between the production restart and the losses incurred during the Iran war."
         }
       ],
       "brief": {
-        "what": "The White House held a closed-door hearing regarding the potential removal of Federal Reserve governor Lisa Cook, despite a Supreme Court ruling that her previous termination was illegal due to a lack of procedural protections. While the administration previously claimed a criminal referral was submitted to the Department of Justice, they recently clarified there is no active criminal investigation.",
-        "who": "Lisa Cook is the Federal Reserve governor facing removal efforts; Donald Trump is the president leading the push to oust her; Abbe Lowell is Cook's lawyer; Bill Pulte is the Federal Housing Finance Agency director who initiated the mortgage fraud allegations.",
-        "context": "The Federal Reserve was established by Congress in 1913 as an independent, non-partisan institution. Historically, U.S. presidents have maintained distance from the central bank to ensure economic stability, but the current administration has engaged in an antagonistic relationship with the Fed, including pressure to lower interest rates.",
-        "why": "The administration alleges mortgage fraud against Cook, though her legal team contends the absence of criminal charges proves the case lacks legal merit. Senator Elizabeth Warren claims the hearing is a retaliatory attempt to intimidate Cook following recent Fed interest rate hikes.",
+        "what": "General Atomics Aeronautical Systems (GA-ASI) is reopening its MQ-9A Reaper production line in San Diego at its own expense, committing $600 million to restore manufacturing and supply chain capabilities. This move follows significant combat losses of the drone fleet during Operation Epic Fury, with reports indicating 45 Reaper losses.",
+        "who": "GA-ASI President David R. Alexander is leading the initiative, while the US Air Force remains the primary customer for the refurbished and newly manufactured aircraft.",
+        "context": "The production line was previously shuttered in 2025 due to a lack of new orders. The US Air Force is currently exploring the Massed Modular Aircraft (MMA) program to develop cheaper, attrition-tolerant drones, but GA-ASI argues that the Reaper Block 10 offers a faster, more economical solution.",
+        "why": "GA-ASI stated the decision was driven by mounting operational demands and the need to replenish the fleet after combat losses. The company claims that continuing with the Reaper could save over $1 billion in long-term defense spending compared to developing new infrastructure.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "14-year",
-          "what": "length of the term for a Fed governor"
+          "figure": "$600 million",
+          "what": "total expected investment to restart production"
+        },
+        {
+          "figure": "45 aircraft",
+          "what": "estimated number of Reaper losses in Iran"
+        },
+        {
+          "figure": "575 MQ-9As",
+          "what": "total number of aircraft built before closure"
+        },
+        {
+          "figure": "135 MQ-9As",
+          "what": "number of aircraft remaining in US service"
+        },
+        {
+          "figure": "800 targets",
+          "what": "number of targets struck by Reapers"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "The late billionaire investor Warren Buffett has bequeathed millions of dollars to longtime employees and associates in his will. The majority of his $157 billion fortune is designated for charitable foundations.",
+      "also": [
+        {
+          "source": "The Guardian",
+          "author": "Associated Press",
+          "date": "2026-12-15",
+          "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+          "note": "The Guardian focuses on the specific allocation of millions to employees, while The Washington Post frames the story as a broader inquiry into the contents of the estate."
+        },
+        {
+          "source": "The Washington Post",
+          "author": "Miriam Waldvogel",
+          "date": "2026-12-14",
+          "title": "What’s in Warren Buffett’s will?",
+          "url": "https://www.washingtonpost.com/business/2026/12/14/whats-warren-buffetts-will/"
+        }
+      ],
+      "brief": {
+        "what": "Warren Buffett’s will allocates millions to employees, including $3 million for his assistant and $100,000 each for nearly two dozen staff members. His children will inherit a small fraction of his $157 billion estate, while his $160 billion in Berkshire Hathaway shares are earmarked for charitable distribution over eight years.",
+        "who": "Warren Buffett, the late CEO of Berkshire Hathaway, and his beneficiaries, including family members, staff, and four family-associated charitable foundations.",
+        "context": "Buffett, a renowned investor, previously co-founded the Giving Pledge, committing to donate over 99% of his wealth to philanthropy. He recently shifted his charitable focus away from the Bill and Melinda Gates Foundation.",
+        "why": "Buffett aimed to return his wealth to society, with his son Peter noting that the family never felt entitled to his success. The distribution of shares to specific family foundations follows his decision to stop donations to the Gates Foundation.",
+        "next": "His children are tasked with distributing the $160 billion in Berkshire Hathaway shares to designated charitable foundations over the next eight years."
+      },
+      "numbers": [
+        {
+          "figure": "$157bn",
+          "what": "estimated total fortune of Warren Buffett"
+        },
+        {
+          "figure": "$160bn",
+          "what": "value of Berkshire Hathaway shares for charity"
+        },
+        {
+          "figure": "$72bn",
+          "what": "total amount donated during his lifetime"
+        },
+        {
+          "figure": "$5.47bn",
+          "what": "value of Berkshire Hathaway shares donated recently"
+        },
+        {
+          "figure": "$3m",
+          "what": "bequest amount for his personal assistant"
         }
       ]
     },
@@ -320,122 +357,20 @@
           "date": "2026-12-14",
           "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
           "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal headline is nearly identical to the AeroTime headline, framing the event as a direct continuation of previous program delays."
+          "note": "The Wall Street Journal headline is nearly identical to the AeroTime headline, framing the event as a direct continuation of previous program setbacks."
         }
       ],
       "brief": {
-        "what": "GE Aerospace is seeking an alternative solution for a mid-seal durability issue on the GE9X engine after a previous fix failed validation testing. This development impacts the certification campaign for the Boeing 777X, specifically delaying the finalization of the plan required for ETOPS testing.",
-        "who": "GE Aerospace is the engine manufacturer responsible for the GE9X, while Boeing is the aircraft manufacturer managing the 777X certification program and delivery schedule.",
-        "context": "The 777X program has experienced multiple delays, with the first delivery currently targeted for 2027. ETOPS certification is a critical requirement for long-haul aircraft to operate on routes far from diversion airports, and Boeing cannot begin this specific testing until the engine mid-seal plan is finalized.",
-        "why": "The failure of the proposed engine fix to meet GE Aerospace's standards necessitated a change in approach. Boeing is currently assessing the implications of these test results on its broader certification campaign.",
-        "next": "It remains unclear how long the new resolution will take or if the delay will push the 777X’s first delivery beyond 2027."
+        "what": "GE Aerospace is seeking an alternative solution for a mid-seal durability issue in the GE9X engine after a proposed fix failed validation testing. This development impacts the certification campaign for the Boeing 777X, specifically delaying the finalization of plans required for ETOPS authorization.",
+        "who": "Boeing is the aircraft manufacturer assessing the test results, while GE Aerospace is the engine supplier responsible for the powerplant and the failed component fix. The FAA is the regulatory body overseeing the certification process.",
+        "context": "The 777X program has faced multiple delays, including a $4.9 billion charge recorded in 2025. ETOPS certification is a critical requirement for long-haul aircraft to operate on routes far from diversion airports.",
+        "why": "GE Aerospace stated that the initial solution did not meet company standards, necessitating a change in approach. Boeing CEO Kelly Ortberg noted that the mid-seal certification plan is a prerequisite for beginning essential ETOPS testing.",
+        "next": "It remains unclear how long the new resolution will take or if the 777X delivery target will be pushed beyond 2027."
       },
       "numbers": [
         {
           "figure": "$4.9 billion",
           "what": "pre-tax charge associated with the 777X program"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "India's largest airline, IndiGo, cancelled over 280 flights following a global outage of Microsoft's Azure cloud computing platform. The disruption impacted the carrier's reservation systems during the busy year-end holiday season.",
-      "also": [
-        {
-          "source": "AeroTime",
-          "author": "Clement Charpentreau",
-          "date": "2026-12-14",
-          "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
-          "url": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage",
-          "note": "AeroTime's headline specifies a higher cancellation count of 287 flights compared to the BBC's 'more than 280'."
-        },
-        {
-          "source": "AeroTime",
-          "author": "Clement Charpentreau",
-          "date": "2026-12-09",
-          "title": "Amadeus outage disrupts air travel across Japan, grounding over 100 flights",
-          "url": "https://www.aerotime.aero/articles/amadeus-outage-disrupts-air-travel-across-japan-grounding-over-100-flights",
-          "note": "AeroTime's second headline shifts focus to a separate Amadeus-related outage impacting Japan."
-        }
-      ],
-      "brief": {
-        "what": "IndiGo cancelled more than 280 flights, representing 12% of its daily schedule, after a software fault in Microsoft's Azure cloud platform disrupted its reservation systems. The airline, which operates over 2,000 flights daily, experienced significant passenger congestion at major hubs like Delhi and Mumbai.",
-        "who": "IndiGo, India's largest budget airline, and Microsoft, the provider of the affected Azure cloud computing platform.",
-        "context": "IndiGo holds a dominant market position, carrying nearly two out of every three domestic air passengers in India. The outage occurred during a high-traffic year-end holiday period, leaving many passengers with limited travel alternatives.",
-        "why": "IndiGo attributed the disruption to a software fault within Microsoft's services, explicitly stating there was no evidence of a cyber-attack.",
-        "next": "IndiGo reports that its systems have been restored and operations are returning to normal, with the airline offering affected passengers full refunds or free flight rescheduling."
-      },
-      "numbers": [
-        {
-          "figure": "280",
-          "what": "flights cancelled by IndiGo"
-        },
-        {
-          "figure": "12%",
-          "what": "of IndiGo's scheduled flights cancelled on Monday"
-        },
-        {
-          "figure": "2,000",
-          "what": "flights operated by IndiGo per day"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "BP has announced a $3.6 billion deal to sell its remaining North Sea assets to Serica Energy, marking the end of its 60-year history in the region. The company stated the assets no longer compete for capital within its global portfolio.",
-      "also": [
-        {
-          "source": "The Guardian",
-          "author": "Jillian Ambrose and Mark Sweney",
-          "date": "2026-12-14",
-          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-          "note": "The Guardian emphasizes the duration of the operation in its headline."
-        },
-        {
-          "source": "City AM",
-          "author": "Rosie Harris-Davison",
-          "date": "2026-12-14",
-          "title": "BP strikes £2.8bn deal to exit North Sea after 60 years",
-          "url": "https://www.cityam.com/bp-strikes-2-8bn-deal-to-exit-north-sea-after-60-years/",
-          "note": "City AM frames the story using the British pound sterling value of the deal."
-        }
-      ],
-      "brief": {
-        "what": "BP is exiting the North Sea after six decades by selling its remaining assets to Serica Energy for $3.6 billion. The transaction includes four key assets, such as the Eastern Trough Area Project, and is expected to conclude by the end of next year.",
-        "who": "BP, led by CEO Meg O'Neill, is the seller, while UK-based Serica Energy is the buyer. Former BP executive Nick Butler and the UK Department for Energy Security & Net Zero provided commentary on the industry implications.",
-        "context": "The North Sea oil and gas industry faces challenges from high taxes, including a windfall tax implemented in 2022, and a ban on new exploration licenses. BP has shifted its strategic focus away from the region to prioritize other global investments.",
-        "why": "CEO Meg O'Neill stated the assets do not compete for capital within BP's current global portfolio. Industry experts suggest that heavy taxation and the mature nature of the North Sea fields have made the region less attractive for major operators.",
-        "next": "The deal is expected to be completed by the end of next year, at which point BP will cease oil production in the North Sea."
-      },
-      "numbers": [
-        {
-          "figure": "$3.6bn",
-          "what": "value of the deal to sell North Sea assets"
-        },
-        {
-          "figure": "1,100 people",
-          "what": "number of employees in the operation"
-        },
-        {
-          "figure": "1.6%",
-          "what": "potential share of national gas demand met by Jackdaw field"
-        },
-        {
-          "figure": "10%",
-          "what": "share of UK gas production provided by Serica Energy"
         }
       ]
     },
@@ -447,580 +382,592 @@
       "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
       "date": "2026-12-14",
       "author": "Matthew Goldstein",
-      "summary": "Trump Media shareholders have voted to approve a merger with the nuclear fusion firm TAE Technologies. The deal arrives as the parent company of Truth Social faces ongoing financial strain.",
+      "summary": "Trump Media shareholders have voted to approve a merger with the nuclear fusion developer TAE Technologies. The deal arrives as the parent company of Truth Social faces ongoing financial strain.",
       "also": [
         {
-          "source": "Financial Times",
+          "source": "Fox Business",
           "author": null,
-          "date": "2026-12-14",
-          "title": "Trump Media group’s merger with nuclear fusion company approved",
-          "url": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
-          "note": "The Financial Times headline focuses on the approval of the merger between the two specific entities without mentioning the financial strain of the parent company."
+          "date": "2026-12-15",
+          "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+          "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger",
+          "note": "Fox Business frames the story by explicitly identifying TAE Technologies as a developer, emphasizing the specific industry sector involved in the merger."
         }
       ],
       "brief": {
-        "what": "Shareholders of Trump Media have officially approved a merger agreement with TAE Technologies, a company specializing in nuclear fusion. This corporate consolidation occurs while Trump Media, the parent organization of the social media platform Truth Social, is experiencing a period of financial difficulty.",
-        "who": "Trump Media, the parent company of Truth Social, and TAE Technologies, a nuclear fusion company.",
-        "context": "Trump Media has been navigating significant financial challenges, leading to this strategic move to merge with a firm in the energy technology sector.",
-        "why": "The merger is taking place during a time of financial strain for Trump Media, according to the report.",
+        "what": "Shareholders of Trump Media have officially approved a merger agreement with TAE Technologies, a company specializing in nuclear fusion. This corporate consolidation occurs while Trump Media, the parent organization of the social media platform Truth Social, is experiencing significant financial pressure.",
+        "who": "Trump Media, the parent company of Truth Social, and TAE Technologies, a nuclear fusion developer.",
+        "context": "Trump Media has been navigating a period of financial difficulty, and this merger represents a strategic move to integrate with a firm in the energy technology sector.",
+        "why": "The merger is proceeding during a time of financial strain for Trump Media, according to the report.",
         "next": "The article doesn't say."
       }
     },
     {
-      "topic": "business",
+      "topic": "markets",
       "importance": 2,
-      "title": "Connection issue: Competition watchdog blocks £2bn broadband merger",
-      "source": "City AM",
-      "url": "https://www.cityam.com/competition-watchdog-blocks-2bn-broadband-merger/",
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
       "date": "2026-12-14",
-      "author": "Felix Armstrong",
-      "summary": "The UK’s Competition and Markets Authority has blocked a £2bn merger between broadband providers Nexfibre and Netomnia. Regulators concluded the deal would likely result in higher prices and diminished service quality for consumers.",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "UK watchdog blocks £2bn broadband merger",
-          "url": "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f?syn-25a6b1a6=1",
-          "note": "The Financial Times headline focuses specifically on the UK watchdog's role in the blockage."
-        }
-      ],
-      "brief": {
-        "what": "The Competition and Markets Authority (CMA) officially blocked the £2bn acquisition of Netomnia by Nexfibre, a joint venture backed by Liberty Global, Telefónica, and Infravia Capital. The regulator argued the merger would reduce competition, particularly in the Midlands and North of England, leading to higher consumer costs.",
-        "who": "The CMA acted as the regulator, while Nexfibre and its shareholders sought the acquisition to challenge market leader Openreach.",
-        "context": "The UK broadband sector is currently undergoing significant consolidation as smaller firms attempt to scale up to compete with established incumbents like Openreach and VMO2.",
-        "why": "The CMA stated there was insufficient evidence that the merger was necessary to deliver infrastructure benefits, dismissing claims that it would unlock £3.5bn in investment. Nexfibre CEO Rajiv Datta disagreed with the ruling, characterizing the decision as a setback that leaves the market fragmented and risks an increasingly monopolistic incumbent.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "£2bn",
-          "what": "value of the blocked broadband merger deal"
-        },
-        {
-          "figure": "£3.5bn",
-          "what": "investment in broadband infrastructure claimed by Nexfibre"
-        },
-        {
-          "figure": "8m homes",
-          "what": "size of the broadband network the merger would have created"
-        },
-        {
-          "figure": "£400m",
-          "what": "value of BT's rescue of TalkTalk"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Stellantis to Idle Nine Plants to Realign North American Inventory",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-14",
-      "author": "Katherine Hamilton",
-      "summary": "Stellantis plans to idle nine North American manufacturing plants to reduce vehicle inventory and improve operational efficiency.",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "Jeep-owner Stellantis to idle North American production in early 2027",
-          "url": "https://www.ft.com/content/f050aa90-db6b-46ee-8e19-a9e53116d6d9?syn-25a6b1a6=1",
-          "note": "The Financial Times headline specifies a timeline of early 2027, whereas the Wall Street Journal focuses on the strategic goal of inventory realignment."
-        }
-      ],
-      "brief": {
-        "what": "Stellantis announced it will idle nine of its North American production facilities. The company stated that these measures are intended to reduce excess vehicle inventory and improve overall efficiency.",
-        "who": "Stellantis, the manufacturer of Chrysler, Jeep, and Maserati vehicles.",
-        "context": "The company is currently working to realign its North American production capacity with market demand.",
-        "why": "Stellantis stated the goal of these moves is to reduce inventories and improve efficiency.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "world",
-      "importance": 2,
-      "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-      "date": "2026-12-14",
-      "author": "Itay Stern",
-      "summary": "Israel's new government has established an independent state commission to investigate the intelligence and security failures surrounding the October 7, 2023, Hamas-led attack. The inquiry will examine diplomatic and military decisions dating back to 2014.",
+      "author": "Gaya Gupta",
+      "summary": "The White House is conducting a closed-door hearing to pursue the termination of Federal Reserve governor Lisa Cook, despite a Supreme Court ruling that her previous firing was illegal.",
       "also": [
         {
           "source": "The New York Times",
-          "author": "David M. Halbfinger",
+          "author": "Colby Smith",
           "date": "2026-12-14",
-          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "note": "The New York Times headline explicitly highlights that the inquiry will investigate Netanyahu's own actions prior to the attack."
+          "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+          "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+          "note": "The New York Times headline frames the story by emphasizing the 'fresh scrutiny' Cook faces in a closed-door setting."
         }
       ],
       "brief": {
-        "what": "Israel's government approved an independent state commission of inquiry to investigate the failures leading to the October 7, 2023, attack, which resulted in 1,200 deaths and 250 hostages. The panel is mandated to review decisions dating back to 2014 and must publish an interim report within one year.",
-        "who": "Prime Minister Gadi Eisenkot, who initiated the inquiry, and former Prime Minister Benjamin Netanyahu, who previously resisted such investigations and now criticizes the new panel as biased.",
-        "context": "Historically, Israel uses independent commissions appointed by the Supreme Court to investigate major national failures. This process has become a point of contention due to deep political polarization between Netanyahu and the judiciary.",
-        "why": "Eisenkot stated the investigation is necessary to address national pain and provide accountability for long-standing questions. Conversely, Netanyahu and his Likud party allies argue the commission is a biased political tool.",
-        "next": "The panel is required to publish an interim report with initial findings within a year."
-      },
-      "numbers": [
-        {
-          "figure": "1,200",
-          "what": "people killed during the surprise assault"
-        },
-        {
-          "figure": "250",
-          "what": "hostages taken into Gaza"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Watchdogs warn on private equity threat to auditor independence",
-      "source": "City AM",
-      "url": "https://www.cityam.com/watchdogs-warn-on-private-equity-threat-to-auditor-independence/",
-      "date": "2026-12-14",
-      "author": "Rosie Harris-Davison",
-      "summary": "Global securities regulators have cautioned that the rising influx of private equity investment into accounting firms could compromise auditor independence and audit quality. The International Organization of Securities Commissions emphasized that professional standards must remain paramount regardless of ownership structures.",
-      "also": [
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-14",
-          "title": "Watchdog warns private equity not to interfere in auditors’ work",
-          "url": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
-          "note": "The Financial Times headline focuses specifically on the watchdog's warning against interference in the actual work performed by auditors."
-        }
-      ],
-      "brief": {
-        "what": "The International Organization of Securities Commissions (IOSCO) issued a warning regarding the risks posed by private equity (PE) investment in accounting firms. The body stated that such capital inflows could negatively impact auditor independence, create conflicts of interest, and trigger cultural shifts that threaten audit quality.",
-        "who": "The International Organization of Securities Commissions (IOSCO) acts as the primary regulator, while private equity firms like Apax and Cinven are identified as key investors in the accountancy sector.",
-        "context": "The professional services industry has seen a surge in PE investment, with firms like Blick Rothenberg pioneering the shift away from traditional partnership models. Currently, approximately 25% of UK accounting firms have private equity backing.",
-        "why": "IOSCO claims that while PE investment offers opportunities, it introduces potential risks that require careful safeguards to ensure firms continue to prioritize the public interest, professional skepticism, and investor protection.",
+        "what": "The White House held a closed-door hearing regarding the potential removal of Federal Reserve governor Lisa Cook, following allegations of mortgage fraud. This action persists despite a Supreme Court ruling that a prior attempt to fire her was illegal due to a lack of procedural protections.",
+        "who": "Lisa Cook is the Federal Reserve governor facing removal, while Donald Trump and his administration are leading the effort to oust her. Bill Pulte, director of the Federal Housing Finance Agency, initiated the mortgage fraud allegations.",
+        "context": "The Federal Reserve was established by Congress in 1913 as an independent, non-partisan institution to ensure economic stability. Historically, presidents have maintained distance from the central bank to preserve its independence, though the current administration has engaged in an antagonistic relationship with the Fed, including pressure to lower interest rates.",
+        "why": "The administration claims Cook committed mortgage fraud, though her lawyer, Abbe Lowell, argues the lack of criminal charges proves the case lacks legal standing. Senator Elizabeth Warren characterizes the hearing as an attempt to intimidate Cook for her recent vote to hike interest rates.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "£700m",
-          "what": "Apax investment in Evelyn Partners"
+          "figure": "14-year",
+          "what": "term length for a Fed board appointment"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Trump to Be Deposed in BBC Case in January",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
+      "date": "2026-12-15",
+      "author": "Erik Wemple",
+      "summary": "The president is scheduled to provide deposition testimony in a defamation case brought by the BBC. This agreement concludes a lengthy dispute regarding the scheduling of the proceedings.",
+      "also": [
+        {
+          "source": "The Washington Post",
+          "author": "Scott Nover",
+          "date": "2026-12-15",
+          "title": "Trump to sit for January deposition in BBC defamation case",
+          "url": "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/",
+          "note": "The Washington Post headline specifies the nature of the case as a defamation suit while highlighting the president's role in sitting for the deposition."
+        }
+      ],
+      "brief": {
+        "what": "The president will provide deposition testimony on January 19 and 20. This arrangement follows a monthslong disagreement over the scheduling of the legal proceedings.",
+        "who": "The president is the primary subject of the deposition in a defamation case initiated by the BBC.",
+        "context": "The deposition is part of an ongoing defamation lawsuit involving the BBC and the president.",
+        "why": "The scheduling was finalized to resolve a monthslong dispute between the parties involved regarding when the testimony would occur.",
+        "next": "The president is expected to provide testimony on the scheduled dates in January."
+      }
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "President Donald Trump has agreed to provide seven hours of sworn testimony in his $10 billion defamation lawsuit against the BBC. The deposition is scheduled to take place over two days in January.",
+      "also": [
+        {
+          "source": "NPR",
+          "author": "David Folkenflik",
+          "date": "2026-12-15",
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "note": "NPR's headline focuses specifically on the timeline of the lawyers' questioning rather than the broader agreement."
+        }
+      ],
+      "brief": {
+        "what": "President Donald Trump will answer questions under oath regarding his $10 billion defamation lawsuit against the BBC. The deposition is set for seven hours of on-the-record testimony split over two days in January.",
+        "who": "Donald Trump, the plaintiff, and the BBC, the defendant, are the primary parties involved in this legal dispute.",
+        "context": "The lawsuit stems from a Panorama episode that allegedly edited a speech given by Trump before the 2021 US Capitol riot. While the BBC previously apologized for the error, it maintains the broadcast did not meet legal defamation criteria and was not available in the US.",
+        "why": "The deposition follows a federal judge's ruling that the defamation case could proceed after the BBC's attempt to dismiss the lawsuit was rejected by an appeals court.",
+        "next": "The parties must finalize logistics for the deposition by 5 January, with a trial date currently set for 3 May 2027."
+      },
+      "numbers": [
+        {
+          "figure": "$10bn",
+          "what": "monetary damages sought in defamation lawsuit"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "Davidoff-maker Imperial stubs out initial takeover interest",
+      "source": "City AM",
+      "url": "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/",
+      "date": "2026-12-15",
+      "author": "Ali Lyon",
+      "summary": "Imperial Brands has rejected an initial takeover bid from Altria and Japan Tobacco, prompting the suitors to prepare a revised offer. The potential acquisition would be one of the largest UK-listed deals in a decade.",
+      "also": [
+        {
+          "source": "Financial Times",
+          "author": null,
+          "date": "2026-12-15",
+          "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+          "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
+          "note": "The Financial Times headline explicitly names the two suitors, whereas City AM focuses on the rejection of the interest."
+        }
+      ],
+      "brief": {
+        "what": "Imperial Brands rebuffed a takeover proposal from Altria and Japan Tobacco, which intended to split the company based on geographic footprint. Altria would acquire operations outside the US, while Japan Tobacco would take the US business.",
+        "who": "Imperial Brands is the target company, while Altria and Japan Tobacco are the suitors attempting to acquire it.",
+        "context": "The UK market has seen over £100bn in market capitalisation depart this year due to acquisitions and de-listings, raising concerns about the health of the London Stock Exchange.",
+        "why": "Imperial rejected the bid, though it remains open to offers that meet its threshold for maximizing shareholder value. Analysts suggest the joint structure aims to mitigate competition concerns.",
+        "next": "The suitors have until December 24 to submit a formal offer or walk away from the deal."
+      },
+      "numbers": [
+        {
+          "figure": "£100bn",
+          "what": "market capitalisation lost from London Stock Exchange"
+        },
+        {
+          "figure": "65 per cent",
+          "what": "share of Imperial's turnover outside the US"
+        },
+        {
+          "figure": "23 per cent",
+          "what": "increase in Imperial's stock price since news"
+        },
+        {
+          "figure": "3 per cent",
+          "what": "decline in Altria's share price on Tuesday"
         }
       ]
     },
     {
       "topic": "aerospace",
-      "importance": 1,
-      "title": "UK waters down green jet fuel rules after airline lobbying",
+      "importance": 2,
+      "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
-      "date": "2026-12-14",
+      "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+      "date": "2026-12-15",
       "author": null,
-      "summary": "The UK government has adjusted its sustainable aviation fuel mandates following pressure from the airline industry. Officials maintain their commitment to achieving a 10% sustainable fuel target by 2030.",
-      "also": [],
+      "summary": "Tesla has secured regulatory approval to deploy its assisted driving software across the European Union. The rollout follows a vote by member states representing a significant majority of the bloc's population.",
+      "also": [
+        {
+          "source": "Wall Street Journal",
+          "author": "Connor Hart",
+          "date": "2026-12-15",
+          "title": "Tesla Wins EU Approval for Assisted Driving Rollout",
+          "url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal frames the story by specifically highlighting the 'rollout' aspect of the assisted driving technology."
+        }
+      ],
       "brief": {
-        "what": "The UK government has softened its regulations regarding green jet fuel following lobbying efforts from airlines. Despite these changes, the government asserts it remains focused on its goal of reaching 10% sustainable fuel usage by 2030.",
-        "who": "The UK government and the airline industry are the primary actors involved in these regulatory adjustments.",
-        "context": "The aviation sector is currently navigating government mandates aimed at increasing the adoption of sustainable fuels to reduce environmental impact.",
-        "why": "The government stated that it will continue working with the industry to meet its established environmental ambitions.",
-        "next": "The government will continue its work with the industry to deliver on its 2030 fuel ambitions."
+        "what": "Tesla received approval to introduce its assisted driving software within the European Union. This decision follows a vote by countries representing two-thirds of the EU population in favor of the technology.",
+        "who": "Tesla is the carmaker rolling out the software, while EU member states acted as the regulatory body granting approval.",
+        "context": "The approval allows Tesla to bring its 'hands-off' driving technology to the European market, expanding the reach of its driver-assistance systems.",
+        "why": "The rollout was enabled after countries representing two-thirds of the EU population voted in favor of the software.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 2,
+      "title": "Astrazeneca picks up rare disease biotech Rhythm for up to $11.2bn",
+      "source": "City AM",
+      "url": "https://www.cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn/",
+      "date": "2026-12-15",
+      "author": "Rosie Harris-Davison",
+      "summary": "AstraZeneca has agreed to acquire biotech firm Rhythm Pharmaceuticals in a deal valued at up to $11.2 billion. The acquisition aims to strengthen the company's rare disease portfolio and expand its presence in the obesity treatment market.",
+      "also": [
+        {
+          "source": "Wall Street Journal",
+          "author": "Adrià Calatayud",
+          "date": "2026-12-15",
+          "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+          "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=pls_whats_news_us_business_f",
+          "note": "The Wall Street Journal headline specifically identifies Rhythm as an 'obesity specialist' rather than a general biotech firm."
+        }
+      ],
+      "brief": {
+        "what": "AstraZeneca will acquire Rhythm Pharmaceuticals for $128 per share in an all-cash deal worth up to $11.2 billion. The transaction has received unanimous approval from the boards of both companies.",
+        "who": "AstraZeneca, a FTSE 100 pharmaceutical giant, is the acquirer, while Rhythm Pharmaceuticals is the Boston-based biotech target specializing in rare disease treatments.",
+        "context": "AstraZeneca is seeking to bolster its rare disease division and compete in the obesity drug market, currently dominated by Eli Lilly and Novo Nordisk. This follows the company's previous major acquisition of Alexion Pharmaceuticals in 2020.",
+        "why": "AstraZeneca aims to expand its portfolio of rare disease treatments and enter the rare obesity market. Marc Dunoyer stated that Rhythm has transformed the science of rare MC4R pathway diseases, while David Meeker noted the deal provides immediate value to shareholders.",
+        "next": "The deal is expected to close in the first half of 2027, pending regulatory approval."
       },
       "numbers": [
         {
-          "figure": "10%",
-          "what": "target share of sustainable aviation fuel"
+          "figure": "$11.2bn",
+          "what": "total value of the acquisition deal"
+        },
+        {
+          "figure": "$128",
+          "what": "upfront cash offer per share"
+        },
+        {
+          "figure": "$39bn",
+          "what": "value of the 2020 Alexion Pharmaceuticals acquisition"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+          "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "date": "2026-12-13"
         }
       ]
     },
     {
       "topic": "world",
       "importance": 1,
-      "title": "Canadian, Mexican Trade Officials Meet at G20 as US Talks Stall",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-mexican-trade-officials-meet-at-g20-as-us-talks-stall",
-      "date": "2026-12-14",
-      "author": "Laura Osman and Alex Vasquez",
-      "summary": "Canadian and Mexican trade officials are meeting at the G20 summit to discuss trade negotiations as talks with the United States remain stalled.",
+      "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "date": "2026-12-16",
+      "author": "Ephrat Livni and Hamed Aleaziz",
+      "summary": "U.S. immigration authorities are attempting to deport a group of Iranian nationals using Oman as a transit point. This follows a previously unsuccessful deportation effort that was routed through Pakistan.",
       "also": [],
       "brief": {
-        "what": "Trade emissaries from Canada and Mexico are convening on the sidelines of the G20 summit to address ongoing trade pact challenges. Both nations are currently struggling to advance negotiations with the United States.",
-        "who": "Canadian Prime Minister Mark Carney’s trade emissaries and their Mexican counterparts are the primary actors involved in these discussions.",
-        "context": "The meeting occurs within the framework of the Group of 20 summit, a forum for international economic cooperation, while bilateral trade talks with the US administration under President Donald Trump have reached a standstill.",
-        "why": "The meeting was prompted by the fact that both Canada and Mexico are currently unable to make progress on a trade pact with the United States.",
+        "what": "U.S. Immigration and Customs Enforcement is conducting a deportation flight for Iranian nationals with Oman serving as a transit location. This operation follows a failed attempt last month to repatriate the same individuals through Pakistan.",
+        "who": "U.S. immigration authorities are the primary actors, while rights groups are monitoring the situation.",
+        "context": "The U.S. does not maintain direct diplomatic relations with Iran, complicating the logistics of deportation flights and necessitating the use of third-party transit countries.",
+        "why": "Rights groups report that this is the first known instance of Oman being utilized as a transit point for deportations to Iran after the previous route through Pakistan proved unsuccessful.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Two Passenger Jets Collide on Taxiway at JFK Airport",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-15",
+      "author": "Alison Sider",
+      "summary": "Three individuals sustained minor injuries following a ground collision between two passenger jets at JFK Airport. The incident occurred when one aircraft backed into another on a terminal ramp.",
+      "also": [],
+      "brief": {
+        "what": "A ground collision occurred at JFK Airport involving two passenger jets. Three people sustained minor injuries during the incident, which took place when one aircraft backed into the other on a terminal ramp.",
+        "who": "The main actors are the two passenger jets involved in the collision and the three individuals who suffered minor injuries.",
+        "context": "The incident took place on a terminal ramp at JFK Airport, a major hub for commercial aviation operations.",
+        "why": "The collision occurred because one of the planes backed into the other while on the terminal ramp.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+      "date": "2026-12-15",
+      "author": "Tariro Mzezewa",
+      "summary": "Planned labor strikes across France, Belgium, and Spain are expected to disrupt airport operations and travel schedules. Security, ground staff, and air traffic control personnel are participating in the industrial action.",
+      "also": [],
+      "brief": {
+        "what": "Airport security workers, ground employees, and air traffic controllers in France, Belgium, and Spain have organized planned labor strikes. These actions are expected to create significant challenges for travelers, including potential flight delays and cancellations.",
+        "who": "Airport security workers, ground employees, and air traffic controllers are the primary actors initiating the strikes across the three European nations.",
+        "context": "The aviation industry in Europe is currently facing operational instability due to coordinated labor disputes involving multiple essential ground and safety roles.",
+        "why": "The article does not specify the underlying grievances or demands driving the labor strikes in these regions.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Luxury Car Market Trends for 2027",
+      "title": "Bank Indonesia Faces Another Tough Rate Call on Weak Rupiah, Poor Sentiment",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/luxury-car-market-trends-for-2027",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "The Chinese luxury car market is experiencing a shift as local manufacturers gain market share, challenging the dominance of established foreign brands. This trend serves as a cautionary signal for Japanese robotics firms facing similar competitive pressures.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bank-indonesia-faces-another-tough-rate-call-on-weak-rupiah-poor-sentiment",
+      "date": "2026-12-16",
+      "author": "Grace Sihombing",
+      "summary": "Bank Indonesia is navigating a challenging interest rate decision as a weakening rupiah and a hawkish Federal Reserve create pressure for potential tightening. Policymakers are attempting to balance these external pressures against the need to support domestic economic growth.",
       "also": [],
       "brief": {
-        "what": "Local Chinese automotive brands are increasingly capturing market share in the luxury segment priced above 300,000 yuan. This shift is eroding the price premiums previously enjoyed by foreign luxury car manufacturers.",
-        "who": "Antoine Tessier, CEO of duPont, and Bloomberg hosts Paul Sweeney and Scarlet Fu.",
-        "context": "The luxury car market is undergoing a transformation as domestic Chinese competitors move upmarket to challenge international brands.",
-        "why": "According to the discussion, local rivals are successfully moving upmarket, which is eroding the price premiums that foreign brands have historically maintained in China.",
+        "what": "Bank Indonesia is currently facing a difficult interest rate decision due to the persistent weakness of the rupiah and a more hawkish stance from the Federal Reserve. These factors are creating pressure for further monetary tightening, even as officials aim to protect the country's economic growth.",
+        "who": "Bank Indonesia, the central bank responsible for monetary policy, and the Federal Reserve, whose policy shifts are impacting the Indonesian currency.",
+        "context": "The Indonesian economy is currently contending with currency depreciation and shifting global monetary conditions, which complicate the central bank's mandate to maintain stability while fostering growth.",
+        "why": "The pressure for tightening stems from the rupiah's weakness and the Federal Reserve's hawkish outlook, which forces the central bank to weigh currency stability against the objective of sustaining economic expansion.",
         "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "300,000 yuan",
-          "what": "price threshold for luxury car market segment"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-      "date": "2026-12-14",
-      "author": "Sara Sneath",
-      "summary": "The Texas Parks and Wildlife Commission is considering a proposal from SpaceX to purchase the Boca Chica state park, a move that has sparked significant opposition from environmental groups concerned about wildlife habitats. SpaceX argues the sale would fund new parkland and conservation efforts, while critics warn of the ecological impact of increased launch activity.",
-      "also": [],
-      "brief": {
-        "what": "The Texas Parks and Wildlife Commission met to discuss the potential sale of the 1,300-acre Boca Chica state park to SpaceX, which operates the adjacent Starbase facility. SpaceX proposes a premium purchase price and a $5 million grant program for local parks, while seeking to expand operations to 1,300 launches and landings annually, up from the current 75.",
-        "who": "The Texas Parks and Wildlife Commission is the decision-making body, while SpaceX is the prospective buyer. Environmental organizations, including the American Bird Conservancy and Defenders of Wildlife, are opposing the sale due to concerns over the threatened piping plover and environmental degradation.",
-        "context": "Boca Chica state park has faced operational challenges since Starbase opened, as State Highway 4 closures during launches restrict access for park officials. Previous launches have caused debris dispersal, brushfires, and habitat damage, leading to concerns about the long-term stewardship of the land.",
-        "why": "SpaceX claims the sale would fund new state parks and conservation, while critics argue that selling public land to a company whose activities have already damaged the site sets a dangerous precedent for environmental protection.",
-        "next": "SpaceX stated that the public will have an opportunity to comment before a final decision is made."
-      },
-      "numbers": [
-        {
-          "figure": "1,300 acres",
-          "what": "size of the state park land under consideration"
-        },
-        {
-          "figure": "1,300",
-          "what": "proposed combined annual rocket launches and landings"
-        },
-        {
-          "figure": "$5m",
-          "what": "proposed grant program for regional parks"
-        },
-        {
-          "figure": "75",
-          "what": "current permitted annual rocket launches and landings"
-        }
-      ]
+      }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise",
+      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/etf-iq-12-14-2026-video",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "Bloomberg ETF IQ explores the evolving landscape of the global exchange traded funds industry, featuring insights from Goldman Sachs and RBC Capital Markets.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+      "date": "2026-12-15",
+      "author": "Wendy Wells",
+      "summary": "Gold prices stabilized as investors balanced declining oil costs against the likelihood of additional Federal Reserve interest-rate increases following persistent inflation data.",
       "also": [],
       "brief": {
-        "what": "The Bloomberg ETF IQ program is examining current trends, risks, and opportunities within the global exchange traded funds industry.",
-        "who": "Bryon Lake, chief transformation officer at Goldman Sachs Asset Management, and Valerie Grimba, director of global ETF strategy at RBC Capital Markets, are featured guests.",
-        "context": "The global exchange traded funds industry has grown to represent trillions of dollars in assets, necessitating ongoing analysis of market shifts and investment strategies.",
-        "why": "The program aims to provide professional insight into the complex dynamics of the ETF market, including the rise of specific fund types and institutional strategies.",
+        "what": "Gold prices steadied as market participants evaluated the impact of falling oil prices alongside data indicating that US inflation remains stubbornly high. This economic environment has fueled speculation regarding potential further interest-rate hikes by the Federal Reserve.",
+        "who": "Traders and the Federal Reserve are the primary actors influencing the current market sentiment regarding gold.",
+        "context": "Gold is often sensitive to interest-rate shifts and inflationary pressures, which dictate the opportunity cost of holding non-yielding assets.",
+        "why": "The market is reacting to data showing that inflation remains stubbornly high, which traders believe may prompt the Federal Reserve to implement further interest-rate hikes.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-14",
-      "author": "Ben Dummett",
-      "summary": "Goldman Sachs is set to receive a record-breaking $134 million fee for advising on the acquisition of Insmed by Sanofi. This transaction represents the largest disclosed advisory fee for a single bank in a merger and acquisition deal.",
-      "also": [],
-      "brief": {
-        "what": "Goldman Sachs has secured a $134 million fee for its role in representing Insmed during its $41 billion sale to Sanofi. This payment marks the largest disclosed fee for a single bank in a merger and acquisition transaction.",
-        "who": "Goldman Sachs acted as the representative for Insmed, while Sanofi served as the acquiring company.",
-        "context": "Investment banks typically earn advisory fees based on the successful completion of large-scale corporate mergers and acquisitions.",
-        "why": "The fee was generated through the bank's advisory services provided during the $41 billion sale of Insmed to Sanofi.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$134 million",
-          "what": "fee earned by Goldman Sachs for the deal"
-        },
-        {
-          "figure": "$41 billion",
-          "what": "total value of the Insmed sale to Sanofi"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Microsoft outage sparks hundreds of flight cancellations",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/",
-      "date": "2026-12-14",
-      "author": "Victoria Bisset",
-      "summary": "A Microsoft outage has resulted in hundreds of flight cancellations across the aviation industry. The company stated there is no evidence of a cybersecurity breach.",
-      "also": [],
-      "brief": {
-        "what": "A Microsoft outage has triggered hundreds of flight cancellations, disrupting air travel operations. The company has officially stated that it has not found any indications that the incident was caused by a cybersecurity breach.",
-        "who": "Microsoft is the primary actor, serving as the technology provider whose systems experienced the outage.",
-        "context": "The aviation industry relies heavily on complex, interconnected IT infrastructure to manage flight schedules, ticketing, and ground operations, making it vulnerable to large-scale software disruptions.",
-        "why": "Microsoft reported the outage but clarified that there is no evidence of a malicious cyberattack being the root cause of the system failure.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
-      "date": "2026-12-14",
+      "title": "Disney World and the paradox at the heart of America’s economy",
+      "source": "The Economist",
+      "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+      "date": "2026-12-15",
       "author": null,
-      "summary": "Jefferies chief executive Rich Handler has acquired a stake in the exclusive New York City private members' club Zero Bond. This investment marks a personal venture into the city's hospitality and nightlife sector for the Wall Street leader.",
-      "also": [],
-      "brief": {
-        "what": "Rich Handler, the chief executive of the investment bank Jefferies, has purchased a stake in Zero Bond, a private members' club located in New York City.",
-        "who": "Rich Handler is the primary actor, acting in his capacity as the head of Jefferies to invest in the hospitality venue.",
-        "context": "Zero Bond is a high-profile private members' club that serves as a social hub within the New York City nightlife scene.",
-        "why": "The article does not explicitly state the strategic motivation behind the investment, noting only the acquisition of the stake by the bank chief.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Puma’s Shares Plunge After Profit Warning",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/retail/pumas-shares-plunge-after-profit-warning-5ac93de2?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-14",
-      "author": "Andrea Figueras",
-      "summary": "Puma shares fell sharply following a profit warning issued by the German sporting-goods company. The firm expects a larger annual loss than previously anticipated due to a significant impairment charge.",
-      "also": [],
-      "brief": {
-        "what": "Puma announced it will record a larger loss for the current year than previously expected. This downward revision is attributed to the impact of an impairment charge.",
-        "who": "Puma, a German sporting-goods company, is the primary actor involved in the profit warning.",
-        "context": "The company is adjusting its financial outlook for the current fiscal year following the identification of an impairment charge.",
-        "why": "The company stated that the increased loss is a direct result of an impairment charge.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices",
-      "date": "2026-12-14",
-      "author": "Elizabeth Stanton and Ye Xie",
-      "summary": "US Treasury bonds saw increased demand as investors retreated from equities and oil, seeking a hedge against market volatility. The shift occurred after initial gains in stocks and oil prices failed to sustain momentum.",
-      "also": [],
-      "brief": {
-        "what": "Treasury bonds experienced a rise in value as US stocks and oil prices lost their early gains. This movement reflects a renewed investor preference for bonds as a risk-hedge during market instability.",
-        "who": "Investors in the US financial markets.",
-        "context": "The market environment is characterized by fluctuating asset prices where bonds are frequently utilized as a defensive position when equities and commodities underperform.",
-        "why": "According to the report, the rise in Treasuries was driven by the failure of US stocks and oil prices to maintain their early gains, which prompted a flight to safety.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-14",
-      "author": "Dominic Chopping",
-      "summary": "Carlsberg is preparing to list its Indian subsidiary through an initial public offering. The company plans to offer up to 86.4 million shares to investors.",
-      "also": [],
-      "brief": {
-        "what": "Carlsberg is moving forward with an initial public offering for its India business, aiming for a valuation of $2.65 billion. The offering will consist of up to 86.4 million shares.",
-        "who": "Carlsberg is the parent company initiating the public listing of its Indian operations.",
-        "context": "The company is seeking to capitalize on its Indian market presence by transitioning its local business into a publicly traded entity.",
-        "why": "The article does not specify the strategic rationale behind the IPO.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$2.65 billion",
-          "what": "targeted valuation for Carlsberg's India business"
-        },
-        {
-          "figure": "86.4 million shares",
-          "what": "maximum number of shares offered in IPO"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Indonesian Army helicopter crash kills six soldiers in West Java",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/indonesian-army-bell-412-helicopter-crash-west-java",
-      "date": "2026-12-14",
-      "author": "Stephen Pope",
-      "summary": "An Indonesian Army Bell 412EP helicopter crashed during a routine exercise in West Java, resulting in six fatalities. One survivor was recovered from the wreckage site near a tea plantation.",
-      "also": [],
-      "brief": {
-        "what": "An Indonesian Army Bell 412EP helicopter crashed in a tea plantation in West Java, killing six of the seven soldiers on board. The aircraft was conducting a routine exercise when it went down near the village of Patenggang.",
-        "who": "The Indonesian Army Aviation Center’s 11th Squadron operated the helicopter, with Army spokesman Brig. Gen. Donny Pramono and armed forces commander Gen. Agus Subiyanto providing details on the incident.",
-        "context": "The helicopter had traveled from Semarang to Husein Sastranegara Airport in Bandung before heading toward the Ciwidey area for a planned exercise. Responders faced challenging conditions, including fog and light rain, which limited visibility at the crash site.",
-        "why": "The military described the flight as a routine exercise, though the specific cause of the crash remains under investigation by the Army.",
-        "next": "The Indonesian Army is currently investigating the cause of the crash."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 1,
-      "title": "Nasa latest victim of cyber spree as hackers exploit Microsoft flaw",
-      "source": "City AM",
-      "url": "https://www.cityam.com/nasa-latest-victim-of-cyber-spree-as-hackers-exploit-microsoft-flaw/",
-      "date": "2026-12-14",
-      "author": "Saskia Koopman",
-      "summary": "Nasa is among approximately 80 US government agencies targeted in a cyberattack campaign that exploited a vulnerability in Microsoft software. The breach resulted in the theft of login credentials and mailbox files from the space agency.",
-      "also": [],
-      "brief": {
-        "what": "Nasa and other US government entities, including the Department of Energy, were compromised by hackers exploiting a flaw in Microsoft’s Internet Information Services software. The attackers successfully stole login credentials and mailbox files from the space agency, though the total impact remains under investigation.",
-        "who": "Nasa is the primary aerospace entity affected, while cybersecurity firms Infrawatch and Hudson Rock uncovered the breaches. Microsoft is the software provider whose vulnerability was exploited.",
-        "context": "This incident follows a recent global Microsoft outage that disrupted critical infrastructure in Britain, highlighting systemic risks associated with reliance on a limited number of technology providers. Cybersecurity experts note that hackers are increasingly capable of exploiting vulnerabilities faster than organizations can patch them.",
-        "why": "The breach occurred because hackers exploited a recently disclosed vulnerability in Microsoft software that Hudson Rock's Alon Gal described as being tailor-made for mass exploitation. Microsoft UK CEO Darren Hardman noted that AI is accelerating the speed at which hackers can act, often outpacing the remediation efforts of victim organizations.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "300",
-          "what": "potential victims of the hacking campaign"
-        },
-        {
-          "figure": "80",
-          "what": "US government agencies affected by cyberattacks"
-        },
-        {
-          "figure": "30 to 60 days",
-          "what": "average time organizations take to fix vulnerabilities"
-        },
-        {
-          "figure": "24 hours",
-          "what": "timeframe in which attackers can act"
-        }
-      ]
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Chip-backed AI debt deals surpass $200bn",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
-      "date": "2026-12-14",
-      "author": null,
-      "summary": "Debt deals backed by artificial intelligence chips have exceeded $200 billion. This emerging asset class is expected to surpass data centre debt in the near future.",
-      "also": [],
-      "brief": {
-        "what": "Debt deals secured by artificial intelligence chips have reached a total value of $200 billion. This new asset class is projected to grow faster than data centre debt in the coming years.",
-        "who": "Lenders are the primary actors involved in providing this capital.",
-        "context": "The financing of AI infrastructure has evolved into a distinct asset class, shifting focus toward the underlying hardware components like chips.",
-        "why": "The growth is driven by the rapid expansion of AI infrastructure, though the article notes that lenders could face significant risks related to the potential depreciation of these hardware assets.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "$200bn",
-          "what": "total value of chip-backed AI debt deals"
-        }
-      ]
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "Is mathematics solved? How AI took over a field in four years",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04090-z",
-      "date": "2026-12-14",
-      "author": "Elizabeth Gibney",
-      "summary": "Artificial intelligence has rapidly advanced from struggling with basic arithmetic to solving complex, long-standing mathematical problems. Mathematician Timothy Gowers notes that AI models are now successfully tackling research-level challenges previously considered unsolvable.",
+      "summary": "Disney World serves as a practical case study for the economic strategy of price discrimination. The park effectively balances entertainment value with sophisticated revenue management techniques.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "Artificial intelligence models have evolved from basic chatbots to systems capable of solving high-level mathematical problems, including the unit distance problem and the Jacobian conjecture. These advancements have effectively dismantled previous skepticism from the mathematical community regarding AI's potential for scientific discovery.",
-        "who": "Mathematician Timothy Gowers, Google DeepMind, OpenAI, and Anthropic are the primary actors driving and documenting these developments.",
-        "context": "For years, mathematicians maintained that AI was limited by its inability to perform specialized research-level reasoning, often dismissing successes as mere literature searches or brute-force computation. These assumptions have been challenged as models like AlphaProof and Claude demonstrate sophisticated cross-disciplinary problem-solving.",
-        "why": "The rapid increase in AI power has allowed models to leverage vast datasets and specialized algorithms to solve problems that were previously considered unsolvable, leading Gowers to suggest that other scientific fields may soon face similar disruptions.",
+        "what": "Disney World is highlighted as a prime example of price discrimination, a strategy used to maximize revenue by charging different prices to different consumers for the same service.",
+        "who": "Disney World is the primary subject of this economic analysis.",
+        "context": "Price discrimination is a common business practice where firms capture consumer surplus by adjusting pricing structures based on varying willingness to pay.",
+        "why": "The article suggests that the park's operations provide a clear lesson in how businesses can successfully implement complex pricing models while maintaining consumer engagement.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Asian Stocks Decline on Fed, AI Trade Concerns: Markets Wrap",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "date": "2026-12-15",
+      "author": "Thomas Kutty Abraham and Toby Alder",
+      "summary": "Asian equity markets retreated as investors weighed the impact of potential Federal Reserve interest-rate hikes and the rising capital expenditures required for artificial intelligence infrastructure.",
+      "also": [],
+      "brief": {
+        "what": "Asian stock markets experienced a decline driven by concerns over persistent US inflation and the potential for additional interest-rate hikes by the Federal Reserve. Simultaneously, investors are scrutinizing the financial sustainability of the artificial intelligence boom, specifically regarding the high costs associated with building out necessary data centers.",
+        "who": "The Federal Reserve, whose monetary policy outlook is influencing global market sentiment, and investors in Asian equity markets.",
+        "context": "The market downturn occurs against a backdrop of inflationary pressure in the United States and a broader reassessment of the capital-intensive nature of the artificial intelligence sector.",
+        "why": "According to the report, the decline is attributed to fears that persistent inflation will force the Federal Reserve to raise interest rates further, combined with anxieties over the significant costs involved in expanding data-center infrastructure for AI.",
         "next": "The article doesn't say."
       },
-      "numbers": [
+      "earlier": [
         {
-          "figure": "80-year-old",
-          "what": "age of the unit distance problem challenge"
+          "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
+          "source": "Bloomberg",
+          "date": "2026-12-01"
         }
       ]
     },
     {
-      "topic": "science",
+      "topic": "markets",
       "importance": 1,
-      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04079-8",
-      "date": "2026-12-14",
-      "author": "Davide Castelvecchi",
-      "summary": "OpenAI has released a series of unverified preprints claiming to solve major number theory problems, including the abc conjecture and the Riemann hypothesis. These results reportedly utilize tools from computational complexity theory to transform complex arithmetic questions into more manageable polynomial problems.",
-      "also": [],
-      "brief": {
-        "what": "OpenAI published preprints claiming proofs for the abc conjecture and an extended Riemann hypothesis. These findings build upon previous work in computational complexity theory, which researchers suggest allows for the translation of difficult number-theoretic problems into simpler polynomial-based equivalents.",
-        "who": "OpenAI and Anthropic are the primary organizations competing to solve these mathematical challenges, with input from academic mathematicians like Ryan O'Donnell, Taylor Dupuy, and Kevin Barreto.",
-        "context": "The abc conjecture and Riemann hypothesis are long-standing, difficult problems in number theory. Previous attempts to prove these, such as Shinichi Mochizuki’s 2012 work, have faced significant skepticism and failed to gain broad acceptance within the mathematical community.",
-        "why": "The breakthroughs reportedly occurred because OpenAI applied tools from computational complexity theory to number theory, enabling a new method to measure the complexity of proofs and simplify arithmetic relationships.",
-        "next": "The preprints have not yet been independently verified by the scientific community."
-      }
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03458-5",
-      "date": "2026-12-14",
-      "author": "Olivier Pourret",
-      "summary": "Research suggests that relying on historical figures like Marie Skłodowska-Curie as the primary role model for women in science may limit public perception and career aspirations. Experts argue that increasing the visibility of contemporary, relatable female researchers is more effective at encouraging young people to pursue scientific paths.",
+      "title": "The Big Switcheroo in Markets This Year",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+      "date": "2026-12-15",
+      "author": "Joe Weisenthal and Tracy Alloway",
+      "summary": "Market analysts are questioning whether 2026 will mark the peak of the current artificial intelligence financing cycle.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "Studies indicate that societal stereotypes often associate science with men, with women currently representing only 33% of global researchers despite earning 44% of PhDs. Evidence shows that direct interaction with contemporary female scientists is significantly more effective at influencing student career choices than focusing solely on historical icons.",
-        "who": "The authors, who are Earth scientists and educators, and organizations like UNESCO, which tracks global researcher demographics.",
-        "context": "Long-standing 'draw-a-scientist' research demonstrates that children increasingly associate science with men as they age, creating barriers to entry for women in fields like engineering and physics.",
-        "why": "The authors argue that historical figures like Marie Skłodowska-Curie, while legendary, are often viewed as distant or exceptional, whereas relatable, mid-career scientists provide a more accessible model for students to emulate.",
-        "next": "The authors advocate for universities and professional societies to prioritize school visits, mentoring schemes, and the inclusion of diverse female researchers in educational materials and online databases."
+        "what": "Financial observers are evaluating the sustainability of the current investment cycle surrounding artificial intelligence.",
+        "who": "Market participants and analysts are the primary actors assessing these financial trends.",
+        "context": "The inquiry focuses on the longevity and potential saturation point of capital allocation toward AI technologies.",
+        "why": "The question is being raised to determine if the current period represents the zenith of AI-related funding.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Europe’s banks measure up to America’s better than you might think",
+      "source": "The Economist",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "European banks are performing more competitively against their American counterparts than common perceptions suggest. The narrative of Wall Street dominance often overlooks the improving financial standing of European institutions.",
+      "also": [],
+      "kind": "analysis",
+      "brief": {
+        "what": "European banks are demonstrating a level of competitiveness that challenges the prevailing assumption of American financial superiority. Despite long-standing perceptions of Wall Street's dominance, European institutions are measuring up to their American peers more effectively than previously thought.",
+        "who": "European and American banking institutions are the primary actors in this comparative assessment.",
+        "context": "The financial sector has historically viewed Wall Street as the benchmark for global banking success, often leading to a sense of envy among European competitors.",
+        "why": "The article suggests that the envy directed toward Wall Street is misplaced, implying that European banks have achieved a stronger relative performance than is widely recognized.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-15",
+      "author": "Dave Michaels",
+      "summary": "Senator Elizabeth Warren is spearheading a congressional inquiry into a $17 billion acquisition deal involving Instacart. The move signals increased legislative scrutiny regarding the proposed merger.",
+      "also": [],
+      "brief": {
+        "what": "Senator Elizabeth Warren is leading an effort to question a $17 billion merger deal involving Instacart. This inquiry highlights growing legislative interest in the transaction.",
+        "who": "Senator Elizabeth Warren is the primary actor leading the questioning of the deal.",
+        "context": "The inquiry focuses on a significant corporate acquisition within the delivery platform sector.",
+        "why": "The article does not specify the exact reasons for the scrutiny beyond the fact that Senator Warren is leading the effort to question the deal.",
+        "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "44%",
-          "what": "share of PhDs earned by women globally"
-        },
+          "figure": "$17 billion",
+          "what": "the total value of the Instacart deal"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-15",
+      "author": "Fabiana Negrin Ochoa",
+      "summary": "Cryptocurrencies declined as investors shifted away from risk assets amid a strengthening dollar and expectations of Federal Reserve interest-rate hikes.",
+      "also": [],
+      "brief": {
+        "what": "Cryptocurrency values dropped as investors moved capital out of risk assets. This shift occurred while the dollar climbed to a 21-month high.",
+        "who": "Investors and the Federal Reserve.",
+        "context": "The Federal Reserve is currently influencing market sentiment through firming expectations of future interest-rate hikes.",
+        "why": "The article states that the decline in crypto was driven by investors rotating out of risk assets and seeking safe-haven demand as the dollar strengthened.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
         {
-          "figure": "33%",
-          "what": "share of the world's researchers who are women"
+          "figure": "21-month high",
+          "what": "the peak level reached by the dollar"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "Movie Theaters Cash In on ‘Dunesday’ With Record Merch and 24-Hour Screenings",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/cmo-today/movie-theaters-cash-in-on-dunesday-with-record-merch-and-24-hour-screenings-28656c05?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-14",
-      "author": "Nat Ives",
-      "summary": "A former beauty marketer turned CEO discusses the challenges of transitioning from a Chief Marketing Officer role to the chief executive position.",
+      "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "A High Court judge has dismissed a legal claim brought by trading house Mercuria against the Baltic Exchange regarding losses incurred in the Strait of Hormuz. The judge noted that there is realistically arguable room for an appeal.",
       "also": [],
       "brief": {
-        "what": "The current leader of Chantecaille, who previously worked in beauty marketing, explains the process of overcoming industry skepticism regarding the transition of CMOs into CEO roles.",
-        "who": "The CEO of Chantecaille, a former beauty marketer.",
-        "context": "The transition of marketing executives into top leadership positions is a subject of debate within corporate management circles.",
-        "why": "The executive describes the specific efforts required to address and dismantle skepticism surrounding the professional evolution from a marketing-focused background to overall company management.",
+        "what": "The High Court dismissed a lawsuit filed by the trading house Mercuria against the Baltic Exchange, an organization often referred to as the 'Dow Jones of shipping.' The case centered on financial losses sustained in the Strait of Hormuz.",
+        "who": "Mercuria is the trading house that initiated the claim, while the Baltic Exchange is the defendant in the case.",
+        "context": "The Baltic Exchange provides maritime market data and indices that are widely used in the shipping industry to track freight rates and vessel values.",
+        "why": "The court ruled against Mercuria's claim, though the judge acknowledged that the case possesses grounds that could realistically support an appeal.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-15",
+      "author": "David Uberti",
+      "summary": "Vice President Vance has proposed increasing employee stock ownership to distribute national wealth more broadly. This initiative has sparked debate among corporate leaders and investors regarding potential share dilution.",
+      "also": [],
+      "brief": {
+        "what": "Vice President Vance is advocating for policies that would grant employees more stock in their companies as a mechanism for sharing in national wealth creation.",
+        "who": "Vice President Vance is the primary proponent, while corporate CEOs and investors are the stakeholders evaluating the proposal.",
+        "context": "The discussion centers on the tension between incentivizing workers through equity and the financial impact on existing shareholders.",
+        "why": "The proposal aims to allow workers to participate in the nation's vast wealth creation, though some companies express concern that such giveaways could dilute investor shares.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "If the AI boom is going to unravel, now would be a good time",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "The current AI investment boom faces a potential reckoning as trillions of dollars in future spending remain at stake. An early market correction may be preferable to the consequences of a larger, delayed collapse.",
+      "also": [],
+      "kind": "opinion",
+      "brief": {
+        "what": "The article suggests that if the current artificial intelligence investment boom is destined to unravel, an early market correction would be the lesser evil. This perspective emphasizes the risks associated with the trillions of dollars in capital that have yet to be deployed in the sector.",
+        "who": "The author of the Financial Times piece.",
+        "context": "The AI sector has seen massive capital inflows, with investors and corporations committing significant resources to develop and integrate these technologies.",
+        "why": "The author argues that an early reckoning is preferable to allowing the boom to continue unchecked, given the scale of future spending commitments that could lead to a more severe economic impact if the bubble bursts later.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "date": "2026-12-15",
+      "author": "Vincent Straub",
+      "summary": "Early-career researchers are encouraged to organize collectively to drive institutional reform and increase their research autonomy. The movement aims to address systemic barriers to scientific creativity and professional development.",
+      "also": [],
+      "kind": "opinion",
+      "brief": {
+        "what": "Early-career researchers (ECRs) are being urged to take proactive steps to reshape academia rather than waiting for institutional reforms. This call to action follows recent reports highlighting significant pay inequalities and mentoring deficiencies within the scientific community.",
+        "who": "Early-career researchers are the primary actors, encouraged to organize to improve their working conditions and research autonomy.",
+        "context": "The scientific community has recently faced scrutiny regarding doctoral pay disparities and the quality of mentorship, which are identified as major obstacles to the development of new scientists.",
+        "why": "The article suggests that current institutional structures create barriers to scientific creativity, necessitating self-organized efforts by researchers to secure greater autonomy.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "date": "2026-12-15",
+      "author": "Anthony Ruesta-Maijala",
+      "summary": "Anthropic has proposed using trusted-user programs to manage access to AI models capable of biological research. The move follows concerns regarding the potential for biological misuse of its Claude model.",
+      "also": [],
+      "kind": "analysis",
+      "brief": {
+        "what": "AI firm Anthropic has identified that its Claude model possesses capabilities that could lead to biological misuse. The company concluded that current content filters are insufficient to distinguish between legitimate researchers and malicious actors, suggesting that access to these specific AI capabilities should be restricted to trusted-user programs.",
+        "who": "Anthropic, an artificial-intelligence firm, is the primary actor responsible for the disclosure and the proposed policy shift.",
+        "context": "The disclosure has sparked debate regarding the security risks of frontier AI models, with some media reports sensationalizing the findings as bioweapons development. Nature argues that the core issue is establishing a framework for determining who qualifies for trusted access and on what basis.",
+        "why": "Anthropic stated that its existing content filters cannot effectively differentiate between researchers and malicious actors, necessitating a more controlled access model for high-risk biological capabilities.",
+        "next": "The article does not specify the next steps for implementing these trusted-user programs."
+      }
+    },
+    {
+      "topic": "environment",
+      "importance": 1,
+      "title": "UK government scraps low-emissions hydrogen target",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+      "date": "2026-12-15",
+      "author": null,
+      "summary": "The UK government has abandoned its previous target of producing 10GW of low-carbon hydrogen by 2030. Officials stated the goal was misaligned with current energy strategies.",
+      "also": [],
+      "brief": {
+        "what": "The UK government has scrapped a 2022 target to produce 10GW of low-carbon hydrogen by 2030. The Department for Energy Security and Net Zero determined the previous goal was misaligned.",
+        "who": "The UK government and the Department for Energy Security and Net Zero.",
+        "context": "The target was originally established by former Prime Minister Boris Johnson in 2022 as part of the nation's energy strategy.",
+        "why": "The energy department stated that the original goal was misaligned with the current energy landscape.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "10GW",
+          "what": "low-carbon hydrogen production target for 2030"
+        }
+      ]
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "Books Became His Mentors. As CEO, He Still Turns to One Author.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/articles/books-became-his-mentors-as-ceo-he-still-turns-to-one-author-852ef7c1?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-15",
+      "author": "Erle Norton",
+      "summary": "The CEO of a major aerospace company credits his leadership philosophy and strategic decision-making to the enduring influence of a specific author. He continues to utilize these literary lessons to navigate the complexities of the industry.",
+      "also": [],
+      "brief": {
+        "what": "The CEO of an aerospace firm maintains a practice of using literature as a primary mentorship tool, specifically relying on the works of one author to guide his professional conduct and corporate strategy.",
+        "who": "The unnamed CEO of an aerospace company.",
+        "context": "In the high-stakes environment of aerospace manufacturing and defense, executives often seek unconventional sources for leadership development and management frameworks.",
+        "why": "The CEO believes that the insights gained from his chosen author provide a consistent ethical and strategic compass that helps him manage the pressures of leading a large-scale industrial organization.",
         "next": "The article doesn't say."
       }
     }
