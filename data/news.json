@@ -1,510 +1,427 @@
 {
-  "generated": "2026-12-17",
-  "window": "2026-12-10 to 2026-12-17",
+  "generated": "2026-12-18",
+  "window": "2026-12-11 to 2026-12-18",
   "method": "Pulled automatically from 33 whitelisted outlets; ranked by outlet trust, how many outlets covered the story, recency and your topic weights.",
   "markets": {
-    "asof": "2026-12-17",
-    "label": "Thu 17 Dec · change on the day",
+    "asof": "2026-12-18",
+    "label": "Fri 18 Dec · change on the day",
     "source": "CNBC",
     "items": [
       {
         "name": "S&P 500",
-        "value": "6,974.08",
-        "change": "+1.17%"
+        "value": "7,196.60",
+        "change": "+3.19%"
       },
       {
         "name": "Dow",
-        "value": "47,916.42",
-        "change": "+0.43%"
+        "value": "48,973.79",
+        "change": "+2.21%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,448.499",
-        "change": "+1.48%"
+        "value": "24,420.175",
+        "change": "+4.14%"
       },
       {
         "name": "CAC 40",
-        "value": "8,042.31",
-        "change": "+0.37%"
+        "value": "8,112.10",
+        "change": "+0.47%"
       },
       {
         "name": "DAX",
-        "value": "25,095.14",
-        "change": "+1.09%"
+        "value": "25,317.27",
+        "change": "+0.56%"
       },
       {
         "name": "Brent oil",
-        "value": "$88.14",
-        "change": "+2.27%"
+        "value": "$88.82",
+        "change": "-0.94%"
       },
       {
         "name": "US 10-yr yield",
-        "value": "4.947%",
-        "change": "+0.05 pt"
+        "value": "4.975%",
+        "change": "+0.00 pt"
       },
       {
         "name": "EUR/USD",
-        "value": "1.07",
-        "change": "+0.3188%"
+        "value": "1.0717",
+        "change": "-0.056%"
       }
     ]
   },
   "week": [
     {
-      "text": "Poundland has been rescued from administration by investor Salim Patel, securing over 10,000 jobs. The deal is expected to be finalized in approximately six weeks.",
+      "text": "UK Prime Minister Andy Burnham has proposed a 10-year plan to abolish the House of Lords, while simultaneously facing a regional funding dispute following a U-turn on carbon capture policy.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "https://www.ft.com/content/a6f185d7-dbcf-44db-8e91-22eec44207bb?syn-25a6b1a6=1"
       ]
     },
     {
-      "text": "President Trump vetoed the Epstein Files Transparency Act, prompting Congress to prepare for a potential override vote. Meanwhile, US Commerce Secretary Howard Lutnick is set to face a Senate hearing regarding Nvidia chip export oversight.",
+      "text": "Central banks, including the Bank of England and the European Central Bank, are maintaining or raising interest rates to combat persistent inflation and rising energy costs.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+        "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
       ]
     },
     {
-      "text": "Authorities in California recovered $200 million in stolen Nvidia chips, while the FAA is investigating a plane collision at JFK and has fired six air traffic controllers for timecard fraud. An audit of FAA timekeeping practices is scheduled to begin in January.",
+      "text": "The US Congress has overridden President Trump's veto of the Epstein Files Transparency Act, while Trump Media is exploring a spinoff of Truth Social following a merger with a nuclear fusion company.",
       "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-        "https://www.aerotime.aero/articles/us-fires-air-traffic-controllers-timecard-fraud-laguardia",
-        "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport"
+        "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html"
       ]
     },
     {
-      "text": "India and the European Union signed a major trade agreement to liberalize commerce and strengthen supply chains. This move comes as global M&A activity reached $5.6 trillion in 2026, despite growing pessimism among bankers regarding the outlook for 2027.",
+      "text": "Elon Musk announced the distribution of SpaceX shares to eligible children via Trump Accounts, with further distributions scheduled for next year.",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "https://www.bloomberg.com/news/videos/2026-12-17/india-signs-eu-trade-deal-as-us-uncertainty-persists-video",
-        "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
-        "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos"
+        "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
       ]
     },
     {
-      "text": "Nature retracted a CRISPR gene-editing study following the death of a child who received the experimental treatment. Additionally, researchers identified that deep ocean heat and carbon may reach the surface faster than previously modeled.",
+      "text": "The European Union has fined TikTok $2 billion for addictive design features, requiring the company to submit a plan for significant platform changes by May.",
       "urls": [
-        "https://www.nature.com/articles/d41586-026-04134-4",
-        "https://www.nature.com/articles/d41586-026-03856-9"
+        "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
       ]
     }
   ],
   "watch": [
     {
-      "date": "2026-12-17",
-      "when": "",
-      "label": "Lutnick Senate Banking Committee hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2026-12-17",
-      "when": "This week",
-      "label": "Distribution of company-issued SpaceX shares",
-      "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
-    },
-    {
       "date": "2027-01-01",
-      "when": "January 2027",
-      "label": "FAA audit of timekeeping practices",
-      "url": "https://www.aerotime.aero/articles/us-fires-air-traffic-controllers-timecard-fraud-laguardia"
+      "when": "",
+      "label": "Domestic energy prices in the UK are expected to increase by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "",
+      "label": "Potential Bank of England interest rate rise",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2027-05-31",
+      "when": "End of May",
+      "label": "TikTok must submit a plan for design changes to the EU",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
     },
     {
       "date": "2027-06-01",
-      "when": "June of next year",
-      "label": "Distribution of Musk's personal SpaceX shares",
+      "when": "June",
+      "label": "Distribution of Elon Musk's personal SpaceX shares",
       "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
-    },
-    {
-      "date": "2035-01-01",
-      "when": "2035",
-      "label": "Target for reducing recycling-related carbon leakage",
-      "url": "https://www.nature.com/articles/s41586-026-11371-0"
     }
   ],
   "items": [
     {
-      "topic": "business",
+      "topic": "world",
       "importance": 3,
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17",
       "author": null,
-      "summary": "Discount retailer Poundland has been acquired out of administration by property investor Salim Patel, securing the future of 10,500 jobs. The deal preserves the company's operations across the UK, Ireland, and the Isle of Man.",
+      "summary": "Prime Minister Andy Burnham has unveiled a 10-year plan to overhaul the UK, including the abolition of the House of Lords in favor of an elected senate. The proposal faces scrutiny from Buckingham Palace and criticism from opposition leaders regarding its economic and constitutional implications.",
       "also": [
         {
-          "source": "Financial Times",
-          "author": null,
+          "source": "The New York Times",
+          "author": "Michael D. Shear and Stephen Castle",
           "date": "2026-12-17",
-          "title": "Poundland bought out of administration in rescue deal",
-          "url": "https://www.ft.com/content/288408b6-8bec-4e3c-8063-f727bb3b0fdf?syn-25a6b1a6=1",
-          "note": "Financial Times frames the story by emphasizing the formal exit from the administration process."
+          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+          "note": "The New York Times frames the story by emphasizing the specific goal of replacing the chamber with an elected senate."
         },
         {
-          "source": "City AM",
-          "author": "Felix Armstrong",
-          "date": "2026-12-16",
-          "title": "Poundland on brink of rescue deal with Blackburn-based shopping centre group",
-          "url": "https://www.cityam.com/poundland-on-brink-of-rescue-deal/",
-          "note": "City AM frames the story by highlighting the specific geographic origin of the buyer and the nature of the rescue negotiations."
+          "source": "The New York Times",
+          "author": "Stephen Castle",
+          "date": "2026-12-17",
+          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+          "note": "Al Jazeera highlights the historical age of the institution and the uncertainty of the transition process."
+        },
+        {
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-12-18",
+          "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss"
         }
       ],
       "brief": {
-        "what": "Poundland has been purchased by Salim Patel, a Blackburn-based property investor, in a last-minute deal that saves 10,500 jobs. The agreement includes the retailer's business and assets in the UK, the Isle of Man, and the Dealz stores in Ireland.",
-        "who": "Salim Patel, an investor who runs the Adhan Group, is the new owner. The retailer was previously owned by the US-based firm Gordon Brothers, which placed the company into administration.",
-        "context": "Poundland entered administration last month following weeks of uncertainty and reports of low stock levels. The company's former owners, Gordon Brothers, faced significant criticism from MPs regarding their management of the chain.",
-        "why": "Managing director Barry Williams stated the agreement rescued the company from a certain break-up. Administrators AlixPartners facilitated the sale after evaluating multiple potential buyers and rival retailers.",
-        "next": "The deal is expected to be completed in approximately six weeks, with the new owner and management working to stabilize store operations."
+        "what": "Prime Minister Andy Burnham introduced a 200-page, 10-year strategy titled 'Hope for Britain,' which proposes replacing the House of Lords with an elected senate and includes major policy shifts in housing, transport, and healthcare. The plan aims to reindustrialize regions and address long-term economic challenges, though it has drawn sharp criticism from opposition leaders who label it a 'wish list' that ignores immediate fiscal concerns.",
+        "who": "Prime Minister Andy Burnham is the primary architect of the plan, while Buckingham Palace is seeking assurances regarding legislative scrutiny, and opposition leaders including Kemi Badenoch have criticized the proposal.",
+        "context": "The House of Lords is the UK's unelected upper chamber, and Labour has long advocated for its reform or replacement to ensure greater democratic representation.",
+        "why": "Burnham claims the plan is necessary to 'turn Britain round' and provide a clear direction for the country, arguing that an unelected upper chamber is inappropriate for the 2030s.",
+        "next": "The government plans to consult on the senate proposal and expects to provide further funding details during a spending review next year."
       },
       "numbers": [
         {
-          "figure": "10,500 jobs",
-          "what": "number of staff positions saved by the acquisition"
+          "figure": "£20bn",
+          "what": "additional funding for council home construction"
         },
         {
-          "figure": "600 stores",
-          "what": "approximate number of retail locations in the UK and Ireland"
+          "figure": "792 members",
+          "what": "current size of the House of Lords"
         },
         {
-          "figure": "£1bn",
-          "what": "estimated value of the Adhan Group property portfolio"
+          "figure": "60p-a-mile",
+          "what": "proposed cap on long-distance train fares"
         },
         {
-          "figure": "14 shopping centres",
-          "what": "number of shopping centres owned by the Adhan Group"
+          "figure": "£400m",
+          "what": "support package for people living with frailty"
+        }
+      ]
+    },
+    {
+      "topic": "markets",
+      "importance": 3,
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17",
+      "author": null,
+      "summary": "The Bank of England has held interest rates at 4% following a split vote, as policymakers weigh persistent inflation against economic uncertainty. Rising energy costs linked to Middle East conflict continue to pressure the central bank's 2% inflation target.",
+      "also": [
+        {
+          "source": "The Telegraph",
+          "author": "Chris Price",
+          "date": "2026-12-17",
+          "title": "Bank of England keeps interest rates on hold",
+          "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/",
+          "note": "The Telegraph frames the decision as a deliberate choice to pause, while City AM focuses specifically on the 4% rate level."
+        },
+        {
+          "source": "City AM",
+          "author": "Charlie Conchie",
+          "date": "2026-12-17",
+          "title": "Bank of England holds interest rates at four per cent",
+          "url": "https://www.cityam.com/bank-of-england-holds-interest-rates-at-four-per-cent/"
+        }
+      ],
+      "brief": {
+        "what": "The Bank of England maintained its base interest rate at 4% in December 2026 following a narrow 5-4 vote. This decision follows a period of volatile rate adjustments and persistent inflationary pressure, with the central bank signaling that further hikes remain possible if Middle East conflicts continue to drive up energy costs.",
+        "who": "The Bank of England's Monetary Policy Committee, led by Governor Andrew Bailey, is responsible for setting the base rate to manage inflation.",
+        "context": "The UK economy is facing inflationary headwinds from global energy price volatility caused by the US-Israeli conflict with Iran. The Bank aims to keep inflation at a 2% target, but current levels remain significantly higher, impacting mortgage holders and savers.",
+        "why": "Policymakers are attempting to curb inflation, which has been pushed upward by rising fuel and energy costs. Governor Bailey noted that while the recent hold is not necessarily the start of a long sequence of hikes, the ongoing regional conflict makes future increases likely.",
+        "next": "The Bank of England has indicated that another rate rise as soon as February 2027 is possible, particularly as domestic energy prices are expected to increase by 26% in January."
+      },
+      "numbers": [
+        {
+          "figure": "4%",
+          "what": "current Bank of England base rate"
+        },
+        {
+          "figure": "3.6%",
+          "what": "UK inflation rate in November 2026"
+        },
+        {
+          "figure": "5.95%",
+          "what": "average two-year fixed residential mortgage rate"
+        },
+        {
+          "figure": "2.72%",
+          "what": "average easy access savings account rate"
+        },
+        {
+          "figure": "11.1%",
+          "what": "peak UK inflation rate in October 2022"
         }
       ]
     },
     {
       "topic": "world",
       "importance": 3,
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18",
       "author": null,
-      "summary": "President Trump vetoed the Epstein Files Transparency Act II, a bipartisan bill aimed at forcing the release of documents related to Jeffrey Epstein. Congress is expected to attempt an override of the veto shortly.",
-      "also": [
-        {
-          "source": "NPR",
-          "author": "Ava Berger",
-          "date": "2026-12-17",
-          "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-          "note": "NPR emphasizes the legislative conflict by highlighting the upcoming congressional override attempt."
-        },
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-17",
-          "title": "Trump vetoes Epstein files bill: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-          "note": "Al Jazeera frames the story around the immediate political uncertainty and the question of what happens next."
-        }
-      ],
-      "brief": {
-        "what": "President Trump vetoed the Epstein Files Transparency Act II just minutes before it was set to become law. The legislation, which passed with a 419-4 vote in the House and unanimous Senate support, would have allowed victims and lawmakers to sue the Justice Department for withheld documents.",
-        "who": "President Trump, who claims the bill is unconstitutional and harms witness protection, and bipartisan members of Congress, including Representatives Ro Khanna and Thomas Massie, who are pushing for an override.",
-        "context": "This follows a previous release of three million documents that some survivors argued failed to protect their identities while concealing the names of potential accomplices. The Justice Department has maintained that withholding certain files is necessary to protect victim identities and attorney-client privilege.",
-        "why": "Trump stated the bill would not increase transparency and would punish witnesses who assisted law enforcement. Conversely, critics like Representative Robert Garcia and lawyer Gloria Allred characterize the veto as an attempt to cover up information regarding Epstein's network.",
-        "next": "Congress is expected to vote on overriding the veto, which requires a two-thirds majority in both chambers."
-      },
-      "numbers": [
-        {
-          "figure": "419",
-          "what": "House of Representatives members who voted in favor of the bill"
-        },
-        {
-          "figure": "4",
-          "what": "House of Representatives members who voted against the bill"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 3,
-      "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-      "date": "2026-12-16",
-      "author": "Marina Dunbar",
-      "summary": "California authorities recovered over $200 million worth of stolen Nvidia computing chips found inside two hijacked tractor-trailers. The investigation into the sophisticated criminal syndicate is ongoing as national security concerns regarding chip distribution mount.",
-      "also": [
-        {
-          "source": "The Washington Post",
-          "author": "Todd Frankel",
-          "date": "2026-12-16",
-          "title": "Stolen Nvidia chips worth $200M recovered in California cargo-theft bust",
-          "url": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
-          "note": "The Washington Post emphasizes the recovery aspect, while Al Jazeera highlights the high-speed chase, and Fox Business focuses on the immigration status of the suspects and national security implications."
-        },
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-17",
-          "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss"
-        },
-        {
-          "source": "Fox Business",
-          "author": null,
-          "date": "2026-12-16",
-          "title": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle",
-          "url": "https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men"
-        }
-      ],
-      "brief": {
-        "what": "California police recovered stolen Nvidia computing chips valued at over $200 million from two tractor-trailers. The operation involved a specialized cargo theft taskforce and resulted in the arrest of two suspects.",
-        "who": "The Fontana police department and a regional cargo theft taskforce led the recovery, while suspects Amrinder Singh and Partap Rana Bhanu were taken into custody.",
-        "context": "Cargo theft is an escalating issue for the freight industry, with criminal groups frequently targeting commercial vehicles and trains at yards and stops. This recovery occurs alongside broader national security scrutiny regarding the unauthorized distribution of high-end processors.",
-        "why": "Fontana police sergeant Nathan Weiske stated the operation appeared to involve a sophisticated criminal syndicate. The recovery follows a trend of organized groups targeting freight infrastructure, with the Association of American Railroads reporting over 75,000 thefts last year.",
-        "next": "The investigation remains ongoing as detectives work to identify additional individuals involved in the theft."
-      },
-      "numbers": [
-        {
-          "figure": "$200m",
-          "what": "estimated total retail value of recovered Nvidia chips"
-        },
-        {
-          "figure": "75,000",
-          "what": "thefts recorded by the country's six largest railroad operators last y"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17",
-      "author": null,
-      "summary": "US Commerce Secretary Howard Lutnick faces a Senate hearing regarding his department's oversight of Nvidia chip exports to China. Lawmakers are investigating why the Commerce Department failed to blacklist Singaporean firm Megaspeed earlier despite ongoing probes into the diversion of billions of dollars in technology.",
-      "also": [
-        {
-          "source": "NPR",
-          "author": "Shannon Bond",
-          "date": "2026-12-17",
-          "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-          "note": "NPR frames the story by emphasizing the act of testifying amid the scandal."
-        },
-        {
-          "source": "Al Jazeera",
-          "author": null,
-          "date": "2026-12-17",
-          "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-          "note": "Al Jazeera frames the story by questioning the specific motivation behind the testimony regarding AI chip exports."
-        }
-      ],
-      "brief": {
-        "what": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee regarding the Commerce Department's role in the Nvidia scandal. The hearing focuses on why the department allowed Singaporean firm Megaspeed to trade with US companies despite an investigation into the illegal diversion of billions of dollars worth of advanced AI chips to China.",
-        "who": "Howard Lutnick, the US Commerce Secretary, is the primary subject of the inquiry, alongside Nvidia CEO Jensen Huang and the Singaporean tech firm Megaspeed.",
-        "context": "Since 2022, the US has banned the sale of advanced computer chips to Chinese entities to prevent the development of AI models by adversaries. The Commerce Department is responsible for enforcing these export controls.",
-        "why": "Lawmakers are questioning the department's delay in blacklisting Megaspeed and investigating potential conflicts of interest regarding Lutnick's former firm, Cantor Fitzgerald, and its investments in Nvidia.",
-        "next": "Lutnick will appear before the Senate Banking Committee on Thursday to answer questions regarding his department's oversight and his personal financial history."
-      }
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "US fires six air traffic controllers over timecard fraud after LaGuardia collision",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/us-fires-air-traffic-controllers-timecard-fraud-laguardia",
-      "date": "2026-12-16",
-      "author": "Stephen Pope",
-      "summary": "The U.S. Department of Transportation has fired six air traffic controllers for timecard fraud, including two who were absent during a fatal runway collision at LaGuardia Airport.",
-      "also": [
-        {
-          "source": "Wall Street Journal",
-          "author": "Andrew Tangel",
-          "date": "2026-12-16",
-          "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
-          "url": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal headline emphasizes the controllers leaving work early specifically in relation to the collision, whereas AeroTime focuses on the broader disciplinary action of firing six individuals."
-        }
-      ],
-      "brief": {
-        "what": "The U.S. Department of Transportation fired six air traffic controllers for timecard fraud, following an investigation into a March 2026 runway collision at LaGuardia Airport. Two of the fired controllers were absent from their posts during the incident, which involved an Air Canada Express jet striking a firefighting vehicle.",
-        "who": "The U.S. Department of Transportation (DOT), the Federal Aviation Administration (FAA), and the National Transportation Safety Board (NTSB) are the primary entities involved in the investigation and disciplinary actions.",
-        "context": "The incident occurred when a Bombardier CRJ900 collided with a firefighting vehicle, resulting in two pilot fatalities and 39 hospitalizations. The NTSB is currently investigating whether the controllers' absence contributed to the accident.",
-        "why": "The DOT initiated these firings after discovering timecard falsification. Transportation Secretary Sean Duffy requested a broader audit of timekeeping practices at the nation's 20 busiest airports to address potential fraud and systemic procedural issues.",
-        "next": "An audit of FAA timekeeping practices at the 20 busiest airports is scheduled to begin in January 2027."
-      },
-      "numbers": [
-        {
-          "figure": "20",
-          "what": "busiest airports subject to timekeeping procedure review"
-        },
-        {
-          "figure": "39",
-          "what": "people taken to hospitals following the collision"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 2,
-      "title": "Imperial Brands rejects £29bn takeover bid from Marlboro-maker",
-      "source": "City AM",
-      "url": "https://www.cityam.com/imperial-brands-rejects-29bn-takeover-bid-from-marlboro-maker/",
-      "date": "2026-12-17",
-      "author": "Rosie Harris-Davison",
-      "summary": "Imperial Brands has unanimously rejected a third takeover bid from Altria and Japan Tobacco, citing that the offer significantly undervalues the company. The proposed deal would have been the largest takeover on the London Stock Exchange in nearly a decade.",
-      "also": [
-        {
-          "source": "Wall Street Journal",
-          "author": "Ian Walker",
-          "date": "2026-12-17",
-          "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
-          "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=pls_whats_news_us_business_f",
-          "note": "The Wall Street Journal frames the story by highlighting the specific dollar value of the bid and the consortium nature of the approach."
-        },
-        {
-          "source": "Financial Times",
-          "author": null,
-          "date": "2026-12-17",
-          "title": "Imperial Brands rejects £28.8bn bid from rivals",
-          "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
-          "note": "The Financial Times headline focuses on the rejection of the bid and the specific valuation in pounds."
-        },
-        {
-          "source": "Wall Street Journal",
-          "author": "Joshua Kirby",
-          "date": "2026-12-16",
-          "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
-          "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=pls_whats_news_us_business_f"
-        }
-      ],
-      "brief": {
-        "what": "Imperial Brands rejected an unsolicited £28.5bn takeover bid from Altria and Japan Tobacco, which represented a 40 per cent premium to its prior market capitalisation. The offer, valued at £38 per share, was the third attempt by the pair to acquire the London-listed tobacco giant.",
-        "who": "Imperial Brands, led by chair John Rishton, is the target company, while Altria and Japan Tobacco are the acquiring parties.",
-        "context": "The bid follows two previous lower offers made in December. If successful, the deal would have involved carving up Imperial Brands based on geographic footprint, marking the largest takeover on the London Stock Exchange in nearly ten years.",
-        "why": "Imperial Brands rejected the bid because the board believes it significantly undervalues the company. Chair John Rishton stated the board has strong conviction in the firm's standalone prospects and current strategy to deliver shareholder returns.",
-        "next": "The board remains willing to consider further proposals and will continue to engage with shareholders."
-      },
-      "numbers": [
-        {
-          "figure": "£28.5bn",
-          "what": "valuation of the latest takeover bid"
-        },
-        {
-          "figure": "40 per cent",
-          "what": "premium to market capitalisation before interest emerged"
-        },
-        {
-          "figure": "£38",
-          "what": "valuation per share offered in the bid"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "Altria explores takeover bid for Imperial Brands",
-          "url": "https://www.ft.com/content/696e99b0-f6d1-4a1a-95b0-f68de88520d9?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
-      "topic": "aerospace",
-      "importance": 2,
-      "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-      "date": "2026-12-15",
-      "author": "Richard Luscombe",
-      "summary": "Two commercial aircraft collided on a terminal ramp at JFK International Airport during heavy fog, resulting in three minor injuries. The incident involved an El Al Boeing 787-9 and an Endeavor Air Bombardier CRJ-900.",
+      "summary": "The US Congress overwhelmingly overrode President Trump's veto of the Epstein Files Transparency Act II, enacting the legislation into law. Trump argued the bill threatens victim privacy and constitutional protections, while survivors have already initiated lawsuits to compel document disclosure.",
       "also": [
         {
           "source": "The New York Times",
-          "author": "Patrick McGeehan and Yan Zhuang",
-          "date": "2026-12-16",
-          "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-          "note": "The New York Times headline focuses specifically on the injury count rather than the collision event itself."
+          "author": "Matthew Goldstein",
+          "date": "2026-12-17",
+          "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+          "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+          "note": "The New York Times focuses on the legal actions taken by victims to influence the release process."
+        },
+        {
+          "source": "Reason",
+          "author": "Robby Soave",
+          "date": "2026-12-17",
+          "title": "Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'",
+          "url": "https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/",
+          "note": "Reason highlights the conflict between the president and Congress regarding the veto power."
+        },
+        {
+          "source": "Reason",
+          "author": "Matthew Petti",
+          "date": "2026-12-17",
+          "title": "Congress Overrides Trump's Veto on New Epstein Files Release",
+          "url": "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/"
         }
       ],
       "brief": {
-        "what": "Two aircraft clipped tails on a terminal ramp at JFK airport while operating in heavy fog, causing minor injuries to three people. The collision involved an El Al Boeing 787-9 and an Endeavor Air Bombardier CRJ-900, both of which were carrying a combined total of 310 passengers.",
-        "who": "The incident involved the Port Authority of New York and New Jersey, the FAA, El Al, and Delta Air Lines subsidiary Endeavor Air.",
-        "context": "This collision occurs amid heightened scrutiny of the US aviation industry following a series of recent safety incidents and a period of significant operational disruptions, including a nationwide groundstop.",
-        "why": "The FAA stated the collision occurred in a non-movement area where aircraft are not under air traffic control as the Boeing was being pushed back from its gate.",
-        "next": "The Federal Aviation Administration is currently investigating the collision."
+        "what": "Congress successfully overrode President Trump's veto of the Epstein Files Transparency Act II with near-unanimous bipartisan support, including a 415-5 House vote and a 98-1 Senate vote. The new law allows victims, lawmakers, and states to sue the Department of Justice over withheld or redacted Epstein-related documents.",
+        "who": "President Donald Trump, who vetoed the bill citing privacy and constitutional concerns; Attorney General Todd Blanche, who indicated potential legal challenges; and members of Congress who sought to force the disclosure of remaining government files.",
+        "context": "The legislation follows a 2025 law that resulted in the release of millions of pages of Epstein-related material, though many documents remained withheld. The override represents a rare rebuke of the president by his own Republican party.",
+        "why": "Trump claimed the bill would punish witnesses and fail to protect privacy, while lawmakers argued the public is frustrated with the government's handling of the files and that transparency is necessary.",
+        "next": "The Department of Justice faces immediate lawsuits from survivors seeking document disclosure, and Attorney General Blanche has signaled that the administration may challenge specific parts of the statute in court."
       },
       "numbers": [
         {
-          "figure": "310 passengers",
-          "what": "total number of passengers on both planes"
+          "figure": "415 to five",
+          "what": "House vote count to override the veto"
         },
         {
-          "figure": "3 people",
-          "what": "number of individuals who sustained injuries"
+          "figure": "98 senators",
+          "what": "Number of senators who voted to override"
+        }
+      ],
+      "earlier": [
+        {
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "topic": "world",
+      "importance": 2,
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18",
+      "author": null,
+      "summary": "Former Philippines Vice-President Sara Duterte has been removed from office following a Senate impeachment conviction for amassing unexplained wealth. The ruling disqualifies her from holding public office for life and significantly alters the political landscape ahead of the 2028 presidential election.",
+      "also": [
+        {
+          "source": "The New York Times",
+          "author": "Verena Hölzl and Jason Gutierrez",
+          "date": "2026-12-18",
+          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "note": "The New York Times frames the story as a definitive legal outcome of a trial, whereas Al Jazeera emphasizes Duterte's personal reaction to the verdict."
+        },
+        {
+          "source": "The New York Times",
+          "author": "Verena Hölzl",
+          "date": "2026-12-17",
+          "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+          "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+          "note": "The New York Times highlights the upcoming Senate vote in its secondary headline, focusing on the procedural timeline."
+        },
+        {
+          "source": "Al Jazeera",
+          "author": null,
+          "date": "2026-12-18",
+          "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss"
+        }
+      ],
+      "brief": {
+        "what": "The Philippine Senate voted to convict former Vice-President Sara Duterte on charges of amassing unexplained wealth, resulting in her immediate removal from office and a lifetime ban from public service. The verdict was secured with 15 votes, surpassing the two-thirds majority requirement of 14 votes from the 20 senators present.",
+        "who": "Sara Duterte is the ousted vice-president, while President Ferdinand Marcos Jr. is her political rival whose administration benefits from the verdict. The Senate acted as the impeachment court.",
+        "context": "Duterte and Marcos Jr. previously formed a powerful alliance for the 2022 elections, but their relationship deteriorated as they competed for political influence. Duterte was previously considered a leading candidate to succeed Marcos in 2028.",
+        "why": "The impeachment court found Duterte guilty of amassing unexplained wealth. The verdict provides President Marcos Jr. with greater political latitude to influence the selection of a successor who will not pursue legal action against him after his single term concludes.",
+        "next": "Duterte stated she has not yet decided on her future political plans and intends to consult with her lawyers after the holiday break."
+      },
+      "numbers": [
+        {
+          "figure": "15",
+          "what": "senators who voted to convict Duterte"
+        },
+        {
+          "figure": "14",
+          "what": "minimum votes required for conviction"
+        },
+        {
+          "figure": "20",
+          "what": "senators present for the verdict hearing"
         }
       ]
     },
     {
       "topic": "business",
       "importance": 2,
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
       "date": "2026-12-17",
-      "author": null,
-      "summary": "India and the European Union have signed a comprehensive trade agreement to liberalize commerce across a market of two billion people. The deal aims to strengthen supply chains and reduce trade barriers amidst shifting global geopolitical dynamics.",
+      "author": "The Associated Press",
+      "summary": "European Union regulators have issued a record $2 billion fine against TikTok for utilizing addictive design features that negatively impact user well-being. The company is required to implement significant platform changes, including the removal of infinite scroll and autoplay, or face further penalties.",
       "also": [
         {
-          "source": "National Review",
-          "author": "The Editors",
-          "date": "2026-12-16",
-          "title": "Trump’s One-Sided Trade Deals",
-          "url": "https://www.nationalreview.com/article/trump-s-trade-deals",
-          "note": "National Review frames the story as part of a broader critique of Trump's specific trade policies."
+          "source": "The New York Times",
+          "author": "Jeanna Smialek and Koba Ryckewaert",
+          "date": "2026-12-17",
+          "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+          "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+          "note": "The New York Times emphasizes the record-breaking nature of the fine in its headline."
+        },
+        {
+          "source": "The Guardian",
+          "author": "Jennifer Rankin in Brussels",
+          "date": "2026-12-17",
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+          "note": "The Guardian highlights the specific comparison of the app's design to a slot machine and uses the euro currency figure."
         }
       ],
       "brief": {
-        "what": "India and the EU finalized a trade deal covering 96% of EU exports to India and 99% of Indian exports to the EU. The agreement seeks to integrate the two economies, which together represent a quarter of global GDP.",
-        "who": "Indian Prime Minister Narendra Modi, European Commission President Ursula von der Leyen, and European Council President Antonio Costa led the negotiations.",
-        "context": "The deal follows India's recent trade agreements with the US and Canada, marking a shift from its historical reluctance toward free trade agreements. It occurs as global trade faces disruption from tariff wars and supply chain vulnerabilities.",
-        "why": "Leaders stated the agreement builds bridges during a time of geopolitical uncertainty and allows both sides to leverage complementary economic strengths, such as Indian labor-intensive goods and European advanced technology.",
-        "next": "The agreement requires approval from the European Parliament before it can be fully implemented."
+        "what": "The European Commission fined TikTok $2 billion for failing to mitigate risks associated with addictive design features like infinite scroll and autoplay. The company must now implement usage boundaries and safeguards to protect minors and vulnerable adults.",
+        "who": "The European Commission acted as the regulator, while TikTok is the platform being penalized.",
+        "context": "This action falls under the Digital Services Act (DSA), a regulatory framework requiring online platforms to protect users from harmful content and design practices. It follows a two-year investigation into the platform's impact on compulsive usage.",
+        "why": "The European Commission stated that TikTok prioritized profits over user well-being, comparing the app's design to a slot machine. TikTok disputes these findings, claiming the decision is based on political reasons rather than objective evidence, and intends to appeal.",
+        "next": "TikTok must submit a plan for design changes by the end of May or face additional periodic penalty payments."
       },
       "numbers": [
         {
-          "figure": "96%",
-          "what": "percentage of EU exports to India liberalized"
+          "figure": "$2 billion",
+          "what": "total fine issued to TikTok by the European Union"
         },
         {
-          "figure": "99%",
-          "what": "percentage of Indian exports to EU liberalized"
+          "figure": "1.9 billion euros",
+          "what": "the fine amount in the local currency of the European Union"
         },
         {
-          "figure": "$220bn",
-          "what": "value of bilateral goods and services trade"
+          "figure": "189 million users",
+          "what": "number of TikTok users within the 27-nation European bloc"
         },
         {
-          "figure": "$6.2bn",
-          "what": "India's surplus in goods trade"
-        },
-        {
-          "figure": "300,000",
-          "what": "annual limit for European cars by year 14"
-        }
-      ],
-      "earlier": [
-        {
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Trump to sign trade deal with India following months of tense negotiations",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/",
-          "source": "Washington Examiner",
-          "date": "2026-12-14"
+          "figure": "$18 billion",
+          "what": "amount Meta agreed to pay in a US legal settlement"
         }
       ]
+    },
+    {
+      "topic": "markets",
+      "importance": 2,
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "date": "2026-12-17",
+      "author": "Eshe Nelson",
+      "summary": "Major central banks are increasing interest rates to combat rising energy prices and broader inflationary pressures.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Associated Press",
+          "date": "2026-12-17",
+          "title": "European Central Bank raises rates again amid crippling inflation from Iran war",
+          "url": "https://nypost.com/2026/12/17/world-news/european-central-bank-raises-rates-again-amid-crippling-inflation-from-iran-war/",
+          "note": "The New York Post headline explicitly links the rate hikes to inflation caused by the war in Iran, whereas the original text focuses more broadly on energy prices."
+        }
+      ],
+      "brief": {
+        "what": "The European Central Bank has implemented its third interest rate hike of the year. This move is part of a broader effort by major central banks to address high energy costs that risk fueling widespread inflation.",
+        "who": "The European Central Bank is the primary actor managing monetary policy in response to economic conditions.",
+        "context": "Central banks globally are currently navigating a volatile economic environment characterized by elevated energy prices and the threat of persistent inflation.",
+        "why": "The rate increases are a response to high energy prices that threaten to ripple out into broader inflation across the economy.",
+        "next": "The article doesn't say."
+      }
     },
     {
       "topic": "business",
@@ -522,14 +439,14 @@
           "date": "2026-12-15",
           "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
           "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger",
-          "note": "Fox Business frames the story by specifically naming the merger partner as TAE Technologies and highlighting shareholder approval."
+          "note": "Fox Business frames the story by specifically naming TAE Technologies as the nuclear fusion developer involved in the merger."
         }
       ],
       "brief": {
         "what": "Trump Media has officially merged with a nuclear fusion developer and is now exploring a potential spinoff of its social media platform, Truth Social.",
-        "who": "Trump Media is the parent company of the Truth Social platform, which has recently integrated with a nuclear fusion entity.",
-        "context": "The company is navigating a transition following a corporate merger that combines its social media assets with nuclear fusion technology operations.",
-        "why": "The announcement follows the closing of a merger between Trump Media and a nuclear fusion company, prompting a strategic review of the social media platform's future structure.",
+        "who": "Trump Media is the parent company of the Truth Social platform, which has recently integrated with a nuclear fusion firm.",
+        "context": "The company is navigating a transition following a merger that combines its social media assets with nuclear fusion technology operations.",
+        "why": "The company made the announcement regarding the future of its social media platform immediately following the finalization of its merger with the nuclear fusion entity.",
         "next": "The company is currently exploring the possibility of spinning off Truth Social."
       },
       "earlier": [
@@ -549,43 +466,32 @@
       "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
       "date": "2026-12-16",
       "author": null,
-      "summary": "SpaceX CEO Elon Musk announced the start of a program to distribute company shares to children through active Trump Accounts. The initiative includes contributions from both the company and Musk personally.",
+      "summary": "SpaceX CEO Elon Musk announced that the distribution of company shares to eligible children via Trump Accounts will begin this week. The initiative includes shares from both the company and Musk's personal holdings.",
       "also": [
         {
           "source": "New York Post",
-          "author": "Reuters",
+          "author": "David DeTurris",
           "date": "2026-12-17",
-          "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
-          "url": "https://nypost.com/2026/12/17/business/spacex-says-musk-can-gift-shares-to-children-after-lock-up-waiver/",
-          "note": "The New York Post headlines focus specifically on the mechanics of the share transfer and the waiver of the lock-up period for the children's accounts."
-        },
-        {
-          "source": "New York Post",
-          "author": "Daniel Cody",
-          "date": "2026-12-15",
-          "title": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up",
-          "url": "https://nypost.com/2026/12/15/business/elon-musk-gives-update-on-spacex-trump-account-shares-heres-how-to-sign-your-kids-up/"
+          "title": "Elon Musk offers more details on Trump account SpaceX shares — what parents need to know",
+          "url": "https://nypost.com/2026/12/17/business/elon-musk-offers-more-details-on-trump-account-spacex-shares-what-parents-need-to-know/",
+          "note": "New York Post frames the story by emphasizing the implications for parents and the need for information regarding the accounts."
         }
       ],
       "brief": {
-        "what": "Elon Musk is beginning the distribution of SpaceX shares to children with active Trump Accounts, providing two shares per child. This follows a previous commitment where SpaceX contributes one share and Musk provides another from his personal holdings.",
-        "who": "Elon Musk, CEO of SpaceX, and Gwynne Shotwell, SpaceX COO, are the primary donors, while the Treasury Department oversees the Trump Accounts program.",
-        "context": "Trump Accounts were established by the 2025 One Big Beautiful Bill Act to provide tax-advantaged savings for children under 18. These accounts are invested in diversified index funds and allow for private and federal contributions.",
-        "why": "Musk stated the distribution is intended to give children a stake in the future. The program aims to encourage generational wealth building through the savings accounts.",
+        "what": "Elon Musk is initiating the distribution of SpaceX shares to active Trump Accounts, with children set to receive two shares each. The company is contributing one share, while Musk is providing one from his personal holdings.",
+        "who": "Elon Musk, SpaceX CEO; Gwynne Shotwell, SpaceX COO; and American children under 18 with Social Security numbers.",
+        "context": "Trump Accounts were established by the 2025 One Big Beautiful Bill Act to provide tax-advantaged savings for children, allowing for federal, private, and family contributions.",
+        "why": "Musk stated that it is important to give children a stake in the future, following a pledge made in November to distribute shares to active accounts.",
         "next": "The company-issued shares are being distributed this week, while Musk's personal shares are scheduled for distribution in June of next year following the expiration of his post-IPO stock lockup."
       },
       "numbers": [
         {
-          "figure": "2 shares",
-          "what": "number of SpaceX shares per child"
-        },
-        {
           "figure": "$75 billion",
-          "what": "capital raised during the SpaceX IPO"
+          "what": "amount raised by SpaceX in its IPO"
         },
         {
           "figure": "2 million shares",
-          "what": "personal donation from SpaceX COO"
+          "what": "personal donation of stock by Gwynne Shotwell"
         },
         {
           "figure": "$9 billion",
@@ -593,7 +499,11 @@
         },
         {
           "figure": "$1 billion",
-          "what": "contributions from friends and family"
+          "what": "contributions from friends and family members"
+        },
+        {
+          "figure": "8%",
+          "what": "decline in SpaceX stock price since IPO"
         }
       ],
       "earlier": [
@@ -602,6 +512,60 @@
           "url": "https://www.foxbusiness.com/markets/elon-musk-spacex-pledge-major-stock-donations-active-trump-accounts",
           "source": "Fox Business",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "What to Know About the Air India Flight 171 Crash Investigation",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+      "date": "2026-12-18",
+      "author": "Pranav Baskar and Suhasini Raj",
+      "summary": "Authorities are expected to release the final investigation report into the Air India Flight 171 crash soon. The findings come more than a year after the deadly disaster occurred.",
+      "also": [],
+      "brief": {
+        "what": "A final investigation report regarding the Air India Flight 171 crash is nearing completion. While the disaster occurred over a year ago, officials have provided minimal explanation regarding the cause of the incident until now.",
+        "who": "Authorities conducting the official investigation into the crash.",
+        "context": "The incident involves a deadly aviation disaster that took place more than twelve months ago, leaving the public and industry observers awaiting formal conclusions.",
+        "why": "The investigation is reaching its conclusion, which is expected to provide the explanations that have been absent since the event occurred.",
+        "next": "The final investigation findings are expected to be released soon."
+      }
+    },
+    {
+      "topic": "aerospace",
+      "importance": 2,
+      "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+      "date": "2026-12-18",
+      "author": "Lisa Cox Environment and climate correspondent",
+      "summary": "The South Australian government has amended environmental regulations to allow a rocket launch facility at a protected conservation site, sparking concerns over the survival of endangered bird species. The project aims to bolster the nation's sovereign space capability and attract international investment.",
+      "also": [],
+      "brief": {
+        "what": "The South Australian government approved clearing for an orbital launch complex at Whalers Way by amending native vegetation regulations to bypass a Native Vegetation Council recommendation. The project could see 42 rocket launches annually, which conservationists warn will threaten the endangered Eyre peninsula southern emu-wren and Mallee whipbird.",
+        "who": "The South Australian government and developer Southern Launch are the primary proponents, while BirdLife Australia and the Eyre Peninsula Environmental Protection Alliance oppose the site selection.",
+        "context": "Whalers Way is a protected conservation area governed by a longstanding state heritage agreement. The government's regulatory change allows clearing to proceed without formally altering the site's heritage boundaries.",
+        "why": "The government and Southern Launch argue the site is globally unique for polar and sun-synchronous orbits and essential for sovereign space capability, economic growth, and national security. Conservationists argue the site is ecologically critical and that the government bypassed established environmental protections.",
+        "next": "First works for the orbital launch complex are scheduled to begin in 2027."
+      },
+      "numbers": [
+        {
+          "figure": "42 rockets",
+          "what": "maximum annual launch capacity from the site"
+        },
+        {
+          "figure": "1,463",
+          "what": "full-time equivalent jobs supported over 10 years"
+        },
+        {
+          "figure": "770 hectares",
+          "what": "area of nearby native vegetation to be protected"
+        },
+        {
+          "figure": "500 jobs",
+          "what": "employment positions in Port Lincoln and lower Eyre peninsula"
         }
       ]
     },
@@ -616,287 +580,391 @@
       "summary": "Canadian officials are implementing new security measures to combat a long-running scheme where airport luggage handlers tagged suitcases containing drugs with the names of innocent passengers. This illicit practice resulted in unsuspecting travelers being arrested and imprisoned in foreign countries.",
       "also": [],
       "brief": {
-        "what": "Canadian authorities have introduced countermeasures to stop a yearslong criminal operation at a Toronto airport. In this scheme, luggage handlers surreptitiously attached the names of unsuspecting flyers to suitcases filled with narcotics, leading to the wrongful detention of those travelers abroad.",
-        "who": "Canadian officials are the primary actors responsible for announcing the new security protocols to address the criminal activity.",
-        "context": "The operation involved the exploitation of airport baggage handling systems to facilitate international drug trafficking by framing passengers.",
-        "why": "The measures were announced to counter a scheme that has persisted for years, which directly compromised the safety and legal status of travelers by using their identities to transport illicit substances.",
+        "what": "Canadian authorities have announced new protocols to address a criminal operation at a Toronto airport involving the tampering of luggage. Airport workers were found to be placing drug-filled suitcases under the names of travelers who had no knowledge of the contents, leading to their detention abroad.",
+        "who": "Canadian officials are the primary actors responsible for identifying the scheme and introducing the new countermeasures.",
+        "context": "The operation involved a yearslong pattern of luggage handlers manipulating baggage tags to implicate passengers in international drug trafficking.",
+        "why": "The measures were introduced to counter a scheme that exploited airport security vulnerabilities to frame travelers for drug smuggling.",
         "next": "The article doesn't say."
       }
     },
     {
-      "topic": "business",
+      "topic": "markets",
       "importance": 2,
-      "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
-      "date": "2026-12-17",
-      "author": null,
-      "summary": "Private equity firm Apollo Global Management's history of airline investments provides a potential roadmap for easyJet executives. The firm's past deals offer insights into the operational and financial shifts that may follow such an acquisition.",
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-18",
+      "author": "Anissa Gardizy",
+      "summary": "Accounting adjustments over the last two years have played a significant role in Nvidia's ability to consistently exceed market expectations. These subtle changes have effectively bridged the gap between potential misses and reported earnings beats.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "The Financial Times examines the implications of private equity firm Apollo Global Management potentially acquiring an airline, using past deals as a reference point for easyJet leadership. The analysis focuses on the strategic and operational adjustments typically associated with Apollo's investment approach.",
-        "who": "Apollo Global Management is the private equity group being analyzed, while easyJet executives are identified as the primary stakeholders observing these precedents.",
-        "context": "Private equity firms often employ aggressive restructuring strategies when acquiring companies in capital-intensive sectors like aviation. EasyJet is currently navigating a market environment where such external interest highlights the airline's valuation and operational profile.",
-        "why": "The article suggests that examining Apollo's historical track record is necessary because the firm's investment style is described as 'not for the faint-hearted,' implying significant changes for target companies.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-16",
-      "author": "Alison Sider",
-      "summary": "American Airlines is introducing a new loyalty tier called Silverbird to provide members with benefits earlier. This change coincides with the carrier raising the points requirements for its top-tier status levels.",
-      "also": [],
-      "brief": {
-        "what": "American Airlines is launching a new loyalty program tier named Silverbird, which allows customers to access perks at a lower threshold. Simultaneously, the airline is increasing the points required to achieve its highest loyalty status tiers.",
-        "who": "American Airlines is the primary actor implementing these structural changes to its loyalty program.",
-        "context": "Loyalty programs are a critical component of airline business models, designed to incentivize repeat travel and increase customer retention through tiered reward structures.",
-        "why": "The airline is adjusting its loyalty ladder to balance the introduction of an entry-level tier with higher requirements for its most exclusive status levels.",
+        "what": "Nvidia has utilized subtle accounting tweaks over the past two years to influence its financial performance, helping the company consistently report earnings that beat market expectations.",
+        "who": "Nvidia is the subject of the report regarding its financial reporting practices.",
+        "context": "Investors and analysts often scrutinize the quality of earnings to determine if profit growth is driven by operational success or accounting adjustments.",
+        "why": "The Wall Street Journal suggests that these accounting adjustments have been necessary to ensure the company avoids missing earnings targets.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Buyout Bankers Limp Toward 2027 With Forecasts Fading for LBOs",
+      "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-      "date": "2026-12-17",
-      "author": "Claire Ruckin, Eleanor Duncan and Michelle Cheng",
-      "summary": "Wall Street bankers are expressing uncharacteristic pessimism regarding the outlook for mergers and acquisitions activity in the coming year. This shift marks a departure from the typical annual optimism surrounding future deal-making prospects.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
+      "date": "2026-12-18",
+      "author": "Sagarika Jaisinghani",
+      "summary": "Bank of America strategists suggest that the significant equity market decline observed in December has generated a contrarian buy signal for investors.",
       "also": [],
       "brief": {
-        "what": "Wall Street bankers are forecasting a subdued environment for mergers and acquisitions (M&A) activity heading into the new year. Unlike previous holiday seasons where bankers typically predicted a resurgence in deal-making, current sentiment remains notably downbeat.",
-        "who": "Wall Street bankers, who are responsible for managing and forecasting M&A activity.",
-        "context": "It has become a recurring tradition for financial professionals to predict a rebound in M&A activity every December, though this year's outlook deviates from that historical pattern.",
-        "why": "The article notes that bankers are notably downbeat this year, contrasting with their usual tradition of swearing that M&A activity will roar back in the following year.",
+        "what": "Bank of America strategists have identified a contrarian buy signal following the sharp selloff in equity markets during December.",
+        "who": "Bank of America Corp. strategists, led by Michael Hartnett, are the primary actors providing this market assessment.",
+        "context": "The observation follows a period of notable downward pressure on stock prices throughout the final month of the year.",
+        "why": "The firm indicates that the recent steep selloff in equity markets has reached a threshold that triggers their contrarian buy signal indicator.",
         "next": "The article doesn't say."
       }
     },
     {
       "topic": "markets",
       "importance": 1,
-      "title": "Malik: Flexible Fuel Prices Add to UAE Inflation Pressure",
+      "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/malik-flexible-fuel-prices-stoke-uae-inflation-pressure-video",
-      "date": "2026-12-17",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
+      "date": "2026-12-18",
+      "author": "Joe Weisenthal and Tracy Alloway",
+      "summary": "Goldman Sachs strategists Hatzius and Snider share their outlook for the economy and stock market performance in 2027.",
+      "also": [],
+      "brief": {
+        "what": "Goldman Sachs strategists Hatzius and Snider are providing their professional outlook regarding the trajectory of the economy and stock market performance for the year 2027.",
+        "who": "Jan Hatzius and David Snider, strategists at Goldman Sachs.",
+        "context": "The report serves as a forward-looking analysis from a major investment bank regarding macroeconomic and equity market conditions.",
+        "why": "The strategists are evaluating future market and economic conditions to provide guidance on what investors can expect in the coming year.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "India Readies Bill to Raise Foreign Ownership in State Banks",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
+      "date": "2026-12-18",
+      "author": "Abhijit Roy Chowdhury and Siddhi Nayak",
+      "summary": "India is drafting legislation to increase foreign ownership limits in state-owned banks. The initiative aims to boost capital inflows while maintaining government control over the sector.",
+      "also": [],
+      "brief": {
+        "what": "The Indian government is preparing a bill to reform its state-owned banking sector by allowing higher levels of foreign capital investment. The proposed changes are designed to attract international funding while ensuring the state retains control over these financial institutions.",
+        "who": "The Indian government is the primary actor driving these legislative reforms.",
+        "context": "The move represents a significant shift in the management and capitalization strategy for India's state-run banking entities.",
+        "why": "The reforms are intended to attract more foreign capital into the banking sector without the government relinquishing its authority or control.",
+        "next": "The bill is set to be introduced in Parliament."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "Chinese IPO applications plummet 94% in second half",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+      "date": "2026-12-18",
       "author": null,
-      "summary": "Dubai's inflation rate remained stable in November, with consumer prices rising 5.47% compared to the previous year. This data follows the approval of the emirate's 2027-2029 budget.",
+      "summary": "Chinese IPO applications dropped by 94% in the second half of the year as regulators restricted new listings to stabilize the market. Only 15 listing bids were accepted for review during this period.",
       "also": [],
       "brief": {
-        "what": "Dubai's inflation rate held steady in November, with consumer prices increasing 5.47% year-on-year, nearly identical to the 5.48% recorded in October.",
-        "who": "The Dubai Statistics Center provided the inflation data, while Dubai Ruler Sheikh Mohammed Bin Rashid Al Maktoum approved the emirate's budget for 2027-2029.",
-        "context": "The emirate is currently managing its long-term fiscal planning through the newly approved multi-year budget cycle.",
-        "why": "The article notes that flexible fuel prices are contributing to ongoing inflation pressure within the region.",
+        "what": "Chinese IPO applications experienced a sharp 94% decline during the second half of the year, with regulators accepting only 15 listing bids for review.",
+        "who": "Chinese regulators are the primary actors, acting to restrict the volume of new public offerings.",
+        "context": "The reduction in IPO activity is part of a broader regulatory effort to support and stabilize domestic financial markets.",
+        "why": "Regulators are limiting the number of new offerings as a strategic measure to support market conditions.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "5.47%",
-          "what": "Dubai consumer price inflation in November"
+          "figure": "94%",
+          "what": "decline in Chinese IPO applications"
         },
         {
-          "figure": "5.48%",
-          "what": "Dubai consumer price inflation in October"
+          "figure": "15",
+          "what": "listing bids accepted for review"
         }
       ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "India Signs EU Trade Deal as US Uncertainty Persists",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-signs-eu-trade-deal-as-us-uncertainty-persists-video",
-      "date": "2026-12-17",
-      "author": null,
-      "summary": "India has signed a trade agreement with the European Union as part of a strategic effort to diversify its export markets. This move comes amid ongoing uncertainty regarding future United States trade policies.",
-      "also": [],
-      "brief": {
-        "what": "India has finalized a trade deal with the European Union to expand its export reach. The agreement serves as a hedge against the persistent uncertainty surrounding United States trade policy.",
-        "who": "India is the primary actor, with former WTO ambassador Jayant Dasgupta providing expert commentary on the deal's implications.",
-        "context": "India is actively seeking to broaden its international trade footprint to reduce reliance on specific markets. This initiative follows a period of instability in global trade relations involving the United States.",
-        "why": "According to the report, the deal is driven by the need to diversify export markets and capitalize on opportunities for labor-intensive sectors.",
-        "next": "The article doesn't say."
-      },
-      "earlier": [
-        {
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "topic": "business",
-      "importance": 1,
-      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/what-a-major-compute-buyer-is-seeing-in-the-market-right-now",
-      "date": "2026-12-17",
-      "author": "Joe Weisenthal and Tracy Alloway",
-      "summary": "Major compute buyers are increasingly securing deals with lesser-known neocloud providers. This shift highlights evolving procurement strategies within the cloud infrastructure market.",
-      "also": [],
-      "brief": {
-        "what": "Major compute buyers are actively establishing agreements with neocloud providers that lack widespread name recognition. This trend indicates a diversification of cloud service procurement beyond traditional industry leaders.",
-        "who": "Major compute buyers are the primary actors, acting as the entities sourcing cloud infrastructure.",
-        "context": "The cloud computing landscape is expanding as organizations seek alternatives to established providers, leading to the emergence of 'neoclouds' as viable partners for large-scale compute needs.",
-        "why": "The article suggests this shift is occurring as buyers explore new market options to meet their compute requirements.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
-      "date": "2026-12-17",
-      "author": "Eshe Nelson",
-      "summary": "The European Central Bank faces criticism for its persistent gender imbalance in leadership as Christine Lagarde prepares to depart. The institution remains characterized by a lack of female representation at its highest decision-making levels.",
-      "also": [],
-      "brief": {
-        "what": "Christine Lagarde is preparing to exit her role at the European Central Bank, leaving behind an institution with a deeply entrenched gender imbalance within its leadership council.",
-        "who": "Christine Lagarde, the outgoing leader of the European Central Bank, is identified as a pioneer who broke barriers during her tenure.",
-        "context": "The European Central Bank is the central institution responsible for monetary policy in the eurozone, and its leadership council is the primary body tasked with setting these policies.",
-        "why": "The article notes that despite Lagarde's individual efforts to break barriers, the institution continues to struggle with a lack of gender diversity in its top-tier leadership positions.",
-        "next": "The article doesn't say."
-      }
     },
     {
       "topic": "aerospace",
       "importance": 1,
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "title": "Using space to fix the weather forecast with Rei Goffer",
       "source": "SpaceNews",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "date": "2026-12-16",
-      "author": "Airbus",
-      "summary": "Airbus Crisa has introduced the MVPCU, a centralized power conditioning unit designed to streamline energy distribution across various satellite platforms. The system utilizes screened automotive components to improve cost efficiency and simplify spacecraft power architecture.",
+      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "date": "2026-12-17",
+      "author": "SpaceNews Editor",
+      "summary": "Tomorrow.io co-founder Rei Goffer discusses how AI and low Earth orbit satellite constellations can improve the accuracy of weather forecasting. The discussion highlights the integration of advanced computing to manage chaotic atmospheric data.",
       "also": [],
       "brief": {
-        "what": "Airbus Crisa launched the MVPCU, a modular power conditioning system that centralizes energy management, storage, and distribution into one enclosure. The unit supports a 100 V payload bus and is currently flight-qualified at TRL 8.",
-        "who": "Airbus Crisa is the developer of the MVPCU, targeting satellite manufacturers and platform integrators.",
-        "context": "Traditional spacecraft power systems rely on distributed secondary converter boxes, which increase system integration complexity and platform costs. The MVPCU aims to replace these legacy architectures with a standardized, high-efficiency assembly.",
-        "why": "The design relies on selected Commercial Off-The-Shelf (COTS) automotive components to leverage mature supply chains and cost efficiencies, while maintaining high-reliability spaceflight standards. This approach is intended to eliminate non-recurring development risks and optimize power mass fractions for diverse mission profiles.",
+        "what": "SpaceNews interviewed Rei Goffer, co-founder of Tomorrow.io, regarding the use of AI and low Earth orbit assets to enhance weather prediction capabilities. Separately, the article profiles Xiphos Systems, a company providing embedded computing solutions for space applications, which has delivered over 1,000 processor cards to date.",
+        "who": "Rei Goffer, co-founder and chief strategy officer at Tomorrow.io, and Xiphos Systems, a provider of compact computing solutions for aerospace.",
+        "context": "The aerospace industry is increasingly utilizing low Earth orbit for data collection and deploying high-performance computing to process complex environmental information.",
+        "why": "The interview explores how AI can address chaotic weather patterns, while Xiphos Systems focuses on providing commercial off-the-shelf processing platforms to support reliable mission computing.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "100 V",
-          "what": "high-voltage payload bus generated by the unit"
-        },
-        {
-          "figure": "TRL 8",
-          "what": "current flight-qualification status of the unit"
+          "figure": "over 1,000",
+          "what": "processor cards delivered by Xiphos Systems"
         }
       ]
     },
     {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+      "date": "2026-12-17",
+      "author": "Spirit Electronics",
+      "summary": "Spirit Electronics has partnered with ForwardEdge ASIC to integrate advanced silicon design and intellectual property into its domestic semiconductor supply chain. This collaboration aims to streamline the development of high-reliability electronics for aerospace, defense, and government customers.",
+      "also": [],
+      "brief": {
+        "what": "Spirit Electronics and ForwardEdge ASIC have formed a strategic collaboration to combine Spirit's domestic manufacturing and qualification infrastructure with ForwardEdge's silicon design and intellectual property expertise. This partnership allows customers to access a more integrated, turnkey semiconductor supply chain, which ForwardEdge ASIC notes achieves an 87% first-pass success rate.",
+        "who": "Spirit Electronics, a vertically integrated manufacturing provider, and ForwardEdge ASIC, a U.S.-based semiconductor supplier, are the primary partners.",
+        "context": "Customers in the aerospace and defense sectors often struggle with coordinating multiple suppliers and technical disciplines for custom silicon development. Spirit Electronics operates as a domestic, certified provider to help these clients manage manufacturing, reliability, and lifecycle requirements.",
+        "why": "The companies stated the partnership aims to provide greater flexibility and agility for customers modernizing legacy systems or developing next-generation architectures. According to Spirit CEO Marti McCurdy, the move is intended to deliver the velocity and capacity required by customers while maintaining compliance.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "87%",
+          "what": "ForwardEdge ASIC first-pass ASIC success rate"
+        }
+      ]
+    },
+    {
+      "topic": "aerospace",
+      "importance": 1,
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+      "date": "2026-12-17",
+      "author": "Moog Inc.",
+      "summary": "Moog Inc. has been selected by NASA’s Jet Propulsion Laboratory to supply eight chemical propulsion thrusters for the SkyFall Mars mission's cruise stage. These thrusters will provide critical attitude and trajectory control for the mission, which aims to deploy three aerial scouts to map Martian ice and weather.",
+      "also": [],
+      "brief": {
+        "what": "Moog Inc. will design, manufacture, and test eight integrated chemical propulsion thrusters for NASA's SkyFall mission to Mars. These thrusters are essential for the cruise stage to perform final attitude and trajectory corrections after separating from the Space Reactor-1 spacecraft.",
+        "who": "Moog Inc. is the propulsion system provider, while NASA’s Jet Propulsion Laboratory is the agency managing the SkyFall mission.",
+        "context": "The SkyFall mission follows the success of the Ingenuity Mars Helicopter and intends to use a fleet of aerial scouts to map Martian ice, study weather, and identify potential landing zones for future human exploration. Moog’s selection is based on its heritage with previous NASA missions like Mars 2020 and SMAP.",
+        "why": "According to Moog program manager Chris Alongi, the company was chosen because its decades of propulsion experience, vertically integrated manufacturing, and testing capabilities provide the performance, reliability, and schedule certainty required for the mission.",
+        "next": "Moog will proceed with the design, manufacture, and testing of the thrusters for delivery to NASA."
+      }
+    },
+    {
+      "topic": "markets",
+      "importance": 1,
+      "title": "US retail investors’ exposure to AI stocks grows to more than a third",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+      "date": "2026-12-18",
+      "author": null,
+      "summary": "US retail investors have increased their exposure to artificial intelligence stocks to over one-third of their portfolios. This concentration has sparked concerns that a potential sector slowdown could negatively impact American consumers and the broader economy.",
+      "also": [],
+      "brief": {
+        "what": "Retail investors in the United States have expanded their investment exposure to artificial intelligence stocks, with holdings now accounting for more than a third of their portfolios.",
+        "who": "US retail investors are the primary actors identified in the report.",
+        "context": "The trend reflects a growing concentration of assets within the artificial intelligence sector among individual investors.",
+        "why": "The concentration of these holdings has generated fears that a slowdown in the AI sector could adversely affect American consumers and the wider economy.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
       "topic": "business",
       "importance": 1,
-      "title": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market",
+      "title": "Private equity investor Hg explores selling software businesses",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
+      "date": "2026-12-18",
+      "author": null,
+      "summary": "Private equity firm Hg is evaluating the potential sale of its software portfolio companies, Visma and The Access Group. The move aims to generate liquidity and return capital to its investors.",
+      "also": [],
+      "brief": {
+        "what": "The technology-focused private equity firm Hg is exploring the sale of its stakes in software companies Visma and The Access Group. This strategic review is intended to facilitate the return of cash to the firm's backers.",
+        "who": "Hg is the private equity investor managing the software businesses, while Visma and The Access Group are the specific units being considered for potential divestment.",
+        "context": "Private equity firms frequently evaluate the sale of portfolio companies as part of their investment lifecycle to realize gains and provide returns to their limited partners.",
+        "why": "The firm is considering these sales to return cash to its backers, reflecting a standard practice for private equity groups looking to exit mature investments.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "business",
+      "importance": 1,
+      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
       "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/earnings/lennar-fourth-quarter-profit-revenue-fall-on-weak-housing-market-091c5d39?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-16",
-      "author": "Elias Schisgall",
-      "summary": "Lennar reported a significant decline in fourth-quarter profit compared to the previous year, citing a weak housing market.",
+      "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-18",
+      "author": "Nick Kostov",
+      "summary": "Actress Ursula Andress has lost a $21 million fortune that was funneled into a complex network of Swiss bank accounts, art, and African business ventures.",
       "also": [],
       "brief": {
-        "what": "Lennar reported a fourth-quarter profit of $14 million, a sharp decrease from the $490.2 million profit recorded during the same period last year.",
-        "who": "Lennar, a homebuilder.",
-        "context": "The company is operating within a housing market that is currently experiencing weakness.",
-        "why": "The decline in profit and revenue is attributed to a weak housing market.",
+        "what": "Actress Ursula Andress suffered the loss of a $21 million fortune, which was dispersed across a web of Swiss bank accounts, fine art investments, and obscure African ventures.",
+        "who": "Ursula Andress is the primary individual affected by the loss of her assets, which were tied to a Swiss financier.",
+        "context": "The assets were managed through a complex financial structure involving international banking and alternative investments.",
+        "why": "The article indicates the funds disappeared into a web of accounts and ventures managed by a Swiss financier.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "$14 million",
-          "what": "fourth-quarter profit"
-        },
-        {
-          "figure": "$490.2 million",
-          "what": "fourth-quarter profit from a year earlier"
+          "figure": "$21 million",
+          "what": "the total fortune of Ursula Andress that disappeared"
         }
       ]
     },
     {
-      "topic": "markets",
+      "topic": "business",
       "importance": 1,
-      "title": "Can Nvidia remain the central bank of AI?",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+      "title": "Toyota issues recalls for 147,000 trucks and SUVs over engine stalling defects",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/toyota-issues-recalls-147000-trucks-suvs-over-engine-stalling-defects",
       "date": "2026-12-17",
       "author": null,
-      "summary": "Nvidia faces potential challenges as the capital-intensive neoclouds supported by CEO Jensen Huang encounter operational setbacks. These difficulties are currently testing the chipmaker's ongoing role in sustaining the broader artificial intelligence industry.",
-      "also": [],
-      "kind": "analysis",
+      "summary": "Toyota is issuing two separate safety recalls for approximately 147,000 Tundra Hybrid and Sequoia vehicles in the U.S. due to engine defects that may cause stalling.",
+      "also": [
+        {
+          "source": "New York Post",
+          "author": "Fox Business",
+          "date": "2026-12-17",
+          "title": "Toyota recalls 147,000 trucks and SUVs over engine stalling defects",
+          "url": "https://nypost.com/2026/12/17/business/toyota-recalls-147000-trucks-suvs-over-engine-stalling-defects/",
+          "note": "The New York Post headline is nearly identical to the Fox Business headline, framing the story with the same focus on the defect and vehicle count."
+        }
+      ],
       "brief": {
-        "what": "Nvidia is experiencing pressure as the neocloud infrastructure projects championed by Jensen Huang face significant setbacks. These developments are testing the company's ability to maintain its position as a central pillar of the AI industry.",
-        "who": "Jensen Huang, the CEO of Nvidia, is the primary figure driving the company's support for capital-intensive neocloud initiatives.",
-        "context": "Nvidia has become a central figure in the AI sector, often referred to as the 'central bank of AI' due to its influence over the industry's growth and infrastructure development.",
-        "why": "The article suggests that the capital-intensive nature of these neoclouds is creating setbacks that challenge Nvidia's support for the wider industry.",
-        "next": "The article doesn't say."
-      }
+        "what": "Toyota has initiated two safety recalls affecting 147,000 Tundra Hybrid and Sequoia vehicles in the U.S. to address engine stalling risks. The issues involve potential machining debris in 122,000 vehicles and incorrectly manufactured camshafts in 25,000 vehicles.",
+        "who": "Toyota is the manufacturer responsible for the recalls, which impact specific model years of Tundra Hybrid and Sequoia vehicles.",
+        "context": "Engine stalling while driving can lead to reduced motive power and an increased risk of crashes if vehicles are unable to resume driving on highways.",
+        "why": "Toyota stated that machining debris may not have been cleared during production, while the camshaft issue stems from a specific production lot from a supplier that could cause the part to snap.",
+        "next": "Toyota is currently developing a remedy for the machining debris recall, while dealers will inspect and replace affected camshafts for free."
+      },
+      "numbers": [
+        {
+          "figure": "147,000",
+          "what": "total U.S. vehicles recalled across two cases"
+        },
+        {
+          "figure": "122,000",
+          "what": "vehicles recalled due to potential machining debris"
+        },
+        {
+          "figure": "25,000",
+          "what": "vehicles recalled due to incorrectly manufactured camshafts"
+        },
+        {
+          "figure": "300",
+          "what": "estimated number of affected camshafts installed"
+        }
+      ]
     },
     {
       "topic": "business",
       "importance": 1,
-      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+      "title": "Akzo Nobel Narrows in on Private Equity for Unit Sale",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/deals/akzo-nobel-narrows-in-on-private-equity-for-unit-sale-fd21e0b8?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-18",
+      "author": "Aimée Look",
+      "summary": "Akzo Nobel is focusing exclusively on private equity firms as potential buyers for its European vehicle-refinishing division. The company has ruled out selling the unit to industry competitors.",
+      "also": [],
+      "brief": {
+        "what": "Akzo Nobel CEO Greg Poux-Guillaume announced that the company is limiting the sale of its European vehicle-refinishing business to private equity groups. The firm has decided against pursuing potential deals with industry peers.",
+        "who": "Akzo Nobel, led by CEO Greg Poux-Guillaume, is the primary actor managing the divestment of its European vehicle-refinishing unit.",
+        "context": "The company is currently evaluating strategic options for its portfolio, specifically regarding the future ownership of its vehicle-refinishing operations in Europe.",
+        "why": "According to CEO Greg Poux-Guillaume, the decision to target private equity firms rather than industry competitors is a strategic choice for the unit's sale process.",
+        "next": "The article doesn't say."
+      }
+    },
+    {
+      "topic": "environment",
+      "importance": 1,
+      "title": "Burnham’s £20bn carbon capture U-turn triggers regional funding row",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/a6f185d7-dbcf-44db-8e91-22eec44207bb?syn-25a6b1a6=1",
+      "date": "2026-12-18",
+      "author": null,
+      "summary": "The UK government has reversed its support for carbon capture technology for the third time in 15 years. This decision has sparked a funding dispute involving regional leader Andy Burnham.",
+      "also": [],
+      "brief": {
+        "what": "The UK government has withdrawn support for a £20bn carbon capture project, marking the third major reversal of policy regarding this technology within the last 15 years.",
+        "who": "Andy Burnham is the regional leader involved in a funding row following the government's decision.",
+        "context": "Carbon capture is a technology intended to reduce emissions, but it has faced inconsistent support from the UK government over the past decade and a half.",
+        "why": "The article does not specify the government's reasoning for the reversal, only noting that it has triggered a regional funding dispute.",
+        "next": "The article doesn't say."
+      },
+      "numbers": [
+        {
+          "figure": "£20bn",
+          "what": "value of the carbon capture project"
+        }
+      ]
+    },
+    {
+      "topic": "science",
+      "importance": 1,
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4",
       "date": "2026-12-17",
-      "author": null,
-      "summary": "Private capital firm CVC has initiated legal action against rival investors, claiming they were coerced into selling their stake in the outdoor furniture company Keter at an undervalued price.",
+      "author": "Diana Kwon",
+      "summary": "The Alternative for Germany (AfD) party has formed a minority government in Saxony-Anhalt, sparking concerns among researchers regarding the future of academic freedom. Academic organizations are monitoring the situation closely to prevent potential interference with university funding and research priorities.",
       "also": [],
       "brief": {
-        "what": "CVC has filed a lawsuit against rival investors, alleging that the firm was forced to divest its shares in the outdoor furniture manufacturer Keter at a knockdown price.",
-        "who": "CVC is the private capital giant acting as the plaintiff, while the defendants are a group of rival investors involved in the Keter transaction.",
-        "context": "Keter is an outdoor furniture business that has become the subject of a legal dispute between competing investment firms regarding the terms of a share sale.",
-        "why": "CVC claims that it was forced to sell its shares in Keter under unfavorable financial conditions, leading to the current litigation.",
-        "next": "The article doesn't say."
-      }
+        "what": "The far-right Alternative for Germany (AfD) party has taken power in the state of Saxony-Anhalt after securing 44% of the vote, marking the first time a far-right party has led a German state since the Second World War. This shift grants the party influence over higher-education policy and research funding, prompting academic institutions to vow to protect academic freedom.",
+        "who": "Ulrich Siegmund, the newly appointed premier of Saxony-Anhalt, leads the minority AfD government, while the German Rectors’ Conference (HRK) and the Alliance of Science Organisations represent the scientific community's opposition to potential political interference.",
+        "context": "In Germany, university funding and research priorities are managed at the state level. The AfD's platform includes calls to abolish gender studies and postcolonialism, and to critically examine climate-protection policies.",
+        "why": "The AfD spokesperson Christoph Birghan argues that scientific fields like climate and social sciences have become overly politicized and suffer from a 'rampant cancel culture,' while academic groups fear the party's agenda threatens the reputation and standards of German research.",
+        "next": "The AfD will need to secure support from other political parties to pass budgets and legislation."
+      },
+      "numbers": [
+        {
+          "figure": "44%",
+          "what": "share of the vote won by the AfD in the state election"
+        },
+        {
+          "figure": "272",
+          "what": "number of universities represented by the German Rectors’ Conference"
+        }
+      ]
     },
     {
-      "topic": "markets",
+      "topic": "science",
       "importance": 1,
-      "title": "Top Fed official warns of threat to financial stability from AI boom",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-      "date": "2026-12-16",
-      "author": null,
-      "summary": "A top Federal Reserve official has cautioned that the rapid expansion of data centers, fueled by the artificial intelligence boom, poses potential risks to financial stability. The warning centers on the lack of transparency in the financing structures supporting these massive infrastructure projects.",
-      "also": [],
-      "brief": {
-        "what": "The Federal Reserve's vice-chair for supervision has issued a warning regarding the financial stability risks associated with the current data center construction surge. The concern specifically targets the increasingly opaque financing methods being utilized to support this infrastructure build-out.",
-        "who": "The Federal Reserve's vice-chair for supervision is the primary actor, acting in their regulatory capacity to monitor systemic financial risks.",
-        "context": "The rapid development of artificial intelligence has necessitated a massive increase in data center capacity, requiring significant capital investment.",
-        "why": "The official highlighted concerns because the financing underpinning the data center expansion is becoming increasingly opaque, which could threaten broader financial stability.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "markets",
-      "importance": 1,
-      "title": "Why nobody wants luxury stocks this Christmas",
-      "source": "The Economist",
-      "url": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
-      "date": "2026-12-16",
-      "author": null,
-      "summary": "Luxury stocks are facing a downturn as consumer demand wanes ahead of the holiday season. Investors are increasingly cautious about the sector's growth prospects.",
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "date": "2026-12-17",
+      "author": "Miryam Naddaf",
+      "summary": "The year 2027 is set to feature significant advancements in AI-driven physics, new FDA-approved gene therapies, and lunar exploration missions. Major developments include the potential commercialization of fusion energy and the expansion of AI applications in drug discovery.",
       "also": [],
       "kind": "analysis",
       "brief": {
-        "what": "Luxury retail stocks are experiencing a decline in market interest as the holiday shopping season approaches. The sector is struggling to maintain momentum amid shifting consumer sentiment.",
-        "who": "Investors and luxury retail companies operating on Madison Avenue and beyond.",
-        "context": "The luxury goods market is currently navigating a period of cooling demand, which is impacting stock valuations and investor confidence.",
-        "why": "The article suggests that the lack of appetite for luxury stocks is driven by broader market trends and a cooling in consumer spending habits.",
-        "next": "The article doesn't say."
-      }
+        "what": "The year 2027 will see a convergence of breakthroughs in AI, biotechnology, and space exploration. Key milestones include the potential FDA approval of personalized mRNA cancer vaccines and CRISPR-based gene therapies, alongside the deployment of lunar missions like the LuSEE-Night telescope. Additionally, the fusion energy sector will reach a critical juncture as Commonwealth Fusion Systems prepares to activate its SPARC reactor.",
+        "who": "Key actors include AI firms like Anthropic and OpenAI, biotech companies such as Moderna, Intellia Therapeutics, and Compass Pathways, and space agencies including NASA and the European Space Agency.",
+        "context": "These developments build on recent progress in AI modeling, gene editing, and commercial space logistics, reflecting a broader trend of integrating advanced computational tools into physical sciences and medicine.",
+        "why": "Advancements are driven by the maturation of AI-designed treatments, the commercialization of space infrastructure, and the pursuit of sustainable energy solutions like fusion to meet global demands.",
+        "next": "The industry awaits FDA regulatory decisions on multiple therapies and the outcome of the SPARC reactor activation, which will influence the timeline for future fusion power plants."
+      },
+      "numbers": [
+        {
+          "figure": "US$1.5 trillion",
+          "what": "initial public offering valuation for Anthropic"
+        },
+        {
+          "figure": "US$1.25 trillion",
+          "what": "current target valuation for OpenAI"
+        },
+        {
+          "figure": "30 megahertz",
+          "what": "frequency limit for LuSEE-Night radio telescope"
+        },
+        {
+          "figure": "46",
+          "what": "number of companies pursuing fusion energy"
+        }
+      ]
     },
     {
       "topic": "science",
@@ -906,148 +974,61 @@
       "url": "https://www.nature.com/articles/d41586-026-04134-4",
       "date": "2026-12-17",
       "author": "Rachel Fieldhouse",
-      "summary": "A research paper on a CRISPR-based gene therapy has been retracted by Nature following data inconsistencies and ethical concerns linked to the death of a child who received the experimental treatment. The journal stated it had lost confidence in the study's reliability after learning the therapy was tested on a human without disclosure.",
+      "summary": "A research paper on a gene-editing therapy has been retracted by Nature following the death of a child who received the experimental treatment. The journal cited data inconsistencies and ethics concerns regarding the animal study.",
       "also": [],
       "brief": {
-        "what": "Nature retracted a study on an experimental gene-editing therapy after discovering data inconsistencies and ethical failures. The retraction followed reports that a six-year-old girl died after receiving the therapy in a clinical trial in Shanghai, a fact that was never disclosed to the journal during the manuscript's submission or review process.",
-        "who": "The study's corresponding author is neuroscientist Zilong Qiu of Shanghai Jiao Tong University. Nature's editorial team issued the retraction, while medical geneticist Philippe Campeau and other researchers criticized the authors for failing to report human testing.",
-        "context": "The study involved using the CRISPR-Cas9 system to correct a defect in the CHD3 gene, which causes a rare brain disorder. The preclinical research was tested on mice and monkeys before being submitted for publication.",
-        "why": "Nature retracted the paper because editors found data inconsistencies and issues with ethics approval for animal experiments, leading to a loss of confidence in the study's reliability. The journal noted that the authors failed to share information regarding the ongoing human trial or the death of the participant.",
+        "what": "Nature has retracted a research paper detailing an experimental gene-editing therapy after it was revealed that a child died following the treatment in a clinical trial. The journal's editors stated they lost confidence in the study's reliability due to data inconsistencies and ethics approval issues.",
+        "who": "The research was led by neuroscientist Zilong Qiu at the Shanghai Jiao Tong University School of Medicine, while Nature served as the publishing journal.",
+        "context": "The study involved a therapy designed to correct a CHD3 gene defect, which causes a rare brain disorder. Although the animal study was submitted to Nature in December 2024, it was published in February 2026, months after the child's death in March 2025.",
+        "why": "The retraction occurred because the authors failed to disclose that the therapy had been tested on a human subject who subsequently died, and the journal identified significant issues with the study's ethics and data integrity.",
         "next": "The article doesn't say."
       }
     },
     {
-      "topic": "markets",
+      "topic": "world",
       "importance": 1,
-      "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+      "title": "Clean Cooking Eclipses Climate Change for World Leaders",
       "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=pls_whats_news_us_business_f",
+      "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=pls_whats_news_us_business_f",
       "date": "2026-12-17",
-      "author": "Joe Stonor",
-      "summary": "Global merger and acquisition activity reached $5.61 trillion in 2026, marking the second-highest annual total on record. The surge was primarily fueled by large-scale investments in artificial intelligence and technology.",
+      "author": "Benoît Morenne",
+      "summary": "World leaders are prioritizing clean cooking initiatives over climate change efforts. Meanwhile, a tanker crew endured 12 hours of terror following two attacks by Iran.",
       "also": [],
       "brief": {
-        "what": "Global dealmaking reached $5.61 trillion in 2026, representing the second-highest level ever recorded. This growth occurred despite a decrease in the total number of individual transactions.",
-        "who": "Global corporations and technology firms.",
-        "context": "The market environment in 2026 was characterized by a shift toward high-value megadeals rather than a high volume of smaller transactions.",
-        "why": "The surge in deal value was driven by a wave of megadeals specifically within the artificial intelligence and technology sectors, which helped offset the decline in transaction volume.",
+        "what": "World leaders have shifted their focus toward clean cooking, while a tanker crew faced 12 hours of terror after being attacked twice by Iran. Additionally, data centers in Indiana are contributing to lower power bills.",
+        "who": "World leaders, the crew of a tanker, and data center operators in Indiana.",
+        "context": "The report highlights a shift in international policy priorities alongside specific incidents involving maritime security and regional infrastructure developments.",
+        "why": "The article does not explicitly state the reasons behind the shift in focus or the specific motivations for the attacks.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
-          "figure": "$5.61 trillion",
-          "what": "total global merger and acquisition value"
+          "figure": "12 hours",
+          "what": "duration of terror aboard an attacked tanker"
         }
       ]
     },
     {
-      "topic": "business",
+      "topic": "culture",
       "importance": 1,
-      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+      "title": "‘Dune’ Was Supposed to Flop. Instead It’s Turned Into a $1 Billion Franchise.",
       "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
-      "date": "2026-12-16",
-      "author": "Bharbi Hazarika",
-      "summary": "Google has reached a record $1 billion settlement to resolve legal issues concerning its artificial intelligence practices involving children.",
+      "url": "https://www.wsj.com/arts-culture/film/dune-was-supposed-to-flop-instead-its-turned-into-a-1-billion-franchise-bdd3e5ee?mod=pls_whats_news_us_business_f",
+      "date": "2026-12-18",
+      "author": "Esther Zuckerman",
+      "summary": "The film adaptation of the science fiction novel Dune has defied expectations to become a $1 billion franchise. Filmmakers and industry participants attribute this success to strategic production and adaptation choices.",
       "also": [],
       "brief": {
-        "what": "Google has agreed to a record $1 billion settlement to resolve a legal probe regarding its artificial intelligence practices related to children. This agreement marks a significant financial resolution for the technology giant.",
-        "who": "Google is the primary party involved in the settlement.",
-        "context": "The settlement follows regulatory scrutiny regarding how artificial intelligence technologies interact with and collect data from younger users.",
-        "why": "The settlement was reached to resolve a legal probe into the company's AI practices concerning children.",
+        "what": "The Dune film franchise has achieved $1 billion in total earnings, overcoming initial industry skepticism regarding the difficulty of adapting the source material.",
+        "who": "The filmmakers and various industry contributors involved in the production process.",
+        "context": "The project is based on a science fiction novel that was historically considered challenging to adapt for the screen.",
+        "why": "The article notes that the franchise's success resulted from specific creative and production decisions made by the filmmakers and their collaborators.",
         "next": "The article doesn't say."
       },
       "numbers": [
         {
           "figure": "$1 billion",
-          "what": "total value of the legal settlement"
-        }
-      ]
-    },
-    {
-      "topic": "science",
-      "importance": 1,
-      "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03701-z",
-      "date": "2026-12-16",
-      "author": null,
-      "summary": "Researchers have analyzed priapulid worm genomes to better understand the evolutionary history of Ecdysozoa, a group of invertebrates that undergo moulting.",
-      "also": [],
-      "brief": {
-        "what": "A study published in Nature examines the genomic evolution of Ecdysozoa, focusing on priapulid worms to provide insights into the development of moulting invertebrates.",
-        "who": "F. Marlétaz and colleagues are the primary researchers behind the study.",
-        "context": "Ecdysozoa is a major group of animals that includes arthropods and nematodes, characterized by the process of shedding their exoskeleton or cuticle, known as moulting.",
-        "why": "The study was conducted to clarify the recurring genomic evolution patterns within the Ecdysozoa lineage.",
-        "next": "The article doesn't say."
-      }
-    },
-    {
-      "topic": "environment",
-      "importance": 1,
-      "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03856-9",
-      "date": "2026-12-16",
-      "author": "Laura Cimoli",
-      "summary": "Research indicates that deep ocean water can rise to the surface much faster than previously assumed due to topographical shortcuts on the seafloor. This discovery challenges long-standing models regarding how the deep ocean stores heat and carbon.",
-      "also": [],
-      "brief": {
-        "what": "Scientists Messias and Mercier report that tracer-tagged water from a depth of 4 kilometres has risen by 2 km, contradicting the assumption that deep ocean circulation takes centuries or millennia. This movement is facilitated by rough topographical features on the ocean floor that act as a shortcut for water rising from the abyss.",
-        "who": "Researchers Messias and Mercier, who published their findings in the journal Nature.",
-        "context": "The deep ocean is traditionally viewed as a long-term sink for carbon and heat, with models assuming very slow vertical movement of water masses.",
-        "why": "The authors state this finding is significant because it challenges existing climate modulation models, as the rapid transport of deep water to the surface affects how Earth's climate is regulated.",
-        "next": "The article doesn't say."
-      },
-      "numbers": [
-        {
-          "figure": "115 kilograms",
-          "what": "mass of inert chemical tracer released"
-        },
-        {
-          "figure": "4 kilometres",
-          "what": "depth of the initial tracer release"
-        },
-        {
-          "figure": "2 km",
-          "what": "distance tracer-tagged waters have risen"
-        }
-      ]
-    },
-    {
-      "topic": "environment",
-      "importance": 1,
-      "title": "Neglected carbon leakage across global metal recycling supply chains",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41586-026-11371-0",
-      "date": "2026-12-16",
-      "author": "Quanzhi Xia",
-      "summary": "Global metal recycling supply chains create significant carbon leakage, with a substantial portion of emissions occurring outside the regions where recycling is completed. Researchers suggest that decarbonizing these supply chains could significantly reduce these displaced emissions by 2035.",
-      "also": [],
-      "kind": "analysis",
-      "brief": {
-        "what": "A study using the TRACE model reveals that global metal recycling generates 1,171.1 Mt CO 2 -eq in emissions, with up to 40.8% of these emissions displaced to regions outside where the recycling is finalized. This creates a mismatch between where circular-economy benefits are claimed and where climate mitigation responsibility is assigned.",
-        "who": "Researchers who developed the TRACE (tracing recycling-associated carbon emissions) model to analyze 160 regions.",
-        "context": "While recycling is a key strategy for reducing primary resource extraction and lowering emissions, the study highlights that globalized supply chains often relocate the environmental burden of recycling processes to other countries.",
-        "why": "The authors state that recycling supply chains are often assumed to operate within national borders, leading to a 'systemic paradox' where transboundary emissions are ignored in national sustainability frameworks.",
-        "next": "The study projects that coordinated interventions, such as improving recycling efficiency and decarbonizing supply chains, could reduce recycling-related carbon leakage by over 60% by 2035."
-      },
-      "numbers": [
-        {
-          "figure": "1,171.1 Mt CO 2 -eq",
-          "what": "total global greenhouse gas emissions from metal recycling"
-        },
-        {
-          "figure": "23.9–40.8%",
-          "what": "percentage of recycling emissions occurring outside the region of comp"
-        },
-        {
-          "figure": "62.0–63.8%",
-          "what": "potential reduction in carbon leakage by 2035 through interventions"
-        },
-        {
-          "figure": "4,574.4 Mt CO 2 -eq",
-          "what": "total global greenhouse gas emissions from primary metal production"
+          "what": "total revenue generated by the film franchise"
         }
       ]
     }
